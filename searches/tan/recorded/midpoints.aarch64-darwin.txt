@@ -1,0 +1,2 @@
+midpoint x=0x1.fa6748p+64 bits 5ffd33a4 crDouble 0x1.a0d917p+0 (3ffa0d9170000000) once 0x1.a0d918p+0 (3fd06c8c) narrowed 0x1.a0d918p+0 (3fd06c8c)
+seconds 53

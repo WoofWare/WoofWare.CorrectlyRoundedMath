@@ -1,0 +1,87 @@
+not glibc
+aarch64
+GLIBC_TUNABLES=(unset)
+witness region 4 x=c1f80000 y=bff48910 z=a0000000 (-0x1.fp+4, -0x1.e9122p+0, -0x1p-63): correct 426ce4c7, double-rounded 426ce4c8
+witness region 4 x=c5400000 y=c7093625 z=a2800000 (-0x1.8p+11, -0x1.126c4ap+15, -0x1p-58): correct 4ccdd137, double-rounded 4ccdd138
+witness region 4 x=43d49100 y=bd428000 z=9f000000 (0x1.a922p+8, -0x1.85p-5, -0x1p-65): correct c1a1802b, double-rounded c1a1802a
+witness region 4 x=3630143a y=bb200000 z=91800000 (0x1.602874p-19, -0x1.4p-9, -0x1p-92): correct b1dc1949, double-rounded b1dc1948
+witness region 4 x=c25d428c y=bd200000 z=a0800000 (-0x1.ba8518p+5, -0x1.4p-5, -0x1p-62): correct 400a4997, double-rounded 400a4998
+witness region 4 x=bf6f2000 y=b94b2c00 z=85000000 (-0x1.de4p-1, -0x1.9658p-13, -0x1p-117): correct 393dc779, double-rounded 393dc77a
+witness region 4 x=5a400000 y=c1d7095a z=2c000000 (0x1.8p+53, -0x1.ae12b4p+4, 0x1p-39): correct dca14703, double-rounded dca14704
+witness region 4 x=bea00000 y=56cce6e4 z=b2800000 (-0x1.4p-2, 0x1.99cdc8p+46, -0x1p-26): correct d600104f, double-rounded d600104e
+witness region 4 x=cf18c040 y=54c70000 z=42800000 (-0x1.31808p+31, 0x1.8ep+42, 0x1p+6): correct e46d7ae3, double-rounded e46d7ae4
+witness region 4 x=c612e9e8 y=b7f00000 z=8a800000 (-0x1.25d3dp+13, -0x1.ep-16, -0x1p-106): correct 3e89bb49, double-rounded 3e89bb4a
+witness region 4 x=50400000 y=401532d5 z=b1800000 (0x1.8p+33, 0x1.2a65aap+1, -0x1p-28): correct 50dfcc3f, double-rounded 50dfcc40
+witness region 4 x=4c2a3000 y=b935dc00 z=91000000 (0x1.546p+25, -0x1.6bb8p-13, -0x1p-93): correct c5f1cc63, double-rounded c5f1cc62
+witness region 4 x=37df0000 y=be8dadc0 z=94000000 (0x1.bep-16, -0x1.1b5b8p-2, -0x1p-87): correct b6f6d4b5, double-rounded b6f6d4b4
+witness region 4 x=3a880000 y=cc0d4f58 z=26800000 (0x1.1p-10, -0x1.1a9ebp+25, 0x1p-50): correct c716244d, double-rounded c716244e
+witness region 4 x=b3189000 y=3e2f4400 z=8d800000 (-0x1.312p-25, 0x1.5e88p-3, -0x1p-100): correct b1d0e5ed, double-rounded b1d0e5ec
+witness region 6 x=6f797d44 y=36e00000 z=a426b3a2 (0x1.f2fa88p+95, 0x1.cp-18, -0x1.4d6744p-55): correct 66da4d9b, double-rounded 66da4d9c
+witness region 4 x=ca8f89ce y=ca200000 z=a6000000 (-0x1.1f139cp+22, -0x1.4p+21, -0x1p-51): correct 55336c41, double-rounded 55336c42
+witness region 4 x=41f6c8f4 y=b6200000 z=9a800000 (0x1.ed91e8p+4, -0x1.4p-19, -0x1p-74): correct b89a3d99, double-rounded b89a3d98
+witness region 4 x=3c0c1000 y=b2401400 z=87000000 (0x1.182p-7, -0x1.8028p-27, -0x1p-113): correct aed22de3, double-rounded aed22de2
+witness region 4 x=41c5f500 y=c36f8000 z=29000000 (0x1.8beap+4, -0x1.dfp+7, 0x1p-45): correct c5b932b5, double-rounded c5b932b6
+witness region 4 x=4ec00000 y=daa4070d z=45800000 (0x1.8p+30, -0x1.480e1ap+54, 0x1p+12): correct e9f60a93, double-rounded e9f60a94
+witness region 4 x=c13a5800 y=438ea800 z=14800000 (-0x1.74bp+3, 0x1.1d5p+8, 0x1p-86): correct c54fae33, double-rounded c54fae34
+witness region 6 x=fe720000 y=12cd87c0 z=14ef0bff (-0x1.e4p+125, 0x1.9b0f8p-90, 0x1.de17fep-86): correct d1c24a53, double-rounded d1c24a54
+witness region 4 x=49990000 y=d203c940 z=b6000000 (0x1.32p+20, -0x1.07928p+37, -0x1p-19): correct dc1d868f, double-rounded dc1d868e
+witness region 4 x=42120000 y=34653540 z=0f000000 (0x1.24p+5, 0x1.ca6a8p-23, 0x1p-97): correct 3702b85f, double-rounded 3702b85e
+witness region 6 x=a8200000 y=ccba15c6 z=82e00000 (-0x1.4p-47, -0x1.742b8cp+26, -0x1.cp-122): correct 35689b37, double-rounded 35689b38
+witness region 4 x=54d80000 y=458f2258 z=30000000 (0x1.bp+42, 0x1.1e44bp+12, 0x1p-31): correct 5af189f5, double-rounded 5af189f4
+witness region 4 x=c2fd1400 y=be822000 z=13800000 (-0x1.fa28p+6, -0x1.044p-2, 0x1p-88): correct 4200a3cb, double-rounded 4200a3ca
+witness region 4 x=d2ba9600 y=d003a000 z=b9800000 (-0x1.752cp+38, -0x1.074p+33, -0x1p-12): correct 633fdebf, double-rounded 633fdec0
+witness region 4 x=440ba580 y=41208000 z=9f800000 (0x1.174bp+9, 0x1.41p+3, -0x1p-64): correct 45af1a85, double-rounded 45af1a86
+witness region 4 x=c1b4c000 y=3faf2300 z=8e000000 (-0x1.698p+4, 0x1.5e46p+0, -0x1p-99): correct c1f74fed, double-rounded c1f74fec
+witness region 4 x=c3ecc000 y=c28d0200 z=98000000 (-0x1.d98p+8, -0x1.1a04p+6, -0x1p-79): correct 47026799, double-rounded 4702679a
+witness region 4 x=2e4d5e00 y=4c9ba000 z=9b000000 (0x1.9abcp-35, 0x1.374p+26, -0x1p-73): correct 3b79b089, double-rounded 3b79b08a
+witness region 4 x=51e8fa00 y=56c74000 z=4b000000 (0x1.d1f4p+36, 0x1.8e8p+46, 0x1p+23): correct 69355495, double-rounded 69355494
+witness region 4 x=3bdcccc0 y=394e0000 z=05800000 (0x1.b9998p-8, 0x1.9cp-13, 0x1p-116): correct 35b1acc3, double-rounded 35b1acc2
+witness region 4 x=4595bb8c y=cab00000 z=a9000000 (0x1.2b7718p+12, -0x1.6p+22, -0x1p-45): correct d0cde1e1, double-rounded d0cde1e0
+witness region 4 x=d2056038 y=41980000 z=b0800000 (-0x1.0ac07p+37, 0x1.3p+4, -0x1p-30): correct d41e6243, double-rounded d41e6242
+witness region 4 x=d1224000 y=55065700 z=40000000 (-0x1.448p+35, 0x1.0caep+43, 0x1p+1): correct e6aa4947, double-rounded e6aa4948
+witness region 4 x=4ce70360 y=d2540000 z=3d800000 (0x1.ce06cp+26, -0x1.a8p+37, 0x1p-4): correct dfbf4ecb, double-rounded dfbf4ecc
+witness region 4 x=c04f0040 y=3ec20000 z=92000000 (-0x1.9e008p+1, 0x1.84p-2, -0x1p-91): correct bf9cde31, double-rounded bf9cde30
+witness region 4 x=49af0000 y=3feb4f80 z=2c800000 (0x1.5ep+20, 0x1.d69fp+0, 0x1p-38): correct 4a20db59, double-rounded 4a20db58
+witness region 4 x=3ec3a000 y=40888600 z=a3800000 (0x1.874p-2, 0x1.110cp+2, -0x1p-56): correct 3fd0a6cb, double-rounded 3fd0a6cc
+witness region 4 x=d9e62000 y=b0ee4c00 z=a8800000 (-0x1.cc4p+52, -0x1.dc98p-30, -0x1p-46): correct 4b563611, double-rounded 4b563612
+witness region 4 x=b4dfb500 y=c77f8000 z=9f800000 (-0x1.bf6ap-22, -0x1.ffp+15, -0x1p-64): correct 3cdf4525, double-rounded 3cdf4526
+witness region 4 x=bca3b884 y=42e00000 z=24000000 (-0x1.477108p-6, 0x1.cp+6, 0x1p-55): correct c00f4173, double-rounded c00f4174
+witness region 4 x=c2d88000 y=557d5f00 z=3c800000 (-0x1.b1p+6, 0x1.fabep+43, 0x1p-6): correct d8d646d7, double-rounded d8d646d8
+witness region 4 x=b6683e00 y=c28ec000 z=0c800000 (-0x1.d07cp-19, -0x1.1d8p+6, 0x1p-102): correct 39818093, double-rounded 39818092
+witness region 4 x=c8c12000 y=bca18600 z=9b000000 (-0x1.824p+18, -0x1.430cp-6, -0x1p-73): correct 45f3b46d, double-rounded 45f3b46e
+witness region 4 x=b61c93e0 y=52540000 z=25000000 (-0x1.3927cp-19, 0x1.a8p+37, 0x1p-53): correct c901aa75, double-rounded c901aa76
+witness region 4 x=3b600000 y=4624ce9c z=21000000 (0x1.cp-9, 0x1.499d38p+13, 0x1p-61): correct 421034c9, double-rounded 421034c8
+witness region 4 x=c6f103c0 y=44520000 z=28000000 (-0x1.e2078p+14, 0x1.a4p+9, 0x1p-47): correct cbc5b513, double-rounded cbc5b514
+witness region 4 x=c4d6e000 y=3827ec00 z=95800000 (-0x1.adcp+10, 0x1.4fd8p-15, -0x1p-84): correct bd8cf237, double-rounded bd8cf236
+witness region 4 x=3a4805f0 y=41480000 z=9b000000 (0x1.900bep-11, 0x1.9p+3, -0x1p-73): correct 3c1c44a3, double-rounded 3c1c44a4
+witness region 4 x=52400000 y=b7f8e826 z=9f000000 (0x1.8p+37, -0x1.f1d04cp-16, -0x1p-65): correct cabaae1d, double-rounded cabaae1c
+witness region 4 x=41871000 y=c9768800 z=ac800000 (0x1.0e2p+4, -0x1.ed1p+19, -0x1p-38): correct cb821121, double-rounded cb821120
+witness region 4 x=c1410f00 y=42b38000 z=9f000000 (-0x1.821ep+3, 0x1.67p+6, -0x1p-65): correct c4875e05, double-rounded c4875e04
+witness region 4 x=cef80000 y=af186b50 z=92000000 (-0x1.fp+30, -0x1.30d6ap-33, -0x1p-91): correct 3e93a7f5, double-rounded 3e93a7f6
+witness region 4 x=d86d88c0 y=c2ea0000 z=ab000000 (-0x1.db118p+49, -0x1.d4p+6, -0x1p-41): correct 5bd91eff, double-rounded 5bd91f00
+witness region 4 x=335d4000 y=3b9ece00 z=8f800000 (0x1.ba8p-25, 0x1.3d9cp-8, -0x1p-96): correct 2f893f89, double-rounded 2f893f8a
+witness region 4 x=c805c140 y=c6730000 z=9b000000 (-0x1.0b828p+17, -0x1.e6p+13, -0x1p-73): correct 4efdecdf, double-rounded 4efdece0
+witness region 6 x=ac158e4c y=7f600000 z=b2826bb4 (-0x1.2b1c98p-39, 0x1.cp+127, -0x1.04d768p-26): correct ec02dc83, double-rounded ec02dc82
+witness region 6 x=c97f7c00 y=d9bbe000 z=3bedf8da (-0x1.fef8p+19, -0x1.77cp+52, 0x1.dbf1b4p-8): correct 63bb7f21, double-rounded 63bb7f20
+witness region 6 x=a4430f62 y=d1400000 z=9826d058 (-0x1.861ec4p-55, -0x1.8p+35, -0x1.4da0bp-79): correct 36124b89, double-rounded 36124b8a
+witness region 6 x=68100000 y=bcf6ef28 z=c65b5e2a (0x1.2p+81, -0x1.edde5p-6, -0x1.b6bc54p+13): correct e58ae687, double-rounded e58ae686
+witness region 6 x=26400000 y=7951f652 z=b0550000 (0x1.8p-51, 0x1.a3eca4p+115, -0x1.aap-31): correct 601d78bd, double-rounded 601d78be
+witness region 4 x=b1d03000 y=b3616800 z=80000010 (-0x1.a06p-28, -0x1.c2dp-25, -0x1p-145): correct 25b74ec3, double-rounded 25b74ec4
+witness region 4 x=32515400 y=3b167000 z=80010000 (0x1.a2a8p-27, 0x1.2cep-9, -0x1p-133): correct 2df60599, double-rounded 2df6059a
+witness region 4 x=37f65800 y=33b67000 z=00200000 (0x1.ecbp-16, 0x1.6cep-24, 0x1p-128): correct 2c2f8e57, double-rounded 2c2f8e56
+witness region 4 x=b5300000 y=2bcb2c48 z=00001000 (-0x1.6p-21, 0x1.96589p-40, 0x1p-137): correct a18bae71, double-rounded a18bae72
+witness region 4 x=ade3380a y=bd400000 z=80100000 (-0x1.c67014p-36, -0x1.8p-5, -0x1p-129): correct 2baa6a07, double-rounded 2baa6a08
+witness region 4 x=b19bd000 y=b3492400 z=00200000 (-0x1.37ap-28, -0x1.9248p-25, 0x1p-128): correct 2574d873, double-rounded 2574d872
+witness region 4 x=32500000 y=30bdf968 z=00000100 (0x1.ap-27, 0x1.7bf2dp-30, 0x1p-141): correct 239a5aa5, double-rounded 239a5aa4
+witness region 4 x=2d6cd480 y=3ae50000 z=00000100 (0x1.d9a9p-37, 0x1.cap-10, 0x1p-141): correct 28d3da17, double-rounded 28d3da16
+witness region 0 x=e30acd80 y=18df8000 z=8886b3fe (-0x1.159bp+71, 0x1.bfp-78, -0x1.0d67fcp-110): correct bc725cd3, double-rounded bc725cd2
+dround: 450737 witnesses of 50000000
+region 0: 6252395 samples, 1 witnesses
+region 1: 6247856 samples, 0 witnesses
+region 2: 6247124 samples, 0 witnesses
+region 3: 6250953 samples, 0 witnesses
+region 4: 6249947 samples, 434013 witnesses
+region 5: 6249215 samples, 0 witnesses
+region 6: 6249971 samples, 16723 witnesses
+region 7: 6252539 samples, 0 witnesses
+seconds 24

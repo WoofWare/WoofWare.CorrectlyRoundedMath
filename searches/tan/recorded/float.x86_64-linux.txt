@@ -1,0 +1,11 @@
+glibc 2.44
+x86_64
+worker 0: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=267386879 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 4: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 1 witnesses 0
+worker 5: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+seconds 460

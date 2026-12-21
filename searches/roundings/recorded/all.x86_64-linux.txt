@@ -1,0 +1,9 @@
+glibc 2.44
+ceilf: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+floorf: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+truncf: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+rintf: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+modff-integral: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+sqrtf: 0 numbers, 0 quiet NaNs, 0 signalling NaNs disagree
+sqrtf of a negative non-zero number gave ffc00000 on 2139095040 arguments
+seconds 103

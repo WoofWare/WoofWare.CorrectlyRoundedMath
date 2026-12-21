@@ -1,0 +1,36 @@
+not glibc
+aarch64
+float disagreement at 0x1.d12edp-12: host 0x1.d12edp-12 ref 0x1.d12ed2p-12
+float disagreement at 0x1.7ffff8p-10: host 0x1.8p-10 ref 0x1.800002p-10
+float disagreement at 0x1.3652ccp-9: host 0x1.3652dep-9 ref 0x1.3652ep-9
+float disagreement at 0x1.a98f98p-9: host 0x1.a98fc8p-9 ref 0x1.a98fcap-9
+float disagreement at 0x1.af4618p-9: host 0x1.af464ap-9 ref 0x1.af464cp-9
+float disagreement at 0x1.ff54dp-9: host 0x1.ff5524p-9 ref 0x1.ff5526p-9
+float disagreement at 0x1.fb49fcp-9: host 0x1.fb4a4ep-9 ref 0x1.fb4a5p-9
+float disagreement at 0x1.3f9256p-8: host 0x1.3f92a8p-8 ref 0x1.3f92aap-8
+float disagreement at 0x1.449ffcp-8: host 0x1.44a052p-8 ref 0x1.44a054p-8
+float disagreement at 0x1.722c52p-8: host 0x1.722cd2p-8 ref 0x1.722cd4p-8
+float disagreement at 0x1.96a3p-8: host 0x1.96a3aap-8 ref 0x1.96a3acp-8
+float disagreement at 0x1.a46e66p-8: host 0x1.a46f22p-8 ref 0x1.a46f24p-8
+float disagreement at 0x1.a5e8b6p-8: host 0x1.a5e974p-8 ref 0x1.a5e976p-8
+float disagreement at 0x1.bee7e2p-8: host 0x1.bee8c4p-8 ref 0x1.bee8c6p-8
+float disagreement at 0x1.d69164p-8: host 0x1.d6926cp-8 ref 0x1.d6926ep-8
+float disagreement at 0x1.cf5aeap-8: host 0x1.cf5be6p-8 ref 0x1.cf5be8p-8
+float disagreement at 0x1.041922p-7: host 0x1.0419d4p-7 ref 0x1.0419d6p-7
+float disagreement at 0x1.36a8cep-7: host 0x1.36a9fep-7 ref 0x1.36aap-7
+float disagreement at 0x1.3f3f3ep-7: host 0x1.3f4088p-7 ref 0x1.3f408ap-7
+float disagreement at 0x1.3802f4p-7: host 0x1.380428p-7 ref 0x1.38042ap-7
+float disagreement at 0x1.3df4b4p-7: host 0x1.3df5fap-7 ref 0x1.3df5fcp-7
+float disagreement at 0x1.54e4aap-7: host 0x1.54e63cp-7 ref 0x1.54e63ep-7
+float disagreement at 0x1.9dd53ep-7: host 0x1.9dd80ep-7 ref 0x1.9dd81p-7
+float disagreement at 0x1.a19fdap-7: host 0x1.a1a2bep-7 ref 0x1.a1a2cp-7
+midpoint x=0x1.107434p-1 (bits 3f083a1a): crDouble 0x1.1f4b65p-1 (3fe1f4b650000000), once 0x1.1f4b64p-1 (3f0fa5b2), narrowed 0x1.1f4b64p-1 (3f0fa5b2)
+worker 2: 0=133133013 1=36139 2+=0 max 1 at bits 3b9fc92b; not odd 0; midpoints 0 witnesses 0
+worker 0: 0=133132733 1=36419 2+=0 max 1 at bits 3bb91629; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=133133119 1=36033 2+=0 max 1 at bits 39e89768; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=133132634 1=36518 2+=0 max 1 at bits 3abffffc; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=133132572 1=36580 2+=0 max 1 at bits 3c1b5467; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=133132764 1=36388 2+=0 max 1 at bits 3beb48b2; not odd 0; midpoints 1 witnesses 0
+worker 5: 0=133132895 1=36257 2+=0 max 1 at bits 3b1b2966; not odd 0; midpoints 0 witnesses 0
+worker 4: 0=133132862 1=36290 2+=0 max 1 at bits 3be7ad75; not odd 0; midpoints 0 witnesses 0
+seconds 146

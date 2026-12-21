@@ -1,0 +1,12 @@
+not glibc
+cpus 18
+double ulp 0: 5991199
+double ulp 1: 8801
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 1 at -0.84617530250786543
+seconds 6

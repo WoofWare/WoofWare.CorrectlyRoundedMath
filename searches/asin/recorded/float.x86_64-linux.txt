@@ -1,0 +1,12 @@
+glibc 2.44
+x86_64
+worker 0: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+midpoint x=0x1.107434p-1 (bits 3f083a1a): crDouble 0x1.1f4b65p-1 (3fe1f4b650000000), once 0x1.1f4b64p-1 (3f0fa5b2), narrowed 0x1.1f4b64p-1 (3f0fa5b2)
+worker 5: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 1 witnesses 0
+worker 6: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+worker 4: 0=133169152 1=0 2+=0 max 0 at bits 00000000; not odd 0; midpoints 0 witnesses 0
+seconds 127

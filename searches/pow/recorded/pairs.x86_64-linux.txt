@@ -1,0 +1,12 @@
+glibc 2.44
+x86_64 fma-hw 16384
+pair ffc00123 3f800000 host 7fc00123 mpfr ffc00000
+pair ffc00123 40400000 host 7fc00123 mpfr ffc00000
+pair ff800123 40400000 host 7fc00123 mpfr ffc00000
+pair ffc00123 bf800000 host 7fc00123 mpfr ffc00000
+pair ffc00123 c0400000 host 7fc00123 mpfr ffc00000
+pair 7fc00123 40400000 host 7fc00123 mpfr ffc00000
+pair ffc00123 40000000 host ffc00123 mpfr ffc00000
+pair ffc00123 3f000000 host ffc00123 mpfr ffc00000
+pair ffc00123 4b7fffff host 7fc00123 mpfr ffc00000
+seconds 0

@@ -1,0 +1,24 @@
+not glibc, apple __sincos
+aarch64
+x -0x1.8af3ee91fd78p-1: sincos -0x1.64eec32d46fbcp-1 0x1.6f12db68fab07p-1, sin -0x1.64eec32d46fbbp-1 cos 0x1.6f12db68fab07p-1, mpfr -0x1.64eec32d46fbbp-1 0x1.6f12db68fab07p-1
+x 0x1.30303ccc3cfebp-1: sincos 0x1.1e9b3d262ca8ap-1 0x1.a843d5830fe92p-1, sin 0x1.1e9b3d262ca8bp-1 cos 0x1.a843d5830fe92p-1, mpfr 0x1.1e9b3d262ca8ap-1 0x1.a843d5830fe92p-1
+x 0x1.8d5a1c2d3dec7p-2: sincos 0x1.8374789c78f6p-2 0x1.d9ef2a419a19ap-1, sin 0x1.8374789c78f5fp-2 cos 0x1.d9ef2a419a19ap-1, mpfr 0x1.8374789c78f5fp-2 0x1.d9ef2a419a19ap-1
+x 0x1.89f9c16ecad18p-1: sincos 0x1.643b3c06cd1f2p-1 0x1.6fc1179cdc493p-1, sin 0x1.643b3c06cd1f3p-1 cos 0x1.6fc1179cdc493p-1, mpfr 0x1.643b3c06cd1f2p-1 0x1.6fc1179cdc493p-1
+x 0x1.48aad92e11132p-1: sincos 0x1.328e331b9af5ep-1 0x1.9a1525cd7036ap-1, sin 0x1.328e331b9af5dp-1 cos 0x1.9a1525cd7036ap-1, mpfr 0x1.328e331b9af5dp-1 0x1.9a1525cd7036ap-1
+x 0x1.800cdd5d23771p-1: sincos 0x1.5d092b077ca7cp-1 0x1.76972764a214fp-1, sin 0x1.5d092b077ca7dp-1 cos 0x1.76972764a214fp-1, mpfr 0x1.5d092b077ca7cp-1 0x1.76972764a214fp-1
+x -0x1.54075df8b3a6fp-1: sincos -0x1.3b943e83334acp-1 0x1.932dfebef686fp-1, sin -0x1.3b943e83334abp-1 cos 0x1.932dfebef686fp-1, mpfr -0x1.3b943e83334abp-1 0x1.932dfebef686fp-1
+x 0x1.81549ccfa4e19p-4: sincos 0x1.80c32cc59ab2ap-4 0x1.fdbc6ddd4ad84p-1, sin 0x1.80c32cc59ab2bp-4 cos 0x1.fdbc6ddd4ad84p-1, mpfr 0x1.80c32cc59ab2ap-4 0x1.fdbc6ddd4ad84p-1
+x 0x1.ff71ba4c78519p-4: sincos 0x1.fe1dc512ac506p-4 0x1.fc038c751796fp-1, sin 0x1.fe1dc512ac505p-4 cos 0x1.fc038c751796fp-1, mpfr 0x1.fe1dc512ac505p-4 0x1.fc038c751796fp-1
+x 0x1.31ff990c18188p-1: sincos 0x1.201abd5bfd55ap-1 0x1.a73fc6e31b858p-1, sin 0x1.201abd5bfd55bp-1 cos 0x1.a73fc6e31b858p-1, mpfr 0x1.201abd5bfd55ap-1 0x1.a73fc6e31b858p-1
+x 0x1.8c4fcdccd2de6p-1: sincos 0x1.65e7d809c9c6ep-1 0x1.6e2003513bc4dp-1, sin 0x1.65e7d809c9c6fp-1 cos 0x1.6e2003513bc4dp-1, mpfr 0x1.65e7d809c9c6ep-1 0x1.6e2003513bc4cp-1
+x 0x1.554c37dcc0961p-2: sincos 0x1.4f03835dab124p-2 0x1.e3d2e3541bc68p-1, sin 0x1.4f03835dab123p-2 cos 0x1.e3d2e3541bc68p-1, mpfr 0x1.4f03835dab124p-2 0x1.e3d2e3541bc68p-1
+x 0x1.7d2d4321e25c7p-2: sincos 0x1.746f44d0165d6p-2 0x1.dcef640c47869p-1, sin 0x1.746f44d0165d5p-2 cos 0x1.dcef640c47869p-1, mpfr 0x1.746f44d0165d6p-2 0x1.dcef640c47869p-1
+x -0x1.81781ed7c140ep-1: sincos -0x1.5e12972acb31p-1 0x1.759f268ee9f69p-1, sin -0x1.5e12972acb311p-1 cos 0x1.759f268ee9f69p-1, mpfr -0x1.5e12972acb31p-1 0x1.759f268ee9f69p-1
+x -0x1.d8b43d001af88p-3: sincos -0x1.d4849eddb3b5p-3 0x1.f26c1480f7e8ep-1, sin -0x1.d4849eddb3b51p-3 cos 0x1.f26c1480f7e8ep-1, mpfr -0x1.d4849eddb3b5p-3 0x1.f26c1480f7e8ep-1
+x 0x1.b3d87c400b1d6p-2: sincos 0x1.a6cdfa976014p-2 0x1.d25191dd0e401p-1, sin 0x1.a6cdfa9760141p-2 cos 0x1.d25191dd0e401p-1, mpfr 0x1.a6cdfa9760141p-2 0x1.d25191dd0e401p-1
+x 0x1.bc0d522f43b7p-2: sincos 0x1.ae43e0f5cace8p-2 0x1.d09c074d75a61p-1, sin 0x1.ae43e0f5cace9p-2 cos 0x1.d09c074d75a61p-1, mpfr 0x1.ae43e0f5cace8p-2 0x1.d09c074d75a61p-1
+x 0x1.1fcb204c3fc1ap-1: sincos 0x1.10e050a827344p-1 0x1.b13934672ece5p-1, sin 0x1.10e050a827343p-1 cos 0x1.b13934672ece5p-1, mpfr 0x1.10e050a827344p-1 0x1.b13934672ece5p-1
+x 0x1.c9fefab00e309p-3: sincos 0x1.c63026cb12accp-3 0x1.f340218b3b1e8p-1, sin 0x1.c63026cb12acbp-3 cos 0x1.f340218b3b1e8p-1, mpfr 0x1.c63026cb12acbp-3 0x1.f340218b3b1e8p-1
+x -0x1.5ec84c7c4b379p-1: sincos -0x1.43fa17327f96p-1 0x1.8c768b125831cp-1, sin -0x1.43fa17327f95fp-1 cos 0x1.8c768b125831cp-1, mpfr -0x1.43fa17327f96p-1 0x1.8c768b125831dp-1
+tested 20000000: sin differs 556, cos differs 0; where they differ, sincos's sine 0/1/2+ ulp from mpfr 214/342/0, sin's 342/214/0; sincos's cosine 0/0/0, cos's 0/0/0
+seconds 0

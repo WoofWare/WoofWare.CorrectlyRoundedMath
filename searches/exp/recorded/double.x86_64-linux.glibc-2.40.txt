@@ -1,0 +1,13 @@
+glibc 2.40
+x86_64 fma=16384 avx2=1024
+cpus 9
+double ulp 0: 5997057
+double ulp 1: 2943
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 1 at -0.84617530250786543
+seconds 9

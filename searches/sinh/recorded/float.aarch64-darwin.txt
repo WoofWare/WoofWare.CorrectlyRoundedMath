@@ -1,0 +1,37 @@
+not glibc
+aarch64
+midpoint x=0x1.250bfep-11 (bits 3a1285ff): crDouble 0x1.250bffp-11 (3f4250bff0000000), once 0x1.250bfep-11 (3a1285ff), narrowed 0x1.250cp-11 (3a128600)
+witness x=0x1.250bfep-11 (bits 3a1285ff): correct 0x1.250bfep-11 (3a1285ff), double-rounded 0x1.250cp-11 (3a128600)
+float disagreement at 0x1.6d543ep-9: host 0x1.6d545cp-9 ref 0x1.6d545ep-9
+float disagreement at 0x1.a3b0e2p-9: host 0x1.a3b11p-9 ref 0x1.a3b112p-9
+float disagreement at 0x1.e18f2cp-9: host 0x1.e18f72p-9 ref 0x1.e18f74p-9
+float disagreement at 0x1.19f29cp-8: host 0x1.19f2d4p-8 ref 0x1.19f2d6p-8
+float disagreement at 0x1.9b571ap-8: host 0x1.9b57cap-8 ref 0x1.9b57ccp-8
+float disagreement at 0x1.333ae8p-7: host 0x1.333c0ep-7 ref 0x1.333c1p-7
+float disagreement at 0x1.60e0fp-7: host 0x1.60e2aep-7 ref 0x1.60e2bp-7
+float disagreement at 0x1.70f97ep-7: host 0x1.70fb7cp-7 ref 0x1.70fb7ep-7
+float disagreement at 0x1.811b66p-7: host 0x1.811daap-7 ref 0x1.811dacp-7
+float disagreement at 0x1.8dee8cp-7: host 0x1.8df10cp-7 ref 0x1.8df10ep-7
+float disagreement at 0x1.967094p-7: host 0x1.96733ep-7 ref 0x1.96734p-7
+float disagreement at 0x1.8b6ed8p-7: host 0x1.8b714cp-7 ref 0x1.8b714ep-7
+float disagreement at 0x1.e1fb2ep-7: host 0x1.e1ffap-7 ref 0x1.e1ffa2p-7
+float disagreement at 0x1.1fe654p-6: host 0x1.1fea1ep-6 ref 0x1.1fea2p-6
+float disagreement at 0x1.67c79ap-6: host 0x1.67cfp-6 ref 0x1.67cf02p-6
+float disagreement at 0x1.5e4ac8p-6: host 0x1.5e519cp-6 ref 0x1.5e519ep-6
+float disagreement at 0x1.843a34p-6: host 0x1.84438p-6 ref 0x1.844382p-6
+float disagreement at 0x1.8bcbe6p-6: host 0x1.8bd5cp-6 ref 0x1.8bd5c2p-6
+float disagreement at 0x1.a0a436p-6: host 0x1.a0afb4p-6 ref 0x1.a0afb6p-6
+float disagreement at 0x1.a1ad52p-6: host 0x1.a1b8e6p-6 ref 0x1.a1b8e8p-6
+float disagreement at 0x1.a8e092p-6: host 0x1.a8ecc2p-6 ref 0x1.a8ecc4p-6
+float disagreement at 0x1.c474p-6: host 0x1.c482b8p-6 ref 0x1.c482bap-6
+float disagreement at 0x1.ea541ap-6: host 0x1.ea66d6p-6 ref 0x1.ea66d8p-6
+float disagreement at 0x1.d9401p-6: host 0x1.d950e8p-6 ref 0x1.d950eap-6
+worker 4: 0=267338049 1=48831 2+=0 max 1 at bits 3bcdab8d; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=267338170 1=48710 2+=0 max 1 at bits 3b36aa1f; not odd 0; midpoints 1 witnesses 1
+worker 7: 0=267338095 1=48784 2+=0 max 1 at bits 3c307078; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=267338286 1=48594 2+=0 max 1 at bits 3c408db3; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=267338307 1=48573 2+=0 max 1 at bits 3c199d74; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=267337762 1=49118 2+=0 max 1 at bits 3c4b384a; not odd 0; midpoints 0 witnesses 0
+worker 0: 0=267338269 1=48611 2+=0 max 1 at bits 3b51d871; not odd 0; midpoints 0 witnesses 0
+worker 5: 0=267337914 1=48966 2+=0 max 1 at bits 3b70c796; not odd 0; midpoints 0 witnesses 0
+seconds 248

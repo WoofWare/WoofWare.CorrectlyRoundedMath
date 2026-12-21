@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="WoofWare.CorrectlyRoundedMath.Benchmarks/WoofWare.CorrectlyRoundedMath.Benchmarks.fsproj" />
+  <Project Path="WoofWare.CorrectlyRoundedMath.Test/WoofWare.CorrectlyRoundedMath.Test.fsproj" />
+  <Project Path="WoofWare.CorrectlyRoundedMath/WoofWare.CorrectlyRoundedMath.fsproj" />
+</Solution>

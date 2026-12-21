@@ -1,0 +1,4 @@
+glibc 2.44
+x86_64 fma-hw 16384
+representable: 842073 pairs, host inexact 0
+seconds 0

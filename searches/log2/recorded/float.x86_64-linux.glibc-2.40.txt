@@ -1,0 +1,35 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.c514p-135: host -0x1.0c5a4ep+7 ref -0x1.0c5a5p+7
+float disagreement at 0x1.c514p-134: host -0x1.0a5a4ep+7 ref -0x1.0a5a5p+7
+float disagreement at 0x1.c514p-133: host -0x1.085a4ep+7 ref -0x1.085a5p+7
+float disagreement at 0x1.38258p-132: host -0x1.076d88p+7 ref -0x1.076d86p+7
+float disagreement at 0x1.88718p-132: host -0x1.06c47p+7 ref -0x1.06c46ep+7
+float disagreement at 0x1.c514p-132: host -0x1.065a4ep+7 ref -0x1.065a5p+7
+float disagreement at 0x1.31e84p-131: host -0x1.057c7p+7 ref -0x1.057c72p+7
+float disagreement at 0x1.38258p-131: host -0x1.056d88p+7 ref -0x1.056d86p+7
+float disagreement at 0x1.75af4p-131: host -0x1.04e89cp+7 ref -0x1.04e89ep+7
+float disagreement at 0x1.80164p-131: host -0x1.04d456p+7 ref -0x1.04d454p+7
+float disagreement at 0x1.88718p-131: host -0x1.04c47p+7 ref -0x1.04c46ep+7
+float disagreement at 0x1.bf82cp-131: host -0x1.046372p+7 ref -0x1.04637p+7
+float disagreement at 0x1.c59c4p-131: host -0x1.04597p+7 ref -0x1.045972p+7
+float disagreement at 0x1.c514p-131: host -0x1.045a4ep+7 ref -0x1.045a5p+7
+float disagreement at 0x1.31e84p-130: host -0x1.037c7p+7 ref -0x1.037c72p+7
+float disagreement at 0x1.38258p-130: host -0x1.036d88p+7 ref -0x1.036d86p+7
+float disagreement at 0x1.75af4p-130: host -0x1.02e89cp+7 ref -0x1.02e89ep+7
+float disagreement at 0x1.88718p-130: host -0x1.02c47p+7 ref -0x1.02c46ep+7
+float disagreement at 0x1.bf82cp-130: host -0x1.026372p+7 ref -0x1.02637p+7
+float disagreement at 0x1.c514p-130: host -0x1.025a4ep+7 ref -0x1.025a5p+7
+float disagreement at 0x1.04305p-129: host -0x1.01f402p+7 ref -0x1.01f404p+7
+float disagreement at 0x1.4686b8p-128: host -0x1.fe9886p+6 ref -0x1.fe9884p+6
+float disagreement at 0x1.547138p-128: host -0x1.fe5adcp+6 ref -0x1.fe5adep+6
+float disagreement at 0x1.56f0f8p-128: host -0x1.fe501p+6 ref -0x1.fe500ep+6
+worker 1: 0=267348613 1=38267 2+=0 max 1 at bits 0000e28a
+worker 6: 0=267348462 1=38418 2+=0 max 1 at bits 0028d0d7
+worker 3: 0=267347555 1=39325 2+=0 max 1 at bits 0001c514
+worker 4: 0=267346122 1=40758 2+=0 max 1 at bits 00007145
+worker 7: 0=267347079 1=39800 2+=0 max 1 at bits 00038a28
+worker 0: 0=267347581 1=39299 2+=0 max 1 at bits 0004c7a1
+worker 5: 0=267346587 1=40293 2+=0 max 1 at bits 0004e096
+worker 2: 0=267349490 1=37390 2+=0 max 1 at bits 0002704b
+seconds 844

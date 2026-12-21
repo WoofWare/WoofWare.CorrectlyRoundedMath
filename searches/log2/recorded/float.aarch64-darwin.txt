@@ -1,0 +1,35 @@
+not glibc
+aarch64
+float disagreement at 0x1.2e88cep-126: host -0x1.f70944p+6 ref -0x1.f70942p+6
+float disagreement at 0x1.2e88cep-125: host -0x1.f30944p+6 ref -0x1.f30942p+6
+float disagreement at 0x1.2e88cep-124: host -0x1.ef0944p+6 ref -0x1.ef0942p+6
+float disagreement at 0x1.4191c2p-32: host -0x1.fabc78p+4 ref -0x1.fabc7ap+4
+float disagreement at 0x1.4191c2p-31: host -0x1.eabc78p+4 ref -0x1.eabc7ap+4
+float disagreement at 0x1.4191c2p-30: host -0x1.dabc78p+4 ref -0x1.dabc7ap+4
+float disagreement at 0x1.3976fcp-16: host -0x1.f6a6ap+3 ref -0x1.f6a6a2p+3
+float disagreement at 0x1.3976fcp-15: host -0x1.d6a6ap+3 ref -0x1.d6a6a2p+3
+float disagreement at 0x1.3976fcp-14: host -0x1.b6a6ap+3 ref -0x1.b6a6a2p+3
+float disagreement at 0x1.d221e8p-8: host -0x1.c8aa76p+2 ref -0x1.c8aa74p+2
+float disagreement at 0x1.d221e8p-7: host -0x1.88aa76p+2 ref -0x1.88aa74p+2
+float disagreement at 0x1.d221e8p-6: host -0x1.48aa76p+2 ref -0x1.48aa74p+2
+float disagreement at 0x1.1a4e04p-4: host -0x1.edf02p+1 ref -0x1.edf01ep+1
+float disagreement at 0x1.8e32dap-4: host -0x1.ae6b8p+1 ref -0x1.ae6b7ep+1
+float disagreement at 0x1.c90bd6p-4: host -0x1.94f786p+1 ref -0x1.94f784p+1
+float disagreement at 0x1.a5beaap-4: host -0x1.a3cf9ep+1 ref -0x1.a3cfap+1
+float disagreement at 0x1.1a4e04p-3: host -0x1.6df02p+1 ref -0x1.6df01ep+1
+float disagreement at 0x1.8e32dap-3: host -0x1.2e6b8p+1 ref -0x1.2e6b7ep+1
+float disagreement at 0x1.c90bd6p-3: host -0x1.14f786p+1 ref -0x1.14f784p+1
+float disagreement at 0x1.119b46p-2: host -0x1.e76f3cp+0 ref -0x1.e76f3ep+0
+float disagreement at 0x1.31d8p-2: host -0x1.be4c1ep+0 ref -0x1.be4c2p+0
+float disagreement at 0x1.808ac4p-2: host -0x1.69ba88p+0 ref -0x1.69ba86p+0
+float disagreement at 0x1.4dbe8p-2: host -0x1.9e0e02p+0 ref -0x1.9e0e04p+0
+float disagreement at 0x1.a73fp-2: host -0x1.464f44p+0 ref -0x1.464f46p+0
+worker 3: 0=267386827 1=53 2+=0 max 1 at bits 3be910f4
+worker 2: 0=267386840 1=40 2+=0 max 1 at bits 3de485eb
+worker 6: 0=267386698 1=182 2+=0 max 1 at bits 00974467
+worker 0: 0=267386788 1=92 2+=0 max 1 at bits 2fa0c8e1
+worker 1: 0=267386830 1=50 2+=0 max 1 at bits 3d8d2702
+worker 5: 0=267386792 1=88 2+=0 max 1 at bits 379cbb7e
+worker 4: 0=267386831 1=49 2+=0 max 1 at bits 3dc7196d
+worker 7: 0=267386829 1=50 2+=0 max 1 at bits 3e98ec00
+seconds 1082

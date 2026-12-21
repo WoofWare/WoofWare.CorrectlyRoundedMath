@@ -1,0 +1,35 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.68p-143: host 0x1.695b9ap-48 ref 0x1.695b9cp-48
+float disagreement at 0x1.04p-143: host 0x1.443606p-48 ref 0x1.443604p-48
+float disagreement at -0x1.68p-143: host -0x1.695b9ap-48 ref -0x1.695b9cp-48
+float disagreement at -0x1.04p-143: host -0x1.443606p-48 ref -0x1.443604p-48
+float disagreement at 0x1.44p-142: host 0x1.b791fcp-48 ref 0x1.b791fep-48
+float disagreement at 0x1.72p-142: host 0x1.cb75a2p-48 ref 0x1.cb75ap-48
+float disagreement at 0x1.58p-141: host 0x1.1a7f1p-47 ref 0x1.1a7f0ep-47
+float disagreement at -0x1.58p-141: host -0x1.1a7f1p-47 ref -0x1.1a7f0ep-47
+float disagreement at 0x1.04p-140: host 0x1.443606p-47 ref 0x1.443604p-47
+float disagreement at 0x1.fp-143: host 0x1.9218c4p-48 ref 0x1.9218c2p-48
+float disagreement at -0x1.fp-143: host -0x1.9218c4p-48 ref -0x1.9218c2p-48
+float disagreement at 0x1.38p-142: host 0x1.b21336p-48 ref 0x1.b21338p-48
+float disagreement at 0x1.58p-144: host 0x1.1a7f1p-48 ref 0x1.1a7f0ep-48
+float disagreement at -0x1.58p-144: host -0x1.1a7f1p-48 ref -0x1.1a7f0ep-48
+float disagreement at 0x1.4cp-143: host 0x1.5fbc3ep-48 ref 0x1.5fbc4p-48
+float disagreement at 0x1.3ep-142: host 0x1.b4d708p-48 ref 0x1.b4d706p-48
+float disagreement at -0x1.3ep-142: host -0x1.b4d708p-48 ref -0x1.b4d706p-48
+float disagreement at 0x1.5ep-142: host 0x1.c306fp-48 ref 0x1.c306f2p-48
+float disagreement at 0x1.94p-143: host 0x1.778488p-48 ref 0x1.77848ap-48
+float disagreement at -0x1.94p-143: host -0x1.778488p-48 ref -0x1.77848ap-48
+float disagreement at 0x1.3ap-142: host 0x1.b30026p-48 ref 0x1.b30028p-48
+float disagreement at 0x1.18p-143: host 0x1.4c51d4p-48 ref 0x1.4c51d2p-48
+float disagreement at -0x1.18p-143: host -0x1.4c51d4p-48 ref -0x1.4c51d2p-48
+float disagreement at 0x1.1cp-142: host 0x1.a4ae4ep-48 ref 0x1.a4ae4cp-48
+worker 0: 0=478168706 1=56605054 2+=0 max 1 at bits 00000158; midpoints 0 witnesses 0; exact cubes 5478, host misses 0; NaN mismatches 0
+worker 4: 0=477966470 1=56807290 2+=0 max 1 at bits 0000007c; midpoints 0 witnesses 0; exact cubes 1509, host misses 0; NaN mismatches 0
+worker 7: 0=478176210 1=56597550 2+=0 max 1 at bits 0000009f; midpoints 0 witnesses 0; exact cubes 588, host misses 0; NaN mismatches 0
+worker 1: 0=478140522 1=56633238 2+=0 max 1 at bits 00000041; midpoints 0 witnesses 0; exact cubes 504, host misses 0; NaN mismatches 0
+worker 3: 0=478132500 1=56641260 2+=0 max 1 at bits 0000002b; midpoints 0 witnesses 0; exact cubes 504, host misses 0; NaN mismatches 0
+worker 2: 0=478137286 1=56636474 2+=0 max 1 at bits 0000005a; midpoints 0 witnesses 0; exact cubes 850, host misses 0; NaN mismatches 0
+worker 6: 0=477990312 1=56783448 2+=0 max 1 at bits 00000046; midpoints 0 witnesses 0; exact cubes 935, host misses 0; NaN mismatches 0
+worker 5: 0=477985912 1=56787848 2+=0 max 1 at bits 00000065; midpoints 0 witnesses 0; exact cubes 588, host misses 0; NaN mismatches 0
+seconds 215

@@ -1,0 +1,26 @@
+not glibc
+aarch64
+near x=0x1.86fbc4p-10 (bits 3ac37de2): tanh 0x6.1beec4000001425c9f2b73aa87a018p-12, 9.38e-09 ulp from a midpoint
+near x=0x1.b79208p-10 (bits 3adbc904): tanh 0x6.de47b3fffff8263894aba0c4714228p-12, 5.85e-08 ulp from a midpoint
+near x=0x1.916c0ap-8 (bits 3bc8b605): tanh 0x1.916ac1000001aea3b4e90781ece80cp-8, 5.01e-08 ulp from a midpoint
+near x=0x1.2d5c5cp-6 (bits 3c96ae2e): tanh 0x4.b54ea4000004a36f640aaf31414740p-8, 3.46e-08 ulp from a midpoint
+near x=0x1.a83722p-6 (bits 3cd41b91): tanh 0x6.a07b7c000003273dbbae5908cab360p-8, 2.35e-08 ulp from a midpoint
+near x=0x1.f860aap-5 (bits 3d7c3055): tanh 0xf.bdee08000009339dbad08f2340eec0p-8, 3.43e-08 ulp from a midpoint
+near x=0x1.dc0accp-2 (bits 3eee0566): tanh 0x6.f1e5f3fffffdb6dcd674716564c2f0p-4, 1.7e-08 ulp from a midpoint
+near x=0x1.ed5fdcp-2 (bits 3ef6afee): tanh 0x7.29bfec000007d4a50ff0b8e0e1d668p-4, 5.83e-08 ulp from a midpoint
+near x=0x1.416cfep-1 (bits 3f20b67f): tanh 0x8.e786a800000bd4f6c8cfb8b31866f0p-4, 4.41e-08 ulp from a midpoint
+near x=0x1.2ff78ep+0 (bits 3f97fbc7): tanh 0xd.46b447fffff20eddac369b67010ae0p-4, 5.19e-08 ulp from a midpoint
+near x=0x1.f178fcp+0 (bits 3ff8bc7e): tanh 0xf.5b4de800000c5049196895014e5830p-4, 4.59e-08 ulp from a midpoint
+near x=0x1.279b08p+1 (bits 4013cd84): tanh 0xf.affb37fffff2c1e2f126e13931bb40p-4, 4.93e-08 ulp from a midpoint
+near x=0x1.4ddf04p+2 (bits 40a6ef82): tanh 0xf.ffc24800000a6408b5af2e8e9a8830p-4, 3.87e-08 ulp from a midpoint
+near x=0x1.5969ap+2 (bits 40acb4d0): tanh 0xf.ffd4f8000006e800d41cef760d3700p-4, 2.57e-08 ulp from a midpoint
+near x=0x1.8bd194p+2 (bits 40c5e8ca): tanh 0xf.fff717fffff6e4d8ab3b14c8772b50p-4, 3.39e-08 ulp from a midpoint
+worker 5: 2 within 2^-24 ulp; nearest at bits 3d7c3055, 3.43e-08 ulp
+worker 3: 0 within 2^-24 ulp; nearest at bits 39b89ba3, 6.4e-08 ulp
+worker 1: 1 within 2^-24 ulp; nearest at bits 3cd41b91, 2.35e-08 ulp
+worker 4: 2 within 2^-24 ulp; nearest at bits 4013cd84, 4.93e-08 ulp
+worker 2: 3 within 2^-24 ulp; nearest at bits 3ac37de2, 9.38e-09 ulp
+worker 6: 4 within 2^-24 ulp; nearest at bits 3eee0566, 1.7e-08 ulp
+worker 7: 2 within 2^-24 ulp; nearest at bits 3f20b67f, 4.41e-08 ulp
+worker 0: 1 within 2^-24 ulp; nearest at bits 40acb4d0, 2.57e-08 ulp
+seconds 29

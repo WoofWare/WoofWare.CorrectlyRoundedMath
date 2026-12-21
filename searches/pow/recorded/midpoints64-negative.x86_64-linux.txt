@@ -1,0 +1,35 @@
+glibc 2.44
+x86_64
+pow2 bases: 55 pairs, 0 not NaN
+k=1 p=3: 18441280 pairs, 0 not NaN
+k=1 p=5: 47925 pairs, 0 not NaN
+k=1 p=7: 2920 pairs, 0 not NaN
+k=1 p=9: 454 pairs, 0 not NaN
+k=1 p=11: 186 pairs, 0 not NaN
+k=1 p=13: 157 pairs, 0 not NaN
+k=1 p=17: 121 pairs, 0 not NaN
+k=1 p=19: 108 pairs, 0 not NaN
+k=1 p=23: 89 pairs, 0 not NaN
+k=1 p=25: 1 pairs, 0 not NaN
+k=2 p=5: 47925 pairs, 0 not NaN
+k=2 p=7: 2920 pairs, 0 not NaN
+k=2 p=9: 454 pairs, 0 not NaN
+k=2 p=11: 186 pairs, 0 not NaN
+k=2 p=13: 157 pairs, 0 not NaN
+k=2 p=17: 121 pairs, 0 not NaN
+k=2 p=19: 108 pairs, 0 not NaN
+k=2 p=23: 89 pairs, 0 not NaN
+k=2 p=25: 1 pairs, 0 not NaN
+k=3 p=9: 454 pairs, 0 not NaN
+k=3 p=11: 186 pairs, 0 not NaN
+k=3 p=13: 157 pairs, 0 not NaN
+k=3 p=17: 121 pairs, 0 not NaN
+k=3 p=19: 108 pairs, 0 not NaN
+k=3 p=23: 89 pairs, 0 not NaN
+k=3 p=25: 1 pairs, 0 not NaN
+k=4 p=17: 121 pairs, 0 not NaN
+k=4 p=19: 108 pairs, 0 not NaN
+k=4 p=23: 89 pairs, 0 not NaN
+k=4 p=25: 1 pairs, 0 not NaN
+negative: 18546692 pairs, 0 not NaN
+seconds 8

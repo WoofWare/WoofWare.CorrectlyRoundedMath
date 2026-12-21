@@ -1,0 +1,4 @@
+glibc 2.44
+x86_64
+representable: 332983672 pairs, 0 inexact
+seconds 20

@@ -1,0 +1,11 @@
+glibc 2.44, glibc sincos
+x86_64 fma-hw 16384
+worker 0: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 1: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 2: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 6: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 3: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 4: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 5: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+worker 7: sin differs 0, cos differs 0, NaN arguments differing 0; differing sincosf sines 0/1/2+ ulp from mpfr 0/0/0, cosines 0/0/0
+seconds 10

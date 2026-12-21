@@ -1,0 +1,37 @@
+glibc 2.44
+x86_64
+double disagreement at 0x1.7e55ad933f62ep+157: host 0x1.70ae6f0662b77p+52 ref 0x1.70ae6f0662b76p+52
+exact cube missed: cbrt(-0x1.d7fc887p-677) host -0x1.8b7fffffffffep-226 exact -0x1.8b8p-226
+double disagreement at -0x1.d7fc887p-677: host -0x1.8b7fffffffffep-226 ref -0x1.8b8p-226
+double disagreement at -0x1.b000000000001p+475: host -0x1.8000000000001p+158 ref -0x1.8p+158
+double disagreement at -0x1.9d65cb143494cp+179: host -0x1.dcc35a828f3bap+59 ref -0x1.dcc35a828f3bbp+59
+double disagreement at -0x0.47a3bf7974d7fp-1022: host -0x1.a5f0bda067bc5p-342 ref -0x1.a5f0bda067bc4p-342
+exact cube missed: cbrt(0x1.d6255d6p+552) host 0x1.3980000000001p+184 exact 0x1.398p+184
+double disagreement at 0x1.d6255d6p+552: host 0x1.3980000000001p+184 ref 0x1.398p+184
+exact cube missed: cbrt(0x1.331p+600) host 0x1.1000000000001p+200 exact 0x1.1p+200
+exact cube missed: cbrt(-0x1.e4eb79acp-921) host -0x1.3cbffffffffffp-307 exact -0x1.3ccp-307
+exact cube missed: cbrt(0x1.9bfccp+846) host 0x1.2c00000000001p+282 exact 0x1.2cp+282
+exact cube missed: cbrt(0x1.5d85cp+570) host 0x1.1bfffffffffffp+190 exact 0x1.1cp+190
+exact cube missed: cbrt(0x1.b332474p+755) host 0x1.e500000000001p+251 exact 0x1.e5p+251
+exact cube missed: cbrt(0x1.1ce684872p-619) host 0x1.a51ffffffffffp-207 exact 0x1.a52p-207
+double ulp 0: 2731127
+double ulp 1: 2899292
+double ulp 2: 364766
+double ulp 3: 4815
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 3 at -0x0.f329f268584edp-1022
+double exact cubes 1000000, host not exact on 454523
+small cube missed: cbrt(0x1p-450) host 0x1.fffffffffffffp-151 exact 0x1p-150
+small cube missed: cbrt(0x1p-447) host 0x1.fffffffffffffp-150 exact 0x1p-149
+small cube missed: cbrt(0x1.bp+4) host 0x1.8000000000001p+1 exact 0x1.8p+1
+small cube missed: cbrt(0x1.bp+454) host 0x1.8000000000001p+151 exact 0x1.8p+151
+small cube missed: cbrt(0x1p-444) host 0x1.fffffffffffffp-149 exact 0x1p-148
+small cube missed: cbrt(0x1.f4p-444) host 0x1.3ffffffffffffp-148 exact 0x1.4p-148
+small cube missed: cbrt(0x1.bp+7) host 0x1.8000000000001p+2 exact 0x1.8p+2
+small cube missed: cbrt(0x1.bp+457) host 0x1.8000000000001p+152 exact 0x1.8p+152
+double small-integer cubes (n <= 200000, times 2^0, 2^150, 2^-150) host misses: 278660
+double NaN arguments not returned quieted with sign and payload: 0
+seconds 3

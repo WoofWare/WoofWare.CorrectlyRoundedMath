@@ -1,0 +1,52 @@
+glibc 2.44
+x86_64 fma-hw 16384
+near x=0x1.a88a5p+6 (bits 42d44528): sin -0xa.0c9a680000023c11e841b07740e510p-4, 8.32e-09 ulp from a midpoint
+near x=0x1.0ca1d4p-5 (bits 3d0650ea): sin 0x8.64ac07fffffc2a39ab8b18bd8c29d0p-8, 1.43e-08 ulp from a midpoint
+near x=0x1.33333p+13 (bits 46199998): sin -0x5.8fd2ebffffffe971ff76f817b98fe0p-4, 6.56e-10 ulp from a midpoint
+near x=0x1.9eab2ep-4 (bits 3dcf5597): sin 0x1.9df5f10000002f4b7421dfe9e955b6p-4, 5.51e-09 ulp from a midpoint
+near x=0x1.e7061ep-2 (bits 3ef3830f): sin 0x7.537a2bffffff65be0ee910bf7cbdc8p-4, 4.49e-09 ulp from a midpoint
+near x=0x1.e35bc6p+7 (bits 4371ade3): sin 0x3.8b6956000000239ddcce64adb7973cp-4, 2.07e-09 ulp from a midpoint
+near x=0x1.515766p+12 (bits 45a8abb3): sin 0x3.46b7860000004e106765a72856fd38p-4, 4.54e-09 ulp from a midpoint
+near x=0x1.cf9736p+19 (bits 4967cb9b): sin 0x6.4efc2bffffff342cbb6d446e2f22b0p-4, 5.93e-09 ulp from a midpoint
+near x=0x1.30f266p+22 (bits 4a987933): sin -0xf.0f3188000002c3b9a424760e72eb30p-4, 1.03e-08 ulp from a midpoint
+near x=0x1.4b4f2cp+22 (bits 4aa5a796): sin 0xf.ff1078000001d9125bc5cdd573ec60p-4, 6.88e-09 ulp from a midpoint
+near x=0x1.f28fe6p+28 (bits 4df947f3): sin -0x9.f1f908000002d99b6d82a18b00cf70p-4, 1.06e-08 ulp from a midpoint
+near x=0x1.9a238ep+30 (bits 4ecd11c7): sin 0xb.7516b800000266cc4d4f3e8aacfa80p-4, 8.95e-09 ulp from a midpoint
+near x=0x1.8bb956p+31 (bits 4f45dcab): sin 0xb.539dd7fffffc6c28311d63eb8b0b80p-4, 1.33e-08 ulp from a midpoint
+near x=0x1.6ad26ep+32 (bits 4fb56937): sin -0xf.ffcb68000001059d4cb5d5a09b7da0p-4, 3.81e-09 ulp from a midpoint
+near x=0x1.328bdap+37 (bits 521945ed): sin -0x1.2673ff00000053db012333c70bb522p-4, 9.76e-09 ulp from a midpoint
+near x=0x1.db0e6p+67 (bits 616d8730): sin 0xe.7ef0080000027808ab91e4b70bd630p-4, 9.2e-09 ulp from a midpoint
+near x=0x1.95f654p+44 (bits 55cafb2a): sin -0xf.e7a1680000005719cd388e0aa69af0p-4, 1.27e-09 ulp from a midpoint
+near x=0x1.b4ae5cp+44 (bits 55da572e): sin 0x1.3daee5000000705c9d58909762046ap-4, 1.31e-08 ulp from a midpoint
+near x=0x1.8d9d8p+73 (bits 6446cec0): sin -0xe.995bc8000000ced9ef1491734784b0p-4, 3.01e-09 ulp from a midpoint
+near x=0x1.bf610ap+50 (bits 58dfb085): sin -0xd.585ad8000001d411f41ea3724b01a0p-4, 6.81e-09 ulp from a midpoint
+near x=0x1.26be98p+54 (bits 5a935f4c): sin 0xd.f0fa78000001c4e1648551b77eb950p-4, 6.59e-09 ulp from a midpoint
+near x=0x1.5bad12p+60 (bits 5dadd689): sin -0xf.4fc9d8000000ff9fe025c1614e5df0p-4, 3.72e-09 ulp from a midpoint
+near x=0x1.cf1242p+60 (bits 5de78921): sin -0x3.292ce6000000c9b5d8155fb3b1ee40p-4, 1.17e-08 ulp from a midpoint
+near x=0x1.411b04p+63 (bits 5f208d82): sin 0xa.c768780000009fc281ae509101d960p-4, 2.32e-09 ulp from a midpoint
+near x=0x1.bf908ep+68 (bits 61dfc847): sin -0x8.094df7ffffff0a874c8679adb5d750p-4, 3.57e-09 ulp from a midpoint
+near x=0x1.cb48c2p+74 (bits 64e5a461): sin -0x4.ea7b84000001a67a81bc6b6d4dec20p-4, 1.23e-08 ulp from a midpoint
+near x=0x1.099de2p+75 (bits 6504cef1): sin -0x9.41a4f8000003026e29301a1966fa60p-4, 1.12e-08 ulp from a midpoint
+near x=0x1.79dd1ep+75 (bits 653cee8f): sin 0xb.0df397fffffee8e138abc69f6d1950p-4, 4.06e-09 ulp from a midpoint
+near x=0x1.0a371ap+79 (bits 67051b8d): sin -0x3.f33d25ffffff22419b1fa3a47f8f3cp-4, 1.29e-08 ulp from a midpoint
+near x=0x1.524856p+80 (bits 67a9242b): sin -0xf.fab8080000006022de7c54e1608ca0p-4, 1.4e-09 ulp from a midpoint
+near x=0x1.02f61p+118 (bits 7a817b08): sin 0x2.6d24f9ffffffb8e63e8a7cee99a468p-4, 4.14e-09 ulp from a midpoint
+near x=0x1.7ec1fep+85 (bits 6a3f60ff): sin -0xf.9ee5e800000157dceec2199a675690p-4, 5e-09 ulp from a midpoint
+worker 0: 5 within 2^-26 ulp; nearest at bits 46199998, 6.56e-10 ulp
+near x=0x1.e68b32p+91 (bits 6d734599): sin -0xd.b513480000012cbc24a2ebd8f6dc90p-4, 4.38e-09 ulp from a midpoint
+near x=0x1.9d505cp+92 (bits 6dcea82e): sin 0xc.0f5e08000002d53a3410c5ad363ff0p-4, 1.06e-08 ulp from a midpoint
+near x=0x1.c920a6p+93 (bits 6e649053): sin -0x6.f90d34000001c9d1e22593eb186398p-4, 1.33e-08 ulp from a midpoint
+near x=0x1.487e0cp+103 (bits 73243f06): sin 0x4.a1d41c000000101e215fa624c07810p-4, 4.69e-10 ulp from a midpoint
+near x=0x1.a3eda6p+116 (bits 79d1f6d3): sin -0xf.a88ee7ffffff29cc73d9e9ce7e0820p-4, 3.12e-09 ulp from a midpoint
+near x=0x1.b559b6p+117 (bits 7a5aacdb): sin 0x6.d41ddbffffff9b557861315072ef98p-4, 2.93e-09 ulp from a midpoint
+near x=0x1.5d2c94p+121 (bits 7c2e964a): sin -0x7.a52f63fffffea363f8691ca88c2210p-4, 1.01e-08 ulp from a midpoint
+near x=0x1.bad704p+121 (bits 7c5d6b82): sin 0x5.06ee74000001a85024854737bdea18p-4, 1.23e-08 ulp from a midpoint
+near x=0x1.54594ep+127 (bits 7f2a2ca7): sin 0x7.ee01e40000014673d8599e59fd3c58p-4, 9.5e-09 ulp from a midpoint
+worker 2: 5 within 2^-26 ulp; nearest at bits 55cafb2a, 1.27e-09 ulp
+worker 7: 8 within 2^-26 ulp; nearest at bits 61dfc847, 3.57e-09 ulp
+worker 1: 5 within 2^-26 ulp; nearest at bits 5dadd689, 3.72e-09 ulp
+worker 6: 4 within 2^-26 ulp; nearest at bits 73243f06, 4.69e-10 ulp
+worker 3: 10 within 2^-26 ulp; nearest at bits 67a9242b, 1.4e-09 ulp
+worker 5: 3 within 2^-26 ulp; nearest at bits 58dfb085, 6.81e-09 ulp
+worker 4: 1 within 2^-26 ulp; nearest at bits 5a935f4c, 6.59e-09 ulp
+seconds 602

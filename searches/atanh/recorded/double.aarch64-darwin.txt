@@ -1,0 +1,20 @@
+not glibc
+aarch64
+double disagreement at 0x1.c03965c90bae2p-2: host 0x1.e0abdef6b5c24p-2 ref 0x1.e0abdef6b5c25p-2
+double disagreement at 0x1.692b54b84d0a6p-4: host 0x1.6a1c145a242d2p-4 ref 0x1.6a1c145a242d1p-4
+double disagreement at 0x1.d53d95603c32fp-2: host 0x1.faf7798be90b7p-2 ref 0x1.faf7798be90b6p-2
+double disagreement at -0x1.a45ec918dc0b4p-1: host -0x1.28f4e90d539abp+0 ref -0x1.28f4e90d539acp+0
+double disagreement at -0x1.8a149fa306064p-17: host -0x1.8a149fa353d84p-17 ref -0x1.8a149fa353d85p-17
+double disagreement at -0x1.0ae1572020bf6p-1: host -0x1.27f6d95c9e7c1p-1 ref -0x1.27f6d95c9e7cp-1
+double ulp 0: 5494295
+double ulp 1: 505582
+double ulp 2: 123
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 2 at -0x1.ff1ffcd0ede6fp-10
+double domain error result 7ff8000000000000: 600000
+double NaN arguments not returned quieted with sign and payload: 0
+seconds 7

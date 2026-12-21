@@ -1,0 +1,35 @@
+not glibc
+cpus 18
+float disagreement at 0x1.fffffp-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffe4p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffff4p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffe8p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffff8p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffeep-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffffep-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffe6p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffff6p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffecp-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffffcp-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffeap-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffffap-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.ffffe2p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.fffff2p-25: host 0x1.000002p+0 ref 0x1p+0
+float disagreement at 0x1.7ffff4p-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7fffe8p-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7ffffp-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7fffeep-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7ffff6p-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7fffecp-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7fffeap-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.7ffff2p-23: host 0x1.000004p+0 ref 0x1.000002p+0
+float disagreement at 0x1.3ffffp-22: host 0x1.000006p+0 ref 0x1.000004p+0
+worker 5: 0=534518293 1=255467 2+=0 max 1 at bits 337ffff5
+worker 2: 0=534518907 1=254853 2+=0 max 1 at bits 337ffff2
+worker 6: 0=534518370 1=255390 2+=0 max 1 at bits 337ffff6
+worker 3: 0=534517959 1=255801 2+=0 max 1 at bits 337ffff3
+worker 4: 0=534518366 1=255394 2+=0 max 1 at bits 337ffff4
+worker 7: 0=534518569 1=255191 2+=0 max 1 at bits 337ffff7
+worker 0: 0=534519002 1=254758 2+=0 max 1 at bits 337ffff8
+worker 1: 0=534518758 1=255002 2+=0 max 1 at bits 337ffff1
+seconds 166

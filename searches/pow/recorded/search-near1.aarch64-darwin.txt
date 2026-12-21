@@ -1,0 +1,2399 @@
+not glibc
+aarch64
+host x=0x1.000002p+0 y=0x1.f65794p+28 bits 3f800001 4dfb2bca host 6cc0c75a cr 6cc0c75b ulps 1
+host x=0x1.000002p+0 y=-0x1.77ae5cp+28 bits 3f800001 cdbbd72e host 1d984edb cr 1d984eda ulps 1
+host x=0x1.000002p+0 y=0x1.5bcb26p+21 bits 3f800001 4a2de593 host 3fb3c4d9 cr 3fb3c4da ulps 1
+host x=0x1.000002p+0 y=0x1.5fc844p+26 bits 3f800001 4cafe422 host 47684c22 cr 47684c21 ulps 1
+host x=0x1.000002p+0 y=-0x1.48b624p+27 bits 3f800001 cd245b12 host 30a458ca cr 30a458c9 ulps 1
+host x=0x1.000002p+0 y=0x1.4f1818p+29 bits 3f800001 4e278c0c host 7be844a7 cr 7be844a8 ulps 1
+host x=0x1.000002p+0 y=0x1.ee68a6p+27 bits 3f800001 4d773453 host 55bf5977 cr 55bf5976 ulps 1
+host x=0x1.000002p+0 y=-0x1.07c814p+28 bits 3f800001 cd83e40a host 27ac803c cr 27ac803b ulps 1
+host x=0x1.000002p+0 y=0x1.a4fcd2p+28 bits 3f800001 4dd27e69 host 65721ee0 cr 65721ee1 ulps 1
+host x=0x1.000002p+0 y=-0x1.4111f6p+29 bits 3f800001 ce2088fb host 0592df7b cr 0592df7a ulps 1
+host x=0x1.000002p+0 y=-0x1.2e4b04p+29 bits 3f800001 ce172582 host 08fae0cc cr 08fae0cb ulps 1
+host x=0x1.000002p+0 y=0x1.f1d87p+28 bits 3f800001 4df8ec38 host 6c5bc6b6 cr 6c5bc6b7 ulps 1
+host x=0x1.000002p+0 y=-0x1.13ed84p+24 bits 3f800001 cb89f6c2 host 3ded34fe cr 3ded34ff ulps 1
+host x=0x1.000002p+0 y=0x1.a48a7ep+25 bits 3f800001 4c52453f host 4432832e cr 4432832d ulps 1
+host x=0x1.000002p+0 y=0x1.01539ep+29 bits 3f800001 4e00a9cf host 6de08f60 cr 6de08f61 ulps 1
+host x=0x1.000002p+0 y=-0x1.a0feb6p+23 bits 3f800001 cb507f5b host 3e48dafd cr 3e48dafc ulps 1
+host x=0x1.000002p+0 y=-0x1.aac098p+26 bits 3f800001 ccd5604c host 35d8cc37 cr 35d8cc36 ulps 1
+host x=0x1.000002p+0 y=0x1.4d4b74p+29 bits 3f800001 4e26a5ba host 7b941fb0 cr 7b941fb1 ulps 1
+host x=0x1.000002p+0 y=-0x1.f49e1ap+28 bits 3f800001 cdfa4f0d host 1252de0d cr 1252de0c ulps 1
+host x=0x1.000002p+0 y=0x1.61d6e4p+29 bits 3f800001 4e30eb72 host 7f44ccc2 cr 7f44ccc3 ulps 1
+host x=0x1.000004p+0 y=0x1.72411ep+27 bits 3f800002 4d39208f host 60da59fe cr 60da59ff ulps 1
+host x=0x1.000004p+0 y=0x1.7913e8p+26 bits 3f800002 4cbc89f4 host 50800b92 cr 50800b91 ulps 1
+host x=0x1.000004p+0 y=-0x1.d6e40ep+27 bits 3f800002 cd6b7207 host 150764ff cr 150764fe ulps 1
+host x=0x1.000004p+0 y=-0x1.7033d2p+26 bits 3f800002 ccb819e9 host 2eded325 cr 2eded324 ulps 1
+host x=0x1.000004p+0 y=0x1.384dbap+21 bits 3f800002 4a1c26dd host 3feb9152 cr 3feb9153 ulps 1
+host x=0x1.000004p+0 y=-0x1.09f20ap+27 bits 3f800002 cd04f905 host 27839e9d cr 27839e9c ulps 1
+host x=0x1.000004p+0 y=0x1.bf28e2p+27 bits 3f800002 4d5f9471 host 67c76139 cr 67c7613a ulps 1
+host x=0x1.000004p+0 y=0x1.e6b27cp+27 bits 3f800002 4d73593e host 6b5a30c9 cr 6b5a30ca ulps 1
+host x=0x1.000004p+0 y=0x1.23c9aep+26 bits 3f800002 4c91e4d7 host 4c9eb01c cr 4c9eb01d ulps 1
+host x=0x1.000004p+0 y=-0x1.5d9eecp+27 bits 3f800002 cd2ecf76 host 1ff75ce6 cr 1ff75ce7 ulps 1
+host x=0x1.000004p+0 y=0x1.f72a7p+26 bits 3f800002 4cfb9538 host 5625620e cr 5625620d ulps 1
+host x=0x1.000004p+0 y=-0x1.10aeb6p+28 bits 3f800002 cd88575b host 0e48eff6 cr 0e48eff5 ulps 1
+host x=0x1.000004p+0 y=0x1.39dbcp+27 bits 3f800002 4d1cede0 host 5bc20b2e cr 5bc20b2f ulps 1
+host x=0x1.000004p+0 y=0x1.1f586ap+28 bits 3f800002 4d8fac35 host 73472dd3 cr 73472dd4 ulps 1
+host x=0x1.000004p+0 y=0x1.ee05dep+27 bits 3f800002 4d7702ef host 6c084a5e cr 6c084a5f ulps 1
+host x=0x1.000004p+0 y=0x1.b2bd06p+22 bits 3f800002 4ad95e83 host 40aed9c7 cr 40aed9c8 ulps 1
+host x=0x1.000004p+0 y=0x1.7d915p+27 bits 3f800002 4d3ec8a8 host 61e08566 cr 61e08567 ulps 1
+host x=0x1.000004p+0 y=-0x1.fda9dcp+27 bits 3f800002 cd7ed4ee host 1188224b cr 1188224a ulps 1
+host x=0x1.000004p+0 y=-0x1.c7254ap+24 bits 3f800002 cbe392a5 host 3a55ca82 cr 3a55ca83 ulps 1
+host x=0x1.000004p+0 y=0x1.4a9bdap+27 bits 3f800002 4d254ded host 5d44d98d cr 5d44d98e ulps 1
+host x=0x1.000006p+0 y=0x1.655e9ep+27 bits 3f800003 4d32af4f host 6fcbb54d cr 6fcbb54e ulps 1
+host x=0x1.000006p+0 y=0x1.3fb3dap+26 bits 3f800003 4c9fd9ed host 55173b2f cr 55173b30 ulps 1
+host x=0x1.000006p+0 y=-0x1.d076eap+25 bits 3f800003 cc683b75 host 2fc0ab17 cr 2fc0ab16 ulps 1
+host x=0x1.000006p+0 y=0x1.77bcacp+27 bits 3f800003 4d3bde56 host 72474e42 cr 72474e43 ulps 1
+host x=0x1.000006p+0 y=-0x1.7f508ep+27 bits 3f800003 cd3fa847 host 0b9ed51b cr 0b9ed51c ulps 1
+host x=0x1.000006p+0 y=-0x1.f9de0ep+25 bits 3f800003 cc7cef07 host 2e5d544a cr 2e5d5449 ulps 1
+host x=0x1.000006p+0 y=0x1.ac45a6p+27 bits 3f800003 4d5622d3 host 7966b241 cr 7966b242 ulps 1
+host x=0x1.000006p+0 y=-0x1.6af2eap+27 bits 3f800003 cd357975 host 0e62096b cr 0e62096a ulps 1
+host x=0x1.000006p+0 y=0x1.7373aep+21 bits 3f800003 4a39b9d7 host 403e04b4 cr 403e04b5 ulps 1
+host x=0x1.000006p+0 y=-0x1.1612b8p+26 bits 3f800003 cc8b095c host 2ca7b753 cr 2ca7b754 ulps 1
+host x=0x1.000006p+0 y=-0x1.ac3344p+27 bits 3f800003 cd5619a2 host 058ff703 cr 058ff704 ulps 1
+host x=0x1.000006p+0 y=-0x1.f22d2p+25 bits 3f800003 cc791690 host 2e9eb39e cr 2e9eb39f ulps 1
+host x=0x1.000006p+0 y=0x1.c5d1bp+27 bits 3f800003 4d62e8d8 host 7cd8d5e0 cr 7cd8d5df ulps 1
+host x=0x1.000006p+0 y=0x1.2175fp+26 bits 3f800003 4c90baf8 host 530e0e7c cr 530e0e7b ulps 1
+host x=0x1.000006p+0 y=0x1.7bbaep+22 bits 3f800003 4abddd70 host 41140d81 cr 41140d82 ulps 1
+host x=0x1.000006p+0 y=-0x1.4aa20ep+23 bits 3f800003 cb255107 host 3caa1631 cr 3caa1632 ulps 1
+host x=0x1.000006p+0 y=0x1.505e2ap+27 bits 3f800003 4d282f15 host 6cfe1a6c cr 6cfe1a6d ulps 1
+host x=0x1.000006p+0 y=-0x1.c14f26p+26 bits 3f800003 cce0a793 host 211618cc cr 211618cb ulps 1
+host x=0x1.000006p+0 y=0x1.4b02c8p+27 bits 3f800003 4d258164 host 6c3a21d8 cr 6c3a21d7 ulps 1
+host x=0x1.000006p+0 y=0x1.36448cp+27 bits 3f800003 4d1b2246 host 6973b7a3 cr 6973b7a4 ulps 1
+host x=0x1.000008p+0 y=-0x1.32de6ep+26 bits 3f800004 cc996f37 host 23ca48bd cr 23ca48bc ulps 1
+host x=0x1.000008p+0 y=-0x1.5abc14p+26 bits 3f800004 ccad5e0a host 2031699f cr 2031699e ulps 1
+host x=0x1.000008p+0 y=-0x1.049e66p+27 bits 3f800004 cd024f33 host 1080262f cr 1080262e ulps 1
+host x=0x1.000008p+0 y=0x1.a59994p+26 bits 3f800004 4cd2ccca host 6582b069 cr 6582b06a ulps 1
+host x=0x1.000008p+0 y=0x1.7cd696p+26 bits 3f800004 4cbe6b4b host 61ccf466 cr 61ccf467 ulps 1
+host x=0x1.000008p+0 y=0x1.5e0336p+25 bits 3f800004 4c2f019b host 4f3cb772 cr 4f3cb773 ulps 1
+host x=0x1.000008p+0 y=-0x1.c77b14p+26 bits 3f800004 cce3bd8a host 166854bd cr 166854bc ulps 1
+host x=0x1.000008p+0 y=0x1.754c32p+24 bits 3f800004 4bbaa619 host 47e38449 cr 47e38448 ulps 1
+host x=0x1.000008p+0 y=-0x1.10b7c6p+26 bits 3f800004 cc885be3 host 26e1cda5 cr 26e1cda6 ulps 1
+host x=0x1.000008p+0 y=0x1.090ec2p+27 bits 3f800004 4d048761 host 6f41eb72 cr 6f41eb73 ulps 1
+host x=0x1.000008p+0 y=-0x1.8180eap+24 bits 3f800004 cbc0c075 host 36c4b403 cr 36c4b402 ulps 1
+host x=0x1.000008p+0 y=-0x1.e3c24ap+24 bits 3f800004 cbf1e125 host 3492076a cr 34920769 ulps 1
+host x=0x1.000008p+0 y=-0x1.ebf652p+23 bits 3f800004 cb75fb29 host 39f08a67 cr 39f08a68 ulps 1
+host x=0x1.000008p+0 y=-0x1.2ae2a6p+26 bits 3f800004 cc957153 host 24892ef3 cr 24892ef4 ulps 1
+host x=0x1.000008p+0 y=-0x1.e525d8p+26 bits 3f800004 ccf292ec host 13b6467b cr 13b6467a ulps 1
+host x=0x1.000008p+0 y=0x1.2a5582p+27 bits 3f800004 4d152ac1 host 75422d33 cr 75422d34 ulps 1
+host x=0x1.000008p+0 y=-0x1.23907ap+25 bits 3f800004 cc11c83d host 325165d7 cr 325165d8 ulps 1
+host x=0x1.000008p+0 y=-0x1.5b3cf2p+25 bits 3f800004 cc2d9e79 host 2fce8378 cr 2fce8377 ulps 1
+host x=0x1.000008p+0 y=0x1.4ead14p+27 bits 3f800004 4d27568a host 7bd13775 cr 7bd13776 ulps 1
+host x=0x1.000008p+0 y=0x1.3da106p+27 bits 3f800004 4d1ed083 host 78bcc2d7 cr 78bcc2d8 ulps 1
+host x=0x1.00000ap+0 y=0x1.badc86p+26 bits 3f800005 4cdd6e43 host 71639673 cr 71639672 ulps 1
+host x=0x1.00000ap+0 y=-0x1.401df4p+24 bits 3f800005 cba00efa host 3678f3b3 cr 3678f3b4 ulps 1
+host x=0x1.00000ap+0 y=-0x1.ff93ccp+24 bits 3f800005 cbffc9e6 host 3110000f cr 31100010 ulps 1
+host x=0x1.00000ap+0 y=-0x1.e6e9f6p+24 bits 3f800005 cbf374fb host 31bcaf86 cr 31bcaf87 ulps 1
+host x=0x1.00000ap+0 y=0x1.71ee26p+26 bits 3f800005 4cb8f713 host 6927bcd8 cr 6927bcd9 ulps 1
+host x=0x1.00000ap+0 y=0x1.a39c8cp+26 bits 3f800005 4cd1ce46 host 6ec092a4 cr 6ec092a5 ulps 1
+host x=0x1.00000ap+0 y=0x1.8e7f62p+26 bits 3f800005 4cc73fb1 host 6c6380a0 cr 6c63809f ulps 1
+host x=0x1.00000ap+0 y=0x1.8290bp+26 bits 3f800005 4cc14858 host 6b0d094f cr 6b0d0950 ulps 1
+host x=0x1.00000ap+0 y=0x1.36708ap+25 bits 3f800005 4c1b3845 host 50fe32a9 cr 50fe32aa ulps 1
+host x=0x1.00000ap+0 y=-0x1.04c14p+26 bits 3f800005 cc8260a0 host 22151fa6 cr 22151fa5 ulps 1
+host x=0x1.00000ap+0 y=-0x1.02076ap+27 bits 3f800005 cd0103b5 host 054b9d14 cr 054b9d15 ulps 1
+host x=0x1.00000ap+0 y=0x1.28b106p+25 bits 3f800005 4c145883 host 502dacfa cr 502dacf9 ulps 1
+host x=0x1.00000ap+0 y=0x1.15cb84p+26 bits 3f800005 4c8ae5c2 host 5ec4d560 cr 5ec4d561 ulps 1
+host x=0x1.00000ap+0 y=0x1.c97446p+26 bits 3f800005 4ce4ba23 host 730b151d cr 730b151c ulps 1
+host x=0x1.00000ap+0 y=0x1.03eea8p+27 bits 3f800005 4d01f754 host 7a11daef cr 7a11daee ulps 1
+host x=0x1.00000ap+0 y=0x1.0b9148p+27 bits 3f800005 4d05c8a4 host 7bc62ec0 cr 7bc62ec1 ulps 1
+host x=0x1.00000ap+0 y=-0x1.0f60d8p+27 bits 3f800005 cd07b06c host 02490705 cr 02490704 ulps 1
+host x=0x1.00000ap+0 y=0x1.87892ep+25 bits 3f800005 4c43c497 host 558c1701 cr 558c1702 ulps 1
+host x=0x1.00000ap+0 y=-0x1.d076ap+25 bits 3f800005 cc683b50 host 2548ddcf cr 2548ddce ulps 1
+host x=0x1.00000ap+0 y=-0x1.a8b65p+26 bits 3f800005 ccd45b28 host 0f9960bd cr 0f9960bc ulps 1
+host x=0x1.00000cp+0 y=-0x1.471796p+23 bits 3f800006 cb238bcb host 39f591a0 cr 39f5919f ulps 1
+host x=0x1.00000cp+0 y=0x1.5ea2f8p+26 bits 3f800006 4caf517c host 6ee690b0 cr 6ee690b1 ulps 1
+host x=0x1.00000cp+0 y=0x1.9abee2p+26 bits 3f800006 4ccd5f71 host 770a07ba cr 770a07bb ulps 1
+host x=0x1.00000cp+0 y=-0x1.28a1cap+25 bits 3f800006 cc1450e5 host 2b6b86eb cr 2b6b86ec ulps 1
+host x=0x1.00000cp+0 y=0x1.0d20e6p+23 bits 3f800006 4b069073 host 440931e7 cr 440931e8 ulps 1
+host x=0x1.00000cp+0 y=-0x1.d6d286p+23 bits 3f800006 cb6b6943 host 37874ca6 cr 37874ca5 ulps 1
+host x=0x1.00000cp+0 y=-0x1.aa7622p+22 bits 3f800006 cad53b11 host 3bdd5230 cr 3bdd522f ulps 1
+host x=0x1.00000cp+0 y=-0x1.13edbp+26 bits 3f800006 cc89f6d8 host 1a2444a2 cr 1a2444a1 ulps 1
+host x=0x1.00000cp+0 y=0x1.6d63fp+25 bits 3f800006 4c36b1f8 host 582b414f cr 582b4150 ulps 1
+host x=0x1.00000cp+0 y=-0x1.8ae408p+26 bits 3f800006 ccc57204 host 0a110217 cr 0a110216 ulps 1
+host x=0x1.00000cp+0 y=0x1.309cd4p+24 bits 3f800006 4b984e6a host 49c1fcfe cr 49c1fcff ulps 1
+host x=0x1.00000cp+0 y=0x1.6b0f42p+26 bits 3f800006 4cb587a1 host 709401b5 cr 709401b6 ulps 1
+host x=0x1.00000cp+0 y=0x1.17c492p+24 bits 3f800006 4b8be249 host 48f2227f cr 48f22280 ulps 1
+host x=0x1.00000cp+0 y=0x1.ef4bb4p+25 bits 3f800006 4c77a5da host 60fe3d12 cr 60fe3d13 ulps 1
+host x=0x1.00000cp+0 y=-0x1.3e4b24p+26 bits 3f800006 cc9f2592 host 146ed8be cr 146ed8bd ulps 1
+host x=0x1.00000cp+0 y=0x1.8a5e3ep+24 bits 3f800006 4bc52f1f host 4ccb9bfe cr 4ccb9bff ulps 1
+host x=0x1.00000cp+0 y=0x1.82d57p+23 bits 3f800006 4b416ab8 host 46074e03 cr 46074e02 ulps 1
+host x=0x1.00000cp+0 y=-0x1.8fb314p+25 bits 3f800006 cc47d98a host 247580b6 cr 247580b5 ulps 1
+host x=0x1.00000cp+0 y=0x1.2dbbf6p+25 bits 3f800006 4c16ddfb host 53e076d6 cr 53e076d7 ulps 1
+host x=0x1.00000cp+0 y=0x1.71ad4ap+23 bits 3f800006 4b38d6a5 host 45b50315 cr 45b50316 ulps 1
+host x=0x1.00000ep+0 y=-0x1.ace9d8p+24 bits 3f800007 cbd674ec host 2e8effd2 cr 2e8effd3 ulps 1
+host x=0x1.00000ep+0 y=0x1.ed4deep+24 bits 3f800007 4bf6a6f7 host 52f2428a cr 52f2428b ulps 1
+host x=0x1.00000ep+0 y=0x1.3b594cp+26 bits 3f800007 4c9daca6 host 7137a428 cr 7137a429 ulps 1
+host x=0x1.00000ep+0 y=0x1.7b287ap+25 bits 3f800007 4c3d943d host 5d636891 cr 5d636890 ulps 1
+host x=0x1.00000ep+0 y=0x1.37aa52p+24 bits 3f800007 4b9bd529 host 4bc09d28 cr 4bc09d29 ulps 1
+host x=0x1.00000ep+0 y=-0x1.749be6p+26 bits 3f800007 ccba4df3 host 04a9e6bb cr 04a9e6ba ulps 1
+host x=0x1.00000ep+0 y=-0x1.3481eap+23 bits 3f800007 cb1a40f5 host 396382a8 cr 396382a7 ulps 1
+host x=0x1.00000ep+0 y=0x1.729b7p+24 bits 3f800007 4bb94db8 host 4e1728c1 cr 4e1728c2 ulps 1
+host x=0x1.00000ep+0 y=0x1.64aa46p+26 bits 3f800007 4cb25523 host 77bcac11 cr 77bcac12 ulps 1
+host x=0x1.00000ep+0 y=-0x1.8ee782p+26 bits 3f800007 ccc773c1 host 008a24a0 cr 008a249f ulps 1
+host x=0x1.00000ep+0 y=0x1.e695d4p+25 bits 3f800007 4c734aea host 65dbe17f cr 65dbe180 ulps 1
+host x=0x1.00000ep+0 y=0x1.32aa7ap+26 bits 3f800007 4c99553d host 6fdbdf22 cr 6fdbdf23 ulps 1
+host x=0x1.00000ep+0 y=0x1.486fb2p+26 bits 3f800007 4ca437d9 host 7348fee6 cr 7348fee5 ulps 1
+host x=0x1.00000ep+0 y=0x1.f12ba4p+25 bits 3f800007 4c7895d2 host 66aef554 cr 66aef555 ulps 1
+host x=0x1.00000ep+0 y=0x1.0df16cp+26 bits 3f800007 4c86f8b6 host 6a1222d7 cr 6a1222d8 ulps 1
+host x=0x1.00000ep+0 y=-0x1.1c2a1cp+24 bits 3f800007 cb8e150e host 343f5d23 cr 343f5d22 ulps 1
+host x=0x1.00000ep+0 y=-0x1.7d59cap+26 bits 3f800007 ccbeace5 host 0348d174 cr 0348d173 ulps 1
+host x=0x1.00000ep+0 y=0x1.4887fap+19 bits 3f800007 492443fd host 3fe06987 cr 3fe06988 ulps 1
+host x=0x1.00000ep+0 y=0x1.81c138p+26 bits 3f800007 4cc0e09c host 7c55ccc0 cr 7c55ccc1 ulps 1
+host x=0x1.00000ep+0 y=0x1.68e112p+26 bits 3f800007 4cb47089 host 786d2607 cr 786d2608 ulps 1
+host x=0x1.00001p+0 y=-0x1.38f84p+23 bits 3f800008 cb1c7c20 host 386d3553 cr 386d3554 ulps 1
+host x=0x1.00001p+0 y=0x1.7630a8p+25 bits 3f800008 4c3b1854 host 61328e73 cr 61328e74 ulps 1
+host x=0x1.00001p+0 y=0x1.a98872p+25 bits 3f800008 4c54c439 host 65d5ac12 cr 65d5ac13 ulps 1
+host x=0x1.00001p+0 y=-0x1.4886acp+26 bits 3f800008 cca44356 host 0436317f cr 0436317e ulps 1
+host x=0x1.00001p+0 y=-0x1.56f846p+25 bits 3f800008 cc2b7c23 host 208e046c cr 208e046b ulps 1
+host x=0x1.00001p+0 y=0x1.559506p+25 bits 3f800008 4c2aca83 host 5e41fcf9 cr 5e41fcfa ulps 1
+host x=0x1.00001p+0 y=-0x1.3a45c8p+26 bits 3f800008 cc9d22e4 host 06c8e0ea cr 06c8e0e9 ulps 1
+host x=0x1.00001p+0 y=0x1.51cfeep+25 bits 3f800008 4c28e7f7 host 5df22fb4 cr 5df22fb5 ulps 1
+host x=0x1.00001p+0 y=0x1.b7f5b6p+25 bits 3f800008 4c5bfadb host 67221f62 cr 67221f63 ulps 1
+host x=0x1.00001p+0 y=0x1.e5a52p+24 bits 3f800008 4bf2d290 host 555d4bc1 cr 555d4bc0 ulps 1
+host x=0x1.00001p+0 y=-0x1.8a0a84p+24 bits 3f800008 cbc50542 host 2db149a0 cr 2db1499f ulps 1
+host x=0x1.00001p+0 y=-0x1.421e5ep+26 bits 3f800008 cca10f2f host 056205b1 cr 056205b0 ulps 1
+host x=0x1.00001p+0 y=-0x1.30bdfap+26 bits 3f800008 cc985efd host 088802b4 cr 088802b3 ulps 1
+host x=0x1.00001p+0 y=0x1.d0cc54p+25 bits 3f800008 4c68662a host 69620139 cr 6962013a ulps 1
+host x=0x1.00001p+0 y=0x1.651caep+25 bits 3f800008 4c328e57 host 5fa8f2c9 cr 5fa8f2c8 ulps 1
+host x=0x1.00001p+0 y=0x1.f22cdp+25 bits 3f800008 4c791668 host 6c65038d cr 6c65038e ulps 1
+host x=0x1.00001p+0 y=-0x1.678c7cp+25 bits 3f800008 cc33c63e host 1f0f0683 cr 1f0f0684 ulps 1
+host x=0x1.00001p+0 y=0x1.3118e4p+24 bits 3f800008 4b988c72 host 4d364b6c cr 4d364b6b ulps 1
+host x=0x1.00001p+0 y=0x1.c2450ep+24 bits 3f800008 4be12287 host 53c2067b cr 53c2067c ulps 1
+host x=0x1.00001p+0 y=-0x1.020486p+26 bits 3f800008 cc810243 host 10f58b6b cr 10f58b6a ulps 1
+sample 3f800002 4cb19c58 4f82aaef
+sample 3f800010 4be2850a 684fe20f
+sample 3f800010 caae8f5c 37994cc2
+sample 3f80000f 4ab2bf51 470a249d
+sample 3f7ffff5 ca340603 40dd5063
+sample 3f800014 cbfd599b 065bade6
+sample 3f7ffff2 4c5936ec 1d2ec5c8
+sample 3f800018 cb618a9e 20fe37a6
+sample 3f800016 cc0cc9c3 00000291
+sample 3f800017 cbff54e6 0001891a
+sample 3f800013 cb9bbba3 1e1d8bfa
+near x=0x1.00003p+0 y=-0x1.6f588p+24 bits 3f800018 cbb7ac40 log2dist -24.07 cr 0dc63fee crd 39b8c7fdcfffffe1 narrowed 0dc63fee host 0dc63fee
+sample 3f7fffec caf3cf60 4655c7fc
+sample 3f7fffef 4ca64065 002fd15f
+sample 3f80001d cbe176eb 00000003
+sample 3f80001d cbe176eb 00000003
+near x=0x1.00004p+0 y=-0x1.47304ap+24 bits 3f800020 cba39825 log2dist -25.05 cr 047e8fcf crd 388fd1f9effffff1 narrowed 047e8fcf host 047e8fd0
+sample 3f7fffda 4c2910d5 00000012
+sample 3f80002d cb38e1ab 1095ffdd
+sample 3f7fffd5 4c1066b3 0000020b
+sample 3f7fffd2 4b717112 202a1118
+sample 3f7fffd0 4bd14617 06dbde20
+near x=0x1.ffffa6p-1 y=0x1.d51646p+24 bits 3f7fffd3 4bea8b23 log2dist -24.57 cr 0403987d crd 3880730f90000016 narrowed 0403987d host 0403987d
+sample 3f800032 4ae6b75a 6000e82a
+sample 3f800035 4a40eae0 4de07cc8
+sample 3f800032 4a60a52d 4f48d211
+sample 3f800034 cb14ccb8 13dd404b
+sample 3f7fffcf 4a9149c6 3575910c
+sample 3f7fffc9 49a10eae 3c58c221
+sample 3f7fffcc 498f52de 3cd7419d
+near x=0x1.ffff92p-1 y=0x1.02bf2ap+24 bits 3f7fffc9 4b815f95 log2dist -24.58 cr 175ee778 crd 3aebdcef0fffffeb narrowed 175ee778 host 175ee779
+sample 3f7fffc6 ca8e918d 4b1d97e0
+sample 3f7fffc1 494408d4 3d48dacc
+sample 3f7fffc6 4a8d48ef 33f078ed
+sample 3f800046 cb151e29 04a3316b
+near x=0x1.000088p+0 y=-0x1.1d3944p+23 bits 3f800044 cb0e9ca2 log2dist -24.78 cr 08cfad49 crd 3919f5a92fffffed narrowed 08cfad49 host 08cfad4a
+sample 3f800041 cb327b84 0004ba1d
+sample 3f7fffbd 4b22081d 20e1f4a6
+sample 3f7fffbb cb0081e4 587acc29
+near x=0x1.ffff78p-1 y=0x1.65b512p+23 bits 3f7fffbc 4b32da89 log2dist -26.36 cr 1d301b38 crd 3ba60366f0000006 narrowed 1d301b38 host 1d301b37
+sample 3f80004d 497826db 4630173a
+sample 3f7fffb5 ca46a402 49fe2aff
+sample 3f7fffb4 4ac360b4 2a8efcf9
+sample 3f800054 ca8bb7d3 1e6852d9
+sample 3f800051 4a681576 59fac863
+sample 3f80005b cae766d0 0420ed40
+sample 3f7fffac cb87508b 7f800000
+near x=0x1.0000b6p+0 y=0x1.43f7c2p+22 bits 3f80005b 4aa1fbe1 log2dist -26.12 cr 690662d9 crd 4520cc5b10000007 narrowed 690662d9 host 690662d8
+sample 3f800059 c9d19647 3252d3e6
+sample 3f80005b ca45ff11 26163342
+sample 3f80005a ca9817e0 18e82de6
+sample 3f800060 cae5883e 01622efd
+near x=0x1.0000b8p+0 y=-0x1.6f477ap+22 bits 3f80005c cab7a3bd log2dist -24.22 cr 0fdd319d crd 39fba633afffffe5 narrowed 0fdd319d host 0fdd319e
+sample 3f7fffa7 4a946a4c 2cdbd240
+sample 3f7fffa0 cb516263 781b5c26
+sample 3f800065 ca51752d 21a7b897
+sample 3f80006b 48f5b481 44194645
+near x=0x1.ffff34p-1 y=0x1.6b3406p+23 bits 3f7fff9a 4b359a03 log2dist -24.48 cr 0b4376a5 crd 39686ed4afffffe9 narrowed 0b4376a5 host 0b4376a6
+sample 3f7fff9f cac72d19 5aad98e6
+sample 3f80006f 4ac7ecd0 7e058728
+sample 3f7fff95 4b1a69c2 10ecf05a
+sample 3f7fff93 4b161c4c 115d76be
+sample 3f7fff90 4a3dade3 3086515f
+sample 3f800074 ca173a17 26be0c62
+near x=0x1.ffff18p-1 y=0x1.a091c4p+19 bits 3f7fff8c 495048e2 log2dist -25.74 cr 3b33c3ac crd 3f6678757000000a narrowed 3b33c3ac host 3b33c3ab
+near x=0x1.ffff1ap-1 y=0x1.c37b0ap+23 bits 3f7fff8d 4b61bd85 log2dist -24.50 cr 00000006 crd 36c9fffffd2b091b narrowed 00000006 host 00000006
+near x=0x1.ffff18p-1 y=0x1.9c210cp+23 bits 3f7fff8c 4b4e1086 log2dist -25.17 cr 00004e4a crd 3783929fffffe377 narrowed 00004e4a host 00004e4b
+sample 3f800078 4a9e1ea4 74f3d680
+near x=0x1.ffff1cp-1 y=0x1.15d62p+23 bits 3f7fff8e 4b0aeb10 log2dist -24.12 cr 12d784e6 crd 3a5af09cb000001d narrowed 12d784e6 host 12d784e6
+sample 3f7fff8e c9b112f3 46951b55
+sample 3f80007e 4a804c6f 6d094ae8
+sample 3f80007b ca99183f 0a6b970f
+sample 3f7fff81 cb19d509 76892e87
+sample 3f7fff82 cae3bf66 67e83b8d
+sample 3f7fff82 499ae9d5 38983551
+sample 3f800083 caaad9ee 0074ea55
+sample 3f7fff7c 4a1363f0 31c095a5
+near x=0x1.00011cp+0 y=0x1.b3df18p+21 bits 3f80008e 4a59ef8c log2dist -24.93 cr 6b130ed4 crd 456261da8fffffef narrowed 6b130ed4 host 6b130ed4
+sample 3f7fff78 caba3d7f 63257a68
+sample 3f7fff74 4b3fe8b1 00000000
+sample 3f7fff70 484aae73 3e2c722f
+sample 3f800093 4a92e594 7c4eb8be
+sample 3f800098 47c004d0 40be05d7
+sample 3f800094 c887d134 3bf2350c
+sample 3f800095 c960f05a 33a7c236
+sample 3f7fff6d 4a58a621 290c2067
+sample 3f7fff68 ca2214cd 50d15d02
+sample 3f7fff69 cb1286d4 7dce70b0
+sample 3f800099 ca4161d6 15c61f85
+sample 3f7fff61 4b22b674 00000009
+sample 3f7fff62 cb0671b5 7b5197c0
+sample 3f8000a4 4a53138a 703a22d6
+sample 3f7fff5a ca8f0b1b 60f04d08
+sample 3f7fff5f c9c281a6 4a8570bf
+sample 3f8000ac ca813f9c 00d2be9b
+sample 3f8000aa ca3353fd 14891b81
+sample 3f8000b3 ca73453e 021da75e
+sample 3f8000b3 c9cd5d7f 259401f3
+sample 3f7fff51 c9524114 45f8f8ce
+sample 3f7fff53 c8e3c9aa 42f59501
+sample 3f8000b5 ca4e27c1 0ae8218a
+sample 3f8000b5 ca5072aa 0a4e6f26
+sample 3f8000b5 ca66bda0 049fc8dd
+sample 3f7fff4b cac6c61c 72265e96
+sample 3f8000b9 c9d8ed4a 23301538
+sample 3f8000b9 4a102030 650c1056
+near x=0x1.00018p+0 y=-0x1.e889f2p+21 bits 3f8000c0 ca7444f9 log2dist -24.33 cr 0001cd2c crd 37acd2b800000cb1 narrowed 0001cd2c host 0001cd2b
+sample 3f7fff42 c8a9bfa4 424d1235
+sample 3f7fff40 4b0a2a42 00000001
+sample 3f8000c6 c7bb8e61 3dd44ec7
+sample 3f7fff43 4abad055 0db6538a
+sample 3f8000c3 4a3604c9 7181073f
+near x=0x1.000188p+0 y=0x1.4b6c3cp+17 bits 3f8000c4 4825b61e log2dist -24.35 cr 4252d2e4 crd 404a5a5c70000019 narrowed 4252d2e4 host 4252d2e4
+sample 3f8000c4 4a31c6f3 709133ae
+sample 3f8000c5 49f5a7a1 6191125e
+sample 3f7fff3b ca7100b5 60ed4ffe
+sample 3f8000cd 480772c9 41ed33fa
+near x=0x1.fffe68p-1 y=0x1.119d42p+22 bits 3f7fff34 4a88cea1 log2dist -24.43 cr 18243946 crd 3b048728b0000018 narrowed 18243946 host 18243946
+sample 3f7fff33 ca14fbcc 5502ac4d
+sample 3f7fff32 4af7bb8e 00000025
+sample 3f7fff33 4ab86270 0a33eaaa
+sample 3f7fff33 cab029df 7258c4ee
+sample 3f7fff33 4aedf24c 00000bb9
+sample 3f7fff30 caa26510 6f10f130
+sample 3f8000d5 c9125b89 34839777
+sample 3f7fff22 ca3ea6bb 5d46308a
+sample 3f7fff1c 4a6c3871 198b0ef0
+sample 3f8000e8 49e331d2 64994551
+sample 3f7fff18 cab206b6 79a69ba4
+sample 3f8000ec 49d39596 62a3241f
+sample 3f8000ef ca28f8db 0693dd00
+sample 3f7fff17 4a4454f6 1f3b6028
+sample 3f8000f3 4a3a8802 7f52b96b
+sample 3f7fff10 c99e849c 4cdee316
+sample 3f7fff11 4aa647a1 0781ae19
+sample 3f8000f3 4a1b0326 748cd818
+sample 3f8000f2 c90fb7b0 333509c2
+sample 3f8000f6 492aa3af 4e3e07d4
+sample 3f8000f1 c95285ec 2d99457e
+near x=0x1.0001eap+0 y=0x1.bb148p+20 bits 3f8000f5 49dd8a40 log2dist -24.03 cr 65b13224 crd 44b626447000001f narrowed 65b13224 host 65b13223
+near x=0x1.fffe18p-1 y=0x1.43795cp+21 bits 3f7fff0c 4a21bcae log2dist -24.92 cr 23a8dd0b crd 3c751ba16fffffef narrowed 23a8dd0b host 23a8dd0c
+sample 3f7fff08 497f0f5a 3452dd66
+near x=0x1.0002p+0 y=0x1.333c9cp+21 bits 3f800100 4a199e4e log2dist -27.62 cr 76e07ef0 crd 46dc0fde0ffffffd narrowed 76e07ef0 host 76e07ef0
+sample 3f7fff04 4ace54e5 00000006
+sample 3f7fff04 caa172f0 78c7bd65
+sample 3f7fff03 4aae4641 0158bdb2
+sample 3f7ffefd 4ab2b055 00060742
+sample 3f7fff00 4a87d029 0e82c2e1
+sample 3f800101 48e8fdb9 4a0841c5
+sample 3f800101 c9d26cdc 196062fd
+sample 3f7ffefc ca0e8766 5994100d
+sample 3f800108 49f01050 6c1c6523
+sample 3f80010b 490338d4 4bcd2865
+sample 3f80010c c9bac561 1c3288fd
+sample 3f800109 4921fe9a 4e972ed9
+sample 3f7ffef1 4971cb7d 33f233da
+sample 3f800113 499b3991 5d8d046b
+sample 3f800112 ca098a42 0a60a6ed
+sample 3f800117 482bc645 43ada3e4
+sample 3f7ffeee c9f94044 578a2501
+near x=0x1.00023ap+0 y=0x1.70259p+20 bits 3f80011d 49b812c8 log2dist -25.05 cr 64708333 crd 448e10666ffffff1 narrowed 64708333 host 64708333
+sample 3f80011b c9b26dfe 1be824ca
+near x=0x1.00023cp+0 y=0x1.1041c8p+20 bits 3f80011e 498820e4 log2dist -24.99 cr 5ae6d52b crd 435cdaa56ffffff0 narrowed 5ae6d52b host 5ae6d52b
+sample 3f7ffeef 4a2ba5db 1e7c60c4
+sample 3f80011b ca34c26b 0000001d
+near x=0x1.fffdcap-1 y=0x1.4f7814p+20 bits 3f7ffee5 49a7bc0a log2dist -28.87 cr 2ebccc5b crd 3dd7998b6fffffff narrowed 2ebccc5b host 2ebccc5b
+sample 3f800120 c96689b3 28161261
+sample 3f800123 49b33a89 64327e05
+sample 3f800120 498170fd 59b7ab3c
+sample 3f7ffede 4a71e372 0e0ff24f
+sample 3f7ffedb 4a8237ef 09b3c68b
+near x=0x1.fffdbep-1 y=-0x1.6b0a96p+21 bits 3f7ffedf ca35854b log2dist -27.57 cr 64707dc2 crd 448e0fb830000003 narrowed 64707dc2 host 64707dc1
+sample 3f80012d 48aa2987 48839922
+sample 3f80012e c92b6ea0 2d38d236
+sample 3f80012f c9b23e51 1970a7bb
+sample 3f80012f ca140ffe 00604770
+sample 3f800132 4945b80e 54c4a042
+sample 3f7ffeca c9dbaa9f 577ad0d4
+sample 3f7ffeca c9dbaa9f 577ad0d4
+sample 3f800137 49bd5c3f 68fa8f81
+sample 3f800131 497d56c3 5aac7288
+sample 3f80013e 4a071243 7c02875a
+sample 3f80013b c97fa982 231a55af
+sample 3f7ffecf c9b3d732 52c7743a
+sample 3f800139 c8146621 3b61fa16
+sample 3f7ffec2 4a386e94 1625544b
+sample 3f7ffec5 c8316036 41f23021
+sample 3f800145 c7ba4058 3ccba781
+sample 3f800144 c951d39f 278a2c3c
+sample 3f7ffec0 ca3099fa 6744bdbd
+sample 3f7ffebe ca5b91af 7143732f
+sample 3f80014c ca10c2bf 00002fd0
+sample 3f80014b 49feb05d 7ada29b5
+near x=0x1.fffd62p-1 y=-0x1.0b4d9p+20 bits 3f7ffeb1 c985a6c8 log2dist -25.71 cr 4f3a29ca crd 41e745393000000a narrowed 4f3a29ca host 4f3a29ca
+sample 3f7ffeb6 ca057b69 5e857cea
+sample 3f800156 ca17f38e 00000006
+sample 3f800154 ca001332 021dc224
+near x=0x1.0002a8p+0 y=0x1.d01e52p+19 bits 3f800154 49680f29 log2dist -26.79 cr 5b3f4171 crd 4367e82e2ffffffb narrowed 5b3f4171 host 5b3f4172
+near x=0x1.fffd54p-1 y=0x1.87544ep+21 bits 3f7ffeaa 4a43aa27 log2dist -31.01 cr 1052e7b1 crd 3a0a5cf610000000 narrowed 1052e7b0 host 1052e7b1
+witness x=0x1.fffd54p-1 y=0x1.87544ep+21 bits 3f7ffeaa 4a43aa27 cr 1052e7b1 crd 3a0a5cf610000000 narrowed 1052e7b0 exact 0
+sample 3f7ffeaa 4a23ded2 18039fbe
+sample 3f800158 495c14f4 5a20fd8a
+sample 3f800158 495c14f4 5a20fd8a
+sample 3f7ffea8 ca1782ed 642ca284
+sample 3f80015d c9c13016 100107a2
+sample 3f80015a 49ca550d 70c604b9
+sample 3f7ffea4 ca271543 6872373e
+sample 3f800160 ca1047e1 0000003c
+sample 3f800160 49f88758 7d18268c
+near x=0x1.0002c8p+0 y=0x1.f4d8aap+20 bits 3f800164 49fa6c55 log2dist -25.51 cr 7e42055f crd 47c840abd000000b narrowed 7e42055f host 7e42055e
+sample 3f800161 c9ed1b16 04876ddb
+sample 3f7ffe98 4a894de6 0000034a
+sample 3f7ffe98 49dc953a 23856bfc
+sample 3f800169 ca0a5a60 00000134
+sample 3f7ffe94 49054c42 36f0816b
+sample 3f7ffe92 ca059d7c 61eec6d4
+sample 3f7ffe94 ca1131c6 64b03a73
+sample 3f800177 49c46a0b 735a2d13
+sample 3f800177 48d66a82 4d9fc9a4
+sample 3f800175 c9d74c14 06e87ef1
+sample 3f800176 49ec825c 7dc4988a
+near x=0x1.fffd14p-1 y=0x1.b89704p+21 bits 3f7ffe8a 4a5c4b82 log2dist -25.60 cr 057245d5 crd 38ae48baaffffff5 narrowed 057245d5 host 057245d5
+sample 3f7ffe8b ca109ece 65800fe7
+sample 3f7ffe8e c9c50c8a 59244841
+sample 3f800179 c818e1ec 3a66b0c1
+sample 3f7ffe84 48024c95 3d4777f8
+sample 3f7ffe84 49e80f1d 206b9096
+sample 3f7ffe80 4a016cad 1c7c5415
+sample 3f800185 c9a0182a 13996faa
+sample 3f800182 c924193e 29269ad4
+sample 3f7ffe7d c8b9044a 45c358fb
+sample 3f7ffe79 c9cfe2c2 5c19465f
+sample 3f800188 48e20cb2 4f140f3e
+sample 3f80018b c992dd96 169a582c
+sample 3f80018b c98a3874 190762e9
+sample 3f80018a c980c5ae 1bb795de
+near x=0x1.00031ep+0 y=-0x1.7d5416p+19 bits 3f80018f c93eaa0b log2dist -24.43 cr 24aa2ddd crd 3c9545bb90000018 narrowed 24aa2ddd host 24aa2ddc
+sample 3f7ffe77 c99afe46 54f075d9
+sample 3f800196 c9f8e23b 00000064
+sample 3f7ffe6a 4a2b411e 0e839fdd
+sample 3f7ffe6d 48daf42c 37b015de
+sample 3f80019b 48dd78e1 4f85720a
+sample 3f80019c 496d93df 61f7584e
+near x=0x1.000338p+0 y=0x1.4b791ap+20 bits 3f80019c 49a5bc8d log2dist -24.47 cr 6f932160 crd 45f2642bf0000017 narrowed 6f932160 host 6f93215f
+sample 3f80019c 49db6f10 7f255706
+near x=0x1.fffcc4p-1 y=-0x1.8f1ecep+19 bits 3f7ffe62 c9478f67 log2dist -25.70 cr 4e0931c2 crd 41c126384ffffff6 narrowed 4e0931c2 host 4e0931c2
+sample 3f8001a4 c982d7a3 18bf262e
+sample 3f8001a2 c9b5e633 09eb8e42
+sample 3f7ffe5a 4a43fa54 05328f80
+sample 3f8001ab 48b2874e 4ce6ab18
+sample 3f7ffe5e 4a60cd64 00018692
+sample 3f7ffe58 c994a655 55a8dcbf
+sample 3f8001ad c92e1f4a 2526a763
+sample 3f7ffe55 4995aa39 28fc9c59
+sample 3f7ffe53 49055930 3566cb0d
+near x=0x1.fffca6p-1 y=-0x1.4471e2p+21 bits 3f7ffe53 ca2238f1 log2dist -24.96 cr 70848769 crd 461090ed10000010 narrowed 70848769 host 70848768
+sample 3f7ffe53 4a2c2149 0b794299
+sample 3f7ffe57 c9c27683 5c9522f5
+sample 3f8001b5 c90a9412 2a222240
+sample 3f8001b6 47906c5f 423e04a9
+sample 3f7ffe50 ca023dc5 671a6a9f
+sample 3f8001b7 c8fd54cd 2be38076
+sample 3f7ffe4c 48a30dae 393284cf
+sample 3f8001bb 48957587 4b1fca45
+sample 3f8001be 4991142c 6d0ef613
+sample 3f8001bb c80ab138 3a11012c
+sample 3f8001ba c8b084f5 31b789b2
+sample 3f8001b9 c9c3b79f 02a8fc0b
+near x=0x1.fffc86p-1 y=0x1.cde178p+21 bits 3f7ffe43 4a66f0bc log2dist -24.92 cr 00000012 crd 36e27fffff78c565 narrowed 00000012 host 00000012
+sample 3f8001c0 48e2c1fc 515bd3fd
+sample 3f7ffe44 4a2d0377 095a6f9d
+near x=0x1.000384p+0 y=-0x1.3b1ee6p+20 bits 3f8001c2 c99d8f73 log2dist -26.56 cr 0d8a2214 crd 39b144428ffffffb narrowed 0d8a2214 host 0d8a2215
+sample 3f8001c6 498cfd4b 6c90e79a
+sample 3f8001ce 490250c1 54aa18ed
+sample 3f8001c9 49131d57 57243142
+sample 3f8001cb c86b6cb6 35fabe1e
+sample 3f8001c9 49164953 57a69bb9
+sample 3f8001d3 c9e268b0 00000001
+near x=0x1.fffc6p-1 y=0x1.c3bf42p+20 bits 3f7ffe30 49e1dfa1 log2dist -24.35 cr 1a8ffd37 crd 3b51ffa6d0000019 narrowed 1a8ffd37 host 1a8ffd36
+sample 3f8001d7 c9a278e3 0991ef02
+sample 3f7ffe2c 48325a60 3bc8dab6
+sample 3f7ffe2c 48325a60 3bc8dab6
+sample 3f8001dd 47a6a979 42ffff68
+sample 3f8001de 4996a91c 722fec7e
+sample 3f8001da 49797385 691c9201
+sample 3f7ffe23 49368c19 3020e472
+sample 3f7ffe21 ca3e02e7 7f800000
+sample 3f7ffe27 ca14e6ea 71161bdb
+sample 3f8001e5 c99a26e1 0acba40e
+sample 3f7ffe26 c9d619fb 6333d6f6
+sample 3f8001e0 49042bd3 55ce7f78
+sample 3f8001ed 4832e06d 4738d3d3
+sample 3f7ffe18 ca12a372 71e20aa3
+sample 3f8001ee 49b74845 7f3c8168
+near x=0x1.0003d4p+0 y=0x1.2d4662p+20 bits 3f8001ea 4996a331 log2dist -24.70 cr 737e34dd crd 466fc69b90000014 narrowed 737e34dd host 737e34dc
+sample 3f7ffe15 4a544f1e 00000004
+sample 3f8001f5 c97bdf58 130a32cc
+sample 3f7ffe16 4867c352 3a7ffee2
+sample 3f8001f4 c88af366 3338d527
+sample 3f7ffe0a 4a56c891 00000000
+sample 3f8001f7 495a958d 662ec90b
+sample 3f7ffe0c 4928debb 309941ef
+sample 3f8001fb 49266e39 5d2d8a9a
+sample 3f8001fb c9be8aa0 00001dda
+sample 3f8001fa c96ca5dc 1548dd9b
+sample 3f7ffe04 c9ec5253 69be117f
+sample 3f7ffe06 ca02414e 6de83eda
+sample 3f7ffe06 ca0a23a9 70b28d14
+sample 3f800202 c9989825 0835011a
+sample 3f800207 c9ce40ec 00000000
+sample 3f800201 c8af1ce2 2fa446fa
+sample 3f800202 c9989825 0835011a
+sample 3f7ffdff 48e7aaae 350659a6
+sample 3f80020d c93ed96c 1c2b4507
+near x=0x1.000414p+0 y=0x1.43f49ap+18 bits 3f80020a 48a1fa4d log2dist -24.14 cr 4e5bd0e0 crd 41cb7a1bf000001d narrowed 4e5bd0e0 host 4e5bd0df
+sample 3f80020f 4989d0d1 72a00a0c
+sample 3f80020f 49980c2b 77ed032d
+sample 3f7ffdf3 490e9aca 32460d95
+near x=0x1.000412p+0 y=0x1.939892p+18 bits 3f800209 48c9cc49 log2dist -24.38 cr 5202b462 crd 4240568c30000019 narrowed 5202b462 host 5202b461
+sample 3f800213 49309be4 60856db4
+sample 3f7ffdf6 ca1a8f90 784bda90
+sample 3f800213 c95a0cad 16ad924b
+sample 3f800211 499b6eca 796526da
+sample 3f7ffded 49d83818 170b1f11
+sample 3f7ffdec 4a17692c 06b6873d
+near x=0x1.00043cp+0 y=-0x1.48060ap+20 bits 3f80021e c9a40305 log2dist -24.83 cr 00d91ea5 crd 381b23d490000012 narrowed 00d91ea5 host 00d91ea5
+sample 3f7ffde5 c9a71442 5f2da25a
+near x=0x1.000448p+0 y=0x1.90dafap+19 bits 3f800224 49486d7d log2dist -28.67 cr 66255755 crd 44c4aaea90000001 narrowed 66255755 host 66255755
+sample 3f800223 c788d2ec 3c2a1061
+sample 3f800227 48d561f8 542a234f
+sample 3f7ffdde c9507504 538831f3
+sample 3f80022b 495e05c3 6adee032
+sample 3f7ffddb 4993c595 22e6bbb1
+near x=0x1.00045ap+0 y=-0x1.2a179ap+18 bits 3f80022d c8950bcd log2dist -30.26 cr 30d8c7e9 crd 3e1b18fd10000000 narrowed 30d8c7e8 host 30d8c7e9
+witness x=0x1.00045ap+0 y=-0x1.2a179ap+18 bits 3f80022d c8950bcd cr 30d8c7e9 crd 3e1b18fd10000000 narrowed 30d8c7e8 exact 0
+sample 3f80022f c928a606 1e40dafd
+sample 3f7ffdcc ca10af93 78fad873
+sample 3f7ffdcb 49a28e22 1f1da2d9
+sample 3f7ffdcb 49e57033 11cd1079
+sample 3f7ffdcf 4a1c2323 01c0a351
+sample 3f7ffdc2 c87094f2 458f0580
+near x=0x1.00047ep+0 y=0x1.baeb4cp+18 bits 3f80023f 48dd75a6 log2dist -24.66 cr 55e6b66d crd 42bcd6cdafffffec narrowed 55e6b66d host 55e6b66d
+sample 3f80023f 49684c96 6e884652
+sample 3f7ffdc6 c9fc213f 72172462
+sample 3f800240 c7190068 3d8b1aed
+sample 3f7ffdc1 c9ab5561 6228f2a8
+sample 3f7ffdc0 c977491c 588fffa2
+sample 3f7ffdbd 49d0dcfa 14e04a86
+sample 3f800241 4993cae8 7b8d0ee4
+near x=0x1.fffb72p-1 y=0x1.58c64ap+19 bits 3f7ffdb9 492c6325 log2dist -24.09 cr 2dc2179e crd 3db842f3b000001e narrowed 2dc2179e host 2dc2179d
+sample 3f7ffdba 489c00da 3780e37e
+sample 3f7ffdbf c94d3beb 54517b66
+sample 3f7ffdb5 c8aaa263 4847749c
+near x=0x1.000492p+0 y=0x1.803ffcp+19 bits 3f800249 49401ffe log2dist -24.29 cr 6710296d crd 44e2052d9000001a narrowed 6710296d host 6710296c
+sample 3f7ffdb7 48641887 399839c8
+sample 3f7ffdb6 498167d7 24bf5b29
+sample 3f800252 47c6a66b 44a7ba26
+sample 3f7ffda9 c981284b 5ab50cc0
+sample 3f800259 48baef9c 533e05eb
+sample 3f80025d c97e2b94 094d0ff4
+sample 3f7ffda5 c9f15ec8 72b8e5c7
+sample 3f80025d c94febac 1327c09f
+sample 3f7ffda7 4a2a125a 00000020
+sample 3f800263 490862ba 5ccff290
+near x=0x1.fffb4cp-1 y=-0x1.8f4242p+19 bits 3f7ffda6 c947a121 log2dist -24.54 cr 54a0d843 crd 42941b0850000016 narrowed 54a0d843 host 54a0d843
+sample 3f7ffda3 ca008ba9 763e1fcb
+near x=0x1.0004cp+0 y=0x1.bb2888p+18 bits 3f800260 48dd9444 log2dist -24.84 cr 572ec9e8 crd 42e5d93d0fffffee narrowed 572ec9e8 host 572ec9e9
+sample 3f800264 c850c402 34350a6c
+sample 3f800261 c994cde0 00283456
+sample 3f800264 c7bb6d35 3a6edb3e
+sample 3f7ffd9f 4a15eade 0014a2f9
+sample 3f80026d 48f40efd 5a26a69c
+sample 3f7ffd98 49d1d1cb 11f74f2c
+sample 3f800269 48da597c 572ed9f3
+sample 3f800271 494b44a6 6c33da58
+sample 3f7ffd8f 4a238d8d 00000020
+sample 3f80027b c98662d9 035b63ad
+sample 3f80027e c97fee3f 05fc9538
+near x=0x1.fffb12p-1 y=0x1.cd8af2p+20 bits 3f7ffd89 49e6c579 log2dist -29.23 cr 0c2b3772 crd 398566ee30000001 narrowed 0c2b3772 host 0c2b3771
+sample 3f80027a c9959e27 0000a47c
+near x=0x1.00051p+0 y=-0x1.2d2f8ap+19 bits 3f800288 c91697c5 log2dist -24.39 cr 1d195121 crd 3ba32a242fffffe8 narrowed 1d195121 host 1d195122
+sample 3f800287 c8be3b56 29c8e865
+near x=0x1.fffaf6p-1 y=0x1.dc1456p+18 bits 3f7ffd7b 48ee0a2b log2dist -24.70 cr 31f90c93 crd 3e3f219250000014 narrowed 31f90c93 host 31f90c92
+sample 3f80028d 49651248 742546a1
+sample 3f7ffd77 c98bf10f 5f7c7c55
+sample 3f7ffd71 c9ff31be 7a5772dd
+sample 3f800295 c99ccd9b 00000008
+sample 3f7ffd6c 493b6c38 29ac6cb9
+sample 3f7ffd6f 499619a8 1cb8c59e
+near x=0x1.fffadep-1 y=-0x1.03832p+21 bits 3f7ffd6f ca01c190 log2dist -25.33 cr 7b8a1064 crd 4771420c7000000d narrowed 7b8a1064 host 7b8a1063
+sample 3f80029d 46a19c26 40a6917d
+sample 3f80029e 48c5a559 56c77c41
+sample 3f7ffd68 4a0289a3 026b8ebb
+sample 3f7ffd67 c9eb9fdc 76a6b67a
+sample 3f7ffd66 4a0b7b61 00045851
+sample 3f8002a3 c7fc8baa 37fe3b63
+sample 3f7ffd60 c9993bec 63ba1da9
+sample 3f7ffd5d c9907a0f 61cfe6b6
+near x=0x1.fffabep-1 y=-0x1.ac9b48p+16 bits 3f7ffd5f c7d64da4 log2dist -25.33 cr 42a32647 crd 405464c8d000000d narrowed 42a32647 host 42a32646
+sample 3f7ffd58 49abf3ce 16460d68
+sample 3f7ffd52 c99453a5 634d0d11
+sample 3f7ffd54 c9ec8614 787a7231
+sample 3f7ffd52 49a36473 18038fba
+sample 3f7ffd54 c950a74a 589a4c1d
+sample 3f8002b3 c97aafda 027c35ca
+sample 3f8002b3 c97aafda 027c35ca
+sample 3f7ffd4d c92ad693 543f5dd6
+sample 3f8002b4 496fc686 79eb737d
+sample 3f7ffd4a 4a0775bd 000176a8
+sample 3f7ffd4e 48025991 3b874d3a
+sample 3f8002bd c933f92c 130c1ee9
+near x=0x1.00057ap+0 y=0x1.de40fap+19 bits 3f8002bd 496f207d log2dist -24.98 cr 7a8735ee crd 4750e6bdcffffff0 narrowed 7a8735ee host 7a8735ef
+sample 3f7ffd45 4a018ea9 002a776e
+sample 3f7ffd45 49bb9044 11479ab7
+sample 3f7ffd44 48b6ea9e 342eddae
+sample 3f7ffd41 c9cb8f57 71e053b4
+sample 3f7ffd40 c96557d9 5be9eaf8
+sample 3f7ffd41 49b75ef9 1211e448
+sample 3f8002c5 c8f366ba 211504dc
+sample 3f7ffd47 c9575abb 59e9f536
+sample 3f8002c2 c88d5bfb 2de6b81f
+sample 3f8002c8 490af3cf 624e89e1
+sample 3f7ffd3f 4946177e 26e05e40
+sample 3f7ffd3b ca008f5f 7f800000
+sample 3f7ffd34 c9bfbcb8 6fd17136
+sample 3f7ffd33 c93564d9 56608057
+sample 3f8002d5 4740fd0a 428f0141
+sample 3f8002d8 c924cc1c 1533ca53
+sample 3f8002de 49482df0 73350ae1
+sample 3f8002df 46e41110 414e7f8f
+sample 3f8002df c9278937 14193e39
+sample 3f7ffd25 c94dc33f 59fc6458
+sample 3f7ffd27 c98c6fea 638b3a76
+sample 3f8002e1 496aec1d 7c78fe27
+near x=0x1.fffa38p-1 y=0x1.0fd2b8p+21 bits 3f7ffd1c 4a07e95c log2dist -24.15 cr 0000009e crd 3713b000001cc683 narrowed 0000009e host 0000009e
+sample 3f8002eb c931c461 10b01284
+sample 3f7ffd12 489c1c85 35269037
+sample 3f8002f4 c91dc1d6 157e1038
+sample 3f7ffd0b 47e7ede6 3b9a54cc
+sample 3f7ffd0c 49cf94a2 082eb96e
+sample 3f7ffd06 49556ad3 22d2b942
+sample 3f7ffd06 475f8c3b 3d983848
+sample 3f7ffd00 4999fcee 15ce595c
+sample 3f800304 c8c31b53 24f74e22
+sample 3f7ffcfd c9ed5733 7f800000
+sample 3f80030d c8840096 2d4e7e2c
+sample 3f80030d 48c779ff 5ae9fce0
+sample 3f80030e c8978c34 2a994c6e
+sample 3f7ffcf4 c9346dad 583e1958
+sample 3f800316 c9425d3c 09651814
+sample 3f7ffcea c9cb352d 7808300d
+sample 3f80031a c96e3e5e 0000d755
+sample 3f7ffce2 c82f5302 459fc892
+sample 3f800324 c9796c92 000000d6
+sample 3f800322 47d983de 47244dea
+sample 3f7ffcdb 48d0029c 30b645a7
+sample 3f7ffcd8 49df813f 0036f873
+sample 3f7ffcd7 483a2283 38d5cb05
+sample 3f7ffcd6 49c43a71 0782b063
+sample 3f800336 489b0df0 55ed33c1
+sample 3f800338 c72ae8ff 3c5ed8a9
+sample 3f80033e 492facdb 72d158eb
+sample 3f80033d 491b2677 6cc21102
+sample 3f80033d c8787196 2d54544a
+sample 3f80033c 47427f1a 43083ce7
+sample 3f7ffcc2 49d03e8c 02971c12
+sample 3f800344 c8427872 312568bd
+sample 3f800347 488da84a 54683e91
+sample 3f800341 48c1779a 5bd8d343
+sample 3f80034d c78d42d4 3a33bdcb
+sample 3f80034a c92b14ff 0cb8c68d
+sample 3f80034b c8958add 2941fc97
+sample 3f7ffcb8 c89224c6 4a44b698
+sample 3f80034a c96c3274 000001e1
+near x=0x1.fff968p-1 y=-0x1.9f1896p+20 bits 3f7ffcb4 c9cf8c4b log2dist -25.04 cr 7d28f17b crd 47a51e2f6ffffff0 narrowed 7d28f17b host 7d28f17c
+sample 3f800353 492fe555 742db620
+sample 3f7ffcab 492174db 2733c903
+sample 3f7ffca9 c6f0241c 409946f3
+sample 3f80035f c92b078f 0b82c63c
+sample 3f7ffca4 49eca640 00000032
+sample 3f7ffca1 c9b07e48 751d73bf
+sample 3f7ffca4 49df8605 00002fe4
+sample 3f800363 c856d456 2f130630
+near x=0x1.fff94p-1 y=-0x1.ccd358p+18 bits 3f7ffca0 c8e669ac log2dist -24.91 cr 51057780 crd 4220aeeff0000011 narrowed 51057780 host 5105777f
+near x=0x1.fff936p-1 y=-0x1.b65e84p+19 bits 3f7ffc9b c95b2f42 log2dist -24.23 cr 6108354c crd 442106a98fffffe5 narrowed 6108354c host 6108354c
+sample 3f7ffc9e c9937ab7 6c7afda7
+sample 3f80036a c8d4a7d7 1eba0682
+sample 3f7ffc93 49f4e9e4 00000000
+sample 3f7ffc92 490e25eb 29839005
+sample 3f7ffc91 48f5a945 2c7ace5b
+near x=0x1.fff92ep-1 y=0x1.f1a0f4p+19 bits 3f7ffc97 4978d07a log2dist -25.25 cr 1933d398 crd 3b267a730ffffff3 narrowed 1933d398 host 1933d398
+sample 3f7ffc92 490e25eb 29839005
+sample 3f7ffc96 49aa8585 0b00eb23
+sample 3f800375 4946d4e3 7d777739
+sample 3f7ffc90 c97e4178 66e05b6a
+sample 3f7ffc8b 4998f8a8 0fc629b7
+sample 3f80037d c9463d49 011db2ba
+sample 3f7ffc88 4970b6e3 19d14963
+sample 3f7ffc81 c9871506 6a0fd205
+sample 3f7ffc81 48bb0772 30b789e6
+sample 3f800385 c89cee7b 26931176
+sample 3f7ffc80 48c484ab 2ffe2a46
+sample 3f80038f c8bd4e55 21194b01
+sample 3f800394 4929bcb4 763789c6
+sample 3f800397 48bbd807 5ddedaea
+sample 3f7ffc6e c7dda83b 43f23069
+near x=0x1.fff8d8p-1 y=0x1.9811fcp+20 bits 3f7ffc6c 49cc08fe log2dist -24.31 cr 000287a9 crd 37b43d4400000671 narrowed 000287a9 host 000287a9
+near x=0x1.00073cp+0 y=0x1.d6c998p+18 bits 3f80039e 48eb64cc log2dist -27.36 cr 65da6856 crd 44bb4d0acffffffd narrowed 65da6856 host 65da6856
+sample 3f80039d c95ae215 00000053
+sample 3f8003a0 c946faa2 00079f85
+sample 3f7ffc61 49c3bb30 00244531
+sample 3f8003a1 482c4085 4d9101b5
+sample 3f7ffc5e c89f9854 4c8d013c
+sample 3f7ffc5f c9877d2f 6bcba5b0
+sample 3f7ffc5e c89f9854 4c8d013c
+sample 3f7ffc55 498c42f1 1114f1c5
+sample 3f7ffc54 47c84d65 3b5164d0
+sample 3f8003a9 c6526ab5 3e638b0f
+sample 3f7ffc52 49d341c2 000001c1
+sample 3f7ffc51 c92d81a2 5c462f67
+sample 3f7ffc4c c883783b 4a773f25
+near x=0x1.fff898p-1 y=-0x1.53abbp+20 bits 3f7ffc4c c9a9d5d8 log2dist -24.25 cr 782b5da9 crd 47056bb51000001b narrowed 782b5da9 host 782b5da8
+sample 3f7ffc4a 49d40c93 00000088
+sample 3f7ffc4e 49078040 28e6ad1b
+near x=0x1.fff89cp-1 y=-0x1.24106p+19 bits 3f7ffc4e c9120830 log2dist -24.96 cr 57ca276a crd 42f944ed4ffffff0 narrowed 57ca276a host 57ca276b
+sample 3f7ffc4f 496f0d5f 17ac6686
+sample 3f8003bd 4879b1f6 54875ab0
+sample 3f8003be 492a48bc 78f096da
+sample 3f7ffc46 c99f2bb5 74fb02d0
+near x=0x1.00078ap+0 y=-0x1.01017p+19 bits 3f8003c5 c90080b8 log2dist -25.79 cr 13c8f2ad crd 3a791e55affffff7 narrowed 13c8f2ad host 13c8f2ae
+sample 3f8003c2 c9310304 0384992b
+sample 3f7ffc3a c95e4dd2 65477705
+sample 3f8003c8 488dc9f3 57a2057e
+sample 3f7ffc33 c995f98f 72deb080
+sample 3f8003ca 488894e8 56ca626b
+sample 3f7ffc34 c9af0f4f 7b69e972
+sample 3f8003d3 c6debc1c 3d1308e5
+sample 3f7ffc2b 48d77da5 2cda3fa8
+sample 3f7ffc30 c99b46c6 74d8eafc
+sample 3f7ffc2d c97cf682 6b162489
+sample 3f8003da c912e304 0c7cbf8f
+sample 3f8003df c7bf0bb6 3720e105
+sample 3f7ffc23 4918a197 24e3895c
+sample 3f8003d9 490d930a 70960645
+sample 3f7ffc28 48f6914a 2a1a6439
+sample 3f7ffc22 492e5485 2114036f
+sample 3f8003e0 488e640a 58571675
+sample 3f7ffc27 c91d6e4e 5ac4c031
+sample 3f7ffc27 c9074bb7 56f5a85c
+sample 3f8003e5 492a7140 7b4fd52f
+sample 3f8003e4 4872b51e 54bdfd33
+sample 3f8003e6 c9471480 00000212
+sample 3f7ffc1d 494a873e 1c01c87b
+sample 3f7ffc1d c883e10c 4b0a1fa6
+sample 3f7ffc1b 49bfab9d 00005352
+near x=0x1.fff83cp-1 y=-0x1.231af4p+20 bits 3f7ffc1e c9918d7a log2dist -26.43 cr 72725e68 crd 464e4bcd0ffffffa narrowed 72725e68 host 72725e68
+near x=0x1.fff832p-1 y=-0x1.a9d5cap+18 bits 3f7ffc19 c8d4eae5 log2dist -24.71 cr 523023db crd 4246047b50000014 narrowed 523023db host 523023da
+sample 3f8003e8 47cb852b 48722da6
+sample 3f8003ea c8de8d27 183029b2
+sample 3f7ffc1a c933d0ee 5f1411d6
+sample 3f8003ee c6b42e62 3d80e345
+sample 3f8003ea 4919b544 75b38fb8
+sample 3f8003f0 c94b8d3e 00000016
+sample 3f7ffc10 497e9ce7 124201fb
+sample 3f8003f4 c8fa34f6 12e1f32e
+sample 3f7ffc0d c86034ea 49790de4
+sample 3f7ffc0b c999dd4f 765efc5d
+near x=0x1.fff812p-1 y=0x1.328eap+19 bits 3f7ffc09 49194750 log2dist -25.99 cr 24131a36 crd 3c826346b0000008 narrowed 24131a36 host 24131a35
+near x=0x1.fff812p-1 y=0x1.328eap+19 bits 3f7ffc09 49194750 log2dist -25.99 cr 24131a36 crd 3c826346b0000008 narrowed 24131a36 host 24131a35
+sample 3f8003fc c946f542 00000042
+sample 3f7ffc01 c90735fd 57d2f7df
+sample 3f7ffbfd 49c3ff0e 00000093
+near x=0x1.fff7f6p-1 y=0x1.0fd158p+20 bits 3f7ffbfb 4987e8ac log2dist -24.11 cr 0e329ebb crd 39c653d76fffffe2 narrowed 0e329ebb host 0e329ebc
+sample 3f7ffc00 c906fe02 57ce72c4
+sample 3f80040c 489387c6 5a63a20e
+sample 3f80040a 48e47663 691307df
+sample 3f7ffbf7 c7ac6075 4365211b
+sample 3f7ffbf2 c9908507 744cb575
+sample 3f800411 c925645c 02d31821
+sample 3f7ffbec c956fe1c 67055b6a
+sample 3f80041a c84b2174 2cadae26
+sample 3f80041a c90037d6 100fc85b
+sample 3f800423 c86520bc 2a1a5cda
+sample 3f800427 49274c0e 7e1a15f0
+sample 3f7ffbdd 498d3d38 0ac6581b
+sample 3f800428 c731d44f 3b4baa4d
+sample 3f7ffbdf c9794fd9 6de22139
+sample 3f80042a 48dc8a39 68dee4b7
+sample 3f80042f c81111da 31c76796
+sample 3f80042f c81111da 31c76796
+sample 3f80042f 49082f5f 72d5a61d
+sample 3f7ffbd6 c9895fe8 730f4472
+sample 3f7ffbcb 46003700 3f172b49
+sample 3f7ffbca c8e23afb 54f75db2
+sample 3f7ffbc9 49bd1d94 00000026
+sample 3f800447 48f303c7 6e52dcc2
+sample 3f80044d c8a8fe4e 1eb13d5d
+sample 3f800453 47a040a7 4744b52a
+sample 3f7ffbb1 491f11eb 2092f917
+near x=0x1.0008a6p+0 y=-0x1.91d0bcp+18 bits 3f800453 c8c8e85e log2dist -33.32 cr 184b9b61 crd 3b09736c30000000 narrowed 184b9b62 host 184b9b61
+witness x=0x1.0008a6p+0 y=-0x1.91d0bcp+18 bits 3f800453 c8c8e85e cr 184b9b61 crd 3b09736c30000000 narrowed 184b9b62 exact 0
+sample 3f800451 4819311b 4e605301
+sample 3f800453 48a66f8f 5fed4466
+near x=0x1.fff756p-1 y=-0x1.856d4p+18 bits 3f7ffbab c8c2b6a0 log2dist -24.14 cr 5282b074 crd 4250560e7000001d narrowed 5282b074 host 5282b073
+sample 3f800450 c873662a 27cd15bf
+near x=0x1.fff76p-1 y=-0x1.7ccc1cp+17 bits 3f7ffbb0 c83e660e log2dist -24.60 cr 48b640f4 crd 4116c81e70000015 narrowed 48b640f4 host 48b640f4
+sample 3f80045d c8c5a213 189840ed
+sample 3f80045e c8449143 2c1d9aff
+sample 3f7ffba6 c98ceb1b 76c088f6
+sample 3f800461 482af710 505735b2
+sample 3f800460 4818f73a 4e8ff487
+sample 3f7ffb9d 491fd322 1fdbd414
+sample 3f800466 c75be240 3a092f87
+sample 3f800474 c8946a2f 21aa2c78
+sample 3f7ffb8b 486f2a8e 337ab896
+sample 3f7ffb8e c7fc1251 45c618bb
+sample 3f80047d c939eaeb 00000000
+sample 3f7ffb89 4901c7c5 25574cfb
+sample 3f7ffb82 48ac908f 2e047fac
+sample 3f7ffb85 c96d3f3c 6f66c5c3
+sample 3f800481 c923a963 00010e8f
+sample 3f800487 c9384f60 00000000
+near x=0x1.fff6eap-1 y=0x1.5ef6c4p+20 bits 3f7ffb75 49af7b62 log2dist -24.88 cr 00000025 crd 36f2bfffffba8d2e narrowed 00000025 host 00000026
+sample 3f7ffb72 489c1fbe 2f758447
+sample 3f80048c 4750cd05 44cfec19
+sample 3f7ffb76 49242f0f 1ddeefaf
+near x=0x1.fff6eep-1 y=-0x1.62ea78p+19 bits 3f7ffb77 c931753c log2dist -26.70 cr 63be05cf crd 4477c0b9effffffb narrowed 63be05cf host 63be05cf
+sample 3f7ffb77 c7a905bd 43c77907
+sample 3f800497 c81f3266 2f056a2d
+sample 3f7ffb70 49b40d98 00000002
+near x=0x1.00092cp+0 y=0x1.0ffc9ep+19 bits 3f800496 4907fe4f log2dist -24.79 cr 77b02224 crd 46f604448fffffed narrowed 77b02224 host 77b02224
+sample 3f800494 4732b10c 44151339
+sample 3f800494 48ca6904 693b595d
+sample 3f7ffb6a 49a25f3d 000068cb
+near x=0x1.fff6cap-1 y=-0x1.923afcp+14 bits 3f7ffb65 c6c91d7e log2dist -24.46 cr 40c35c10 crd 40186b81f0000017 narrowed 40c35c10 host 40c35c10
+sample 3f7ffb62 c93781f0 65a90fc6
+sample 3f8004a5 c814ea0c 2fe204e4
+sample 3f8004a5 c814ea0c 2fe204e4
+near x=0x1.000946p+0 y=-0x1.edc20ap+18 bits 3f8004a3 c8f6e105 log2dist -24.05 cr 0bdd6f03 crd 397bade05000001f narrowed 0bdd6f03 host 0bdd6f03
+sample 3f8004a5 4905f424 7791eac4
+sample 3f8004a7 480b52a7 4e1523b3
+sample 3f7ffb5e c9199b41 5f8fe400
+near x=0x1.fff6b4p-1 y=-0x1.0bf642p+17 bits 3f7ffb5a c805fb21 log2dist -24.87 cr 468393ef crd 40d0727defffffee narrowed 468393ef host 468393f0
+sample 3f8004aa 47d9284c 4ae38452
+sample 3f7ffb56 c9461088 691d81a5
+sample 3f7ffb52 48d37b96 29268b55
+sample 3f8004b3 48a60494 62a20bb5
+sample 3f7ffb57 c9823b37 762edb41
+sample 3f8004b6 490168ab 76743ccf
+sample 3f7ffb51 4910b82d 20ebbbb9
+sample 3f8004b6 c782feaf 38883efb
+sample 3f8004b1 c8e09778 10001119
+sample 3f7ffb50 c9998e23 7f800000
+sample 3f7ffb50 c9825b7a 7692e8f8
+sample 3f7ffb4c 49a46f35 000002e4
+sample 3f8004b8 4844124c 54514e57
+sample 3f8004bb 48e8843f 711007d4
+sample 3f7ffb4c c6ab48fe 409a57fb
+sample 3f7ffb48 49abbd3c 00000007
+sample 3f7ffb45 c8ed5724 58c49fa2
+sample 3f7ffb46 4956971f 11ba41b7
+near x=0x1.fff68ep-1 y=0x1.1d5a76p+17 bits 3f7ffb47 480ead3b log2dist -24.56 cr 37e074b0 crd 3efc0e960fffffea narrowed 37e074b0 host 37e074b0
+sample 3f8004c0 c86db3cf 260928eb
+sample 3f8004c2 490cd9e6 7be59279
+sample 3f8004c9 49120241 7e7dd1db
+sample 3f8004ce 47d23f4b 4ada3c6b
+sample 3f8004c9 4853c1a8 564d1144
+near x=0x1.00099cp+0 y=0x1.d015dap+16 bits 3f8004ce 47e80aed log2dist -26.48 cr 4c0c167f crd 418182cfeffffffa narrowed 4c0c167f host 4c0c167f
+sample 3f8004c9 49120241 7e7dd1db
+sample 3f7ffb34 4893afcd 2f856620
+sample 3f7ffb31 498c4a27 02a22130
+near x=0x1.fff668p-1 y=-0x1.050feap+19 bits 3f7ffb34 c90287f5 log2dist -24.98 cr 5bb0198b crd 4376033150000010 narrowed 5bb0198b host 5bb0198a
+sample 3f8004d2 47655bc3 45b015cd
+sample 3f8004d6 4621760f 4093085d
+sample 3f8004de 485adad5 5781d475
+sample 3f7ffb1d 4970f725 0a61f819
+sample 3f7ffb21 48d978c9 27971981
+sample 3f7ffb1b 497e4ff0 0758b545
+sample 3f7ffb1c c9832213 794a0966
+sample 3f7ffb1c 49292362 1a2a25c6
+sample 3f7ffb1c c8bd926c 545ee7a0
+sample 3f8004ee 48c00110 6a22001f
+sample 3f8004e8 c836063f 2b55d0e8
+sample 3f7ffb13 4998a2ce 00002a78
+sample 3f8004ef c92a8459 00000000
+sample 3f7ffb15 47818674 3be1fb28
+near x=0x1.0009eap+0 y=-0x1.fbdc7ap+18 bits 3f8004f5 c8fdee3d log2dist -30.88 cr 06b6402e crd 38d6c805b0000000 narrowed 06b6402e host 06b6402e
+sample 3f7ffb12 c96c309f 73fe63d7
+sample 3f8004f0 c8d3bcb5 1055d448
+sample 3f7ffb11 49a90fce 00000000
+sample 3f7ffb10 c8ec26fe 59be0e15
+sample 3f8004f7 c912a271 00034c40
+sample 3f8004fb 48d3b133 6f05693c
+sample 3f8004f8 48e3dc75 72874375
+sample 3f7ffb09 48d43e99 27b3cba2
+sample 3f7ffb02 c95aae5d 70adb0b2
+sample 3f7ffb03 493d8c82 14d5d83e
+near x=0x1.fff602p-1 y=0x1.6354p+17 bits 3f7ffb01 4831aa00 log2dist -26.00 cr 357e475e crd 3eafc8ebcffffff8 narrowed 357e475e host 357e475e
+sample 3f7ffafb 49155ae1 1da8c316
+sample 3f7ffaf9 c81126b7 47aedfd7
+sample 3f800509 c909f298 00d73dc9
+sample 3f800515 4901da27 7aff88d3
+near x=0x1.000a24p+0 y=-0x1.429c72p+18 bits 3f800512 c8a14e39 log2dist -28.97 cr 1a993e4a crd 3b5327c94fffffff narrowed 1a993e4a host 1a993e4b
+sample 3f800517 c8f3c01d 078d25d0
+sample 3f800514 c9072c2c 0195500c
+sample 3f7ffae3 c8c57e83 5638cb48
+sample 3f80051f c8633c81 253a105f
+sample 3f80051f c84d3a21 27c4d33f
+sample 3f7ffae4 48c9f1a6 283285a6
+sample 3f7ffae1 c94c5c49 6ea55a26
+near x=0x1.000a42p+0 y=-0x1.dfae0ep+18 bits 3f800521 c8efd707 log2dist -24.33 cr 0808550c crd 39010aa18fffffe7 narrowed 0808550c host 0808550c
+sample 3f7ffae0 47c47b72 39c8d7e8
+near x=0x1.fff5b8p-1 y=0x1.3b2214p+17 bits 3f7ffadc 481d910a log2dist -26.47 cr 3655d700 crd 3ecabadff0000006 narrowed 3655d700 host 3655d6ff
+sample 3f7ffadc 491f0929 1a9b789e
+sample 3f80052f c91f54fd 00000001
+sample 3f80052c c819ce3a 2d8d0b08
+sample 3f7ffad1 c93e895e 6c0567b2
+sample 3f800532 48f5d9af 790f0996
+sample 3f800535 c88f75c6 1dc8c67d
+sample 3f800536 4892658e 61dbe9d7
+sample 3f7ffacf c8444683 4afabf61
+sample 3f800536 471090ae 43b3c5ff
+sample 3f800534 c901014b 02f960df
+sample 3f7ffaca 49952a0a 000001c4
+sample 3f800538 48df52b2 74074bdc
+sample 3f7ffac9 c82ba85a 4990fc74
+sample 3f80053e 48ff2e18 7bc333d3
+sample 3f80053f 4892d454 622ec9b7
+near x=0x1.fff59p-1 y=-0x1.286578p+18 bits 3f7ffac8 c89432bc log2dist -25.77 cr 50e9ee6f crd 421d3dcdd0000009 narrowed 50e9ee6f host 50e9ee6f
+sample 3f80053f c862ae1b 24a7d31b
+sample 3f80053c 48cbb6e9 6f8d1928
+sample 3f7ffac7 c8e1d8d9 5a110082
+sample 3f7ffac4 c880f183 4eac7a8e
+sample 3f7ffabb 47af6f94 3a3f5370
+sample 3f7ffabf 494a2651 0f962c24
+sample 3f80054d 47c22c6d 4b130a79
+sample 3f7ffab5 496988ab 07ba08c6
+sample 3f80054e 48845efa 5f1eadbb
+sample 3f7ffab8 488b6344 2ee074ea
+near x=0x1.fff564p-1 y=0x1.3d58fcp+19 bits 3f7ffab2 491eac7e log2dist -29.94 cr 1989438a crd 3b3128714fffffff narrowed 1989438a host 1989438a
+sample 3f800554 c90dfd98 000017e4
+sample 3f800559 c916c56a 0000000c
+sample 3f80055e 489b760e 65160fa9
+sample 3f7ffaa7 487c961d 303b6ae5
+sample 3f7ffaa0 c952bd68 728d1526
+sample 3f7ffa9b 47f3bbb4 3810fffe
+sample 3f7ffa9a 49645f37 07e3b83b
+near x=0x1.000adp+0 y=0x1.c9940cp+18 bits 3f800568 48e4ca06 log2dist -26.05 cr 7737772f crd 46e6eee5effffff8 narrowed 7737772f host 7737772f
+sample 3f800569 c9030aa8 0023bee9
+near x=0x1.fff522p-1 y=-0x1.93368ep+18 bits 3f7ffa91 c8c99b47 log2dist -24.53 cr 5827ab38 crd 4304f5670fffffea narrowed 5827ab38 host 5827ab38
+sample 3f7ffa91 c79b9a64 4438cf1c
+sample 3f7ffa8d 496e0248 05048489
+sample 3f7ffa90 c9001a15 5ee060f6
+sample 3f7ffa89 4968b827 061fed23
+sample 3f7ffa89 49833903 000cc12e
+sample 3f800579 47fcd802 4f11f837
+sample 3f7ffa8e c8d7f593 5a01c288
+sample 3f80057e c90f6cd9 0000007c
+sample 3f7ffa88 498896e1 00004e1e
+sample 3f7ffa82 497e048f 0092fc38
+sample 3f7ffa88 498896e1 00004e1e
+near x=0x1.000b0ap+0 y=-0x1.078046p+19 bits 3f800585 c903c023 log2dist -24.32 cr 0003a7aa crd 37bd3d53fffff99c narrowed 0003a7aa host 0003a7ab
+sample 3f7ffa79 493dd7ea 102685e4
+sample 3f800584 4886a019 60f6fdf3
+sample 3f800588 c8e4a2ca 067c4406
+sample 3f7ffa75 47f416ac 37d74107
+sample 3f80058a 48e46e14 78873e10
+sample 3f80058c 48968168 651a47d9
+sample 3f7ffa76 49207381 17683e17
+sample 3f800591 c8f34a26 026ed4fa
+sample 3f800592 48f83c13 7dcb902a
+sample 3f7ffa6b c92be843 6ab8a40d
+sample 3f80059b c8a03187 1703895c
+sample 3f7ffa6e 4767e602 3bd2d76e
+near x=0x1.000b3p+0 y=-0x1.29a84cp+18 bits 3f800598 c894d426 log2dist -25.65 cr 19f59c3c crd 3b3eb3878ffffff6 narrowed 19f59c3c host 19f59c3d
+sample 3f7ffa68 496ec719 033cbc36
+sample 3f7ffa65 499322c7 00000001
+sample 3f80059f 48332906 5628d2aa
+sample 3f8005a5 c91419c5 00000000
+sample 3f7ffa5f 4991cab0 00000002
+sample 3f7ffa5f 4991cab0 00000002
+sample 3f8005a8 c8eb7b4f 0370b477
+sample 3f7ffa5e c7a3cd5e 44a8e205
+sample 3f7ffa55 c9612fbb 7908602c
+sample 3f8005ae c8057469 2e638a16
+sample 3f7ffa57 c9779d11 7ea67f33
+sample 3f7ffa56 c93f638e 7057503d
+sample 3f7ffa54 48cb9ea7 2573d42a
+sample 3f7ffa4e c86c8bde 4ea570e1
+sample 3f8005b4 48a90005 6aeebff3
+sample 3f8005b4 4888f834 62ac5e2f
+sample 3f8005bd 48cbe099 74327157
+sample 3f8005bd 4841fb19 5890f824
+sample 3f8005b4 48a90005 6aeebff3
+sample 3f8005bd c89b2bc1 1752cdc2
+sample 3f8005bc c7b849b2 339105a6
+sample 3f8005c5 488d7394 643f7174
+near x=0x1.000b8ep+0 y=-0x1.adb01cp+18 bits 3f8005c7 c8d6d80e log2dist -25.06 cr 0788451d crd 38f108a3affffff1 narrowed 0788451d host 0788451e
+sample 3f7ffa44 49149af7 190ee546
+sample 3f7ffa3f 495d4c9b 06110a9d
+sample 3f8005cd 489ee843 690a03c9
+sample 3f8005c9 c88a62ca 1b61cf19
+sample 3f8005cf 480cb02f 51e50fbd
+sample 3f8005cf c7fbe588 2f01cb9f
+sample 3f7ffa33 4911d9e0 19515322
+sample 3f7ffa32 c962f7ce 7adee50e
+sample 3f8005d5 c8f89fa2 0004d208
+near x=0x1.000bacp+0 y=0x1.6c2db6p+18 bits 3f8005d6 48b616db log2dist -27.59 cr 6f6069b5 crd 45ec0d36affffffd narrowed 6f6069b5 host 6f6069b5
+near x=0x1.fff46p-1 y=-0x1.9b81acp+14 bits 3f7ffa30 c6cdc0d6 log2dist -27.19 cr 41256ca5 crd 4024ad94affffffc narrowed 41256ca5 host 41256ca6
+sample 3f7ffa34 c96ea330 7dd5ce72
+sample 3f7ffa2e c71d9c79 421000ee
+sample 3f8005d4 48ee6506 7e1a29e8
+sample 3f8005db c821920e 2a233fbb
+sample 3f8005dd c6626497 3d994785
+sample 3f8005da c89f2e96 1581b043
+sample 3f8005de 48982d14 67b4ee31
+sample 3f8005df 489e1fbb 6950208e
+sample 3f8005da 45db918f 4060691d
+sample 3f7ffa27 c8db5886 5c63955e
+sample 3f7ffa27 c90d5737 64b8a4b9
+sample 3f7ffa1b 4702f1f6 3d48d93a
+sample 3f8005e6 48ef5ad8 7f1c82d9
+sample 3f8005e7 4846c64f 59ed275d
+sample 3f8005e4 c8ad7ddf 116812e4
+near x=0x1.fff432p-1 y=0x1.e8cf44p+17 bits 3f7ffa19 487467a2 log2dist -25.14 cr 2f328c14 crd 3de651827000000f narrowed 2f328c14 host 2f328c13
+sample 3f8005ed 48c5ba90 74478b9d
+sample 3f7ffa19 c93fe461 728c1fc7
+sample 3f8005e9 c8da4b1c 054d0d75
+sample 3f8005ea 4561a6c2 3ff59279
+sample 3f7ffa13 4923a3cf 13bcbcec
+sample 3f7ffa12 48a6d2e4 2928e845
+near x=0x1.000bd8p+0 y=0x1.2b4cd2p+18 bits 3f8005ec 4895a669 log2dist -24.08 cr 676eff34 crd 44eddfe67000001e narrowed 676eff34 host 676eff34
+sample 3f7ffa17 c9451409 7402a7e6
+sample 3f7ffa14 c8c9b9a6 5a6844de
+sample 3f7ffa11 4973611c 0006df10
+near x=0x1.fff416p-1 y=0x1.c9d14ap+16 bits 3f7ffa0b 47e4e8a5 log2dist -24.10 cr 37c61331 crd 3ef8c2662fffffe2 narrowed 37c61331 host 37c61331
+sample 3f8005f7 4817060b 53c34f57
+sample 3f7ffa10 489ced47 2a7e5c29
+near x=0x1.fff416p-1 y=0x1.c9d14ap+16 bits 3f7ffa0b 47e4e8a5 log2dist -24.10 cr 37c61331 crd 3ef8c2662fffffe2 narrowed 37c61331 host 37c61331
+sample 3f7ffa05 c889e3ea 52110aee
+near x=0x1.fff40cp-1 y=-0x1.037048p+19 bits 3f7ffa06 c901b824 log2dist -24.22 cr 62704791 crd 444e08f22fffffe4 narrowed 62704791 host 62704792
+sample 3f7ff9fb 4931bf9f 0f37615d
+sample 3f800607 c8a4c9e6 12aecb88
+sample 3f7ff9f6 c8c0854e 59ab2d42
+near x=0x1.fff3e6p-1 y=-0x1.a1cc6p+18 bits 3f7ff9f3 c8d0e630 log2dist -24.35 cr 5bfe1883 crd 437fc31050000019 narrowed 5bfe1883 host 5bfe1882
+sample 3f7ff9f7 48d8dd12 21fe5fdf
+sample 3f7ff9f2 48c307fc 24d8b917
+sample 3f800613 48a3a42f 6c4484b1
+sample 3f7ff9f4 49766070 00006521
+sample 3f800612 c7c0a72e 32478037
+sample 3f7ff9ef 491acd43 151fc207
+sample 3f80061d c908780d 00000000
+sample 3f7ff9ec c8d2f4be 5c607aad
+near x=0x1.000c3ap+0 y=-0x1.24c17ap+18 bits 3f80061d c89260bd log2dist -26.23 cr 171fd3d6 crd 3ae3fa7ab0000007 narrowed 171fd3d6 host 171fd3d6
+sample 3f80061f c81ca0c4 29dbd415
+sample 3f7ff9e8 495d5539 02a68f67
+near x=0x1.000c46p+0 y=0x1.28eba8p+18 bits 3f800623 489475d4 log2dist -24.30 cr 688d25f9 crd 4511a4bf2fffffe6 narrowed 688d25f9 host 688d25f9
+sample 3f800627 c8925905 16e239d2
+sample 3f7ff9db c8194488 4a162518
+near x=0x1.fff3b2p-1 y=-0x1.635ab6p+19 bits 3f7ff9d9 c931ad5b log2dist -25.20 cr 70be174a crd 4617c2e93000000e narrowed 70be174a host 70be1749
+near x=0x1.000c54p+0 y=-0x1.21c5a2p+18 bits 3f80062a c890e2d1 log2dist -24.08 cr 173272f5 crd 3ae64e5eafffffe2 narrowed 173272f5 host 173272f6
+sample 3f80062a 483ee09d 5a039e2e
+near x=0x1.000c64p+0 y=0x1.7d6608p+18 bits 3f800632 48beb304 log2dist -24.14 cr 74b760dd crd 4696ec1bafffffe3 narrowed 74b760dd host 74b760dd
+sample 3f7ff9cd 49640c28 002dee38
+sample 3f7ff9cf 49316e3a 0df5c8fe
+sample 3f80063e 48aadca2 6f8f06e4
+sample 3f7ff9c8 492322ba 11b78519
+sample 3f80063c c71670d9 3a2c6d0b
+sample 3f800646 c8dd90f6 00cd001e
+near x=0x1.000c88p+0 y=-0x1.de6056p+16 bits 3f800644 c7ef302b log2dist -24.61 cr 2e951b31 crd 3dd2a3662fffffeb narrowed 2e951b31 host 2e951b32
+near x=0x1.000c8ep+0 y=0x1.72e9ap+11 bits 3f800647 453974d0 log2dist -26.31 cr 3fe1f953 crd 3ffc3f2a6ffffffa narrowed 3fe1f953 host 3fe1f953
+sample 3f7ff9b9 48e86b57 1e9517a7
+sample 3f800648 48dd01e2 7e0f04a0
+sample 3f800644 c88a2535 18791c60
+sample 3f800648 48bf8d08 75b253e3
+sample 3f7ff9bc c8e71569 601b659c
+sample 3f800649 c904d1a9 00000000
+sample 3f7ff9b4 c9332ec1 7255f1dd
+sample 3f800650 484805a0 5bf21f97
+near x=0x1.000ca4p+0 y=-0x1.59a5f2p+16 bits 3f800652 c7acd2f9 log2dist -24.09 cr 332685c4 crd 3e64d0b88fffffe2 narrowed 332685c4 host 332685c4
+sample 3f800652 c88f52e2 16a0c0f4
+sample 3f800656 c8bbc878 09d43f0e
+sample 3f800657 c8ea0bb1 00009512
+sample 3f80065d c8f24c1e 000003fa
+sample 3f7ff9aa 49524cef 03669643
+sample 3f80065e 481863e0 5555e73c
+near x=0x1.fff344p-1 y=0x1.deb0f2p+18 bits 3f7ff9a2 48ef5879 log2dist -25.33 cr 1d1c84ca crd 3ba390994ffffff3 narrowed 1d1c84ca host 1d1c84cb
+sample 3f800662 48b10d01 726cd8d4
+sample 3f80066d 485c13c5 5f5754dc
+sample 3f7ff99f 48461e2e 313655c8
+sample 3f7ff99f 49078d9a 1882a029
+sample 3f80066d 46e1146c 438e04db
+sample 3f800668 47d0740e 4e892d1a
+sample 3f80066f 479bd928 4ac20166
+sample 3f7ff995 497bcf72 0000000a
+sample 3f7ff996 c9370cea 746a3677
+near x=0x1.000ce4p+0 y=-0x1.2e7c88p+18 bits 3f800672 c8973e44 log2dist -29.27 cr 138a4a68 crd 3a71494d0fffffff narrowed 138a4a68 host 138a4a69
+sample 3f800676 487192e3 62a44d2f
+sample 3f800676 c8b4d1ae 0acbad72
+sample 3f7ff98e 493cde0f 08964cd0
+sample 3f7ff989 48858f17 2c066cf5
+sample 3f800678 479aba58 4abcb7ac
+sample 3f800674 c8620dc6 1e972317
+sample 3f80067d 47a51022 4b8d028b
+sample 3f800679 c8e1b646 00026e0a
+sample 3f7ff986 4822ce44 33961de3
+sample 3f7ff986 48d904f9 1fc5fa80
+sample 3f7ff986 c894ef43 5533bab5
+sample 3f7ff982 c7552ecf 435edfce
+sample 3f800685 c8e7a9b6 00001c6d
+sample 3f7ff987 c7f2784f 484e7e13
+sample 3f7ff975 4980ad14 00000000
+sample 3f7ff978 c93c52cf 76f0c8ba
+sample 3f7ff978 482f4cc6 3291fb0c
+sample 3f7ff971 c94f0c44 7caed26a
+sample 3f7ff96b 490995bc 16a210bc
+sample 3f800697 459f6c46 40328670
+sample 3f7ff96b 490ef5b4 150e0ea0
+sample 3f7ff96a 4788539a 3a6b8d89
+sample 3f80069b c7aaef2e 32bb6f3c
+sample 3f80069d 4894e1c4 6bda6138
+sample 3f7ff96f c81e4798 4b2c6d08
+sample 3f800694 4898dc2f 6cca0073
+sample 3f80069e 48cf6866 7d55befd
+sample 3f7ff963 48ea9977 1c84790a
+sample 3f7ff961 c91df19e 6e9d84f6
+sample 3f8006a0 c80962e8 2afa9710
+sample 3f8006a6 48a93b4f 722db73a
+sample 3f8006a1 4860828c 61083e72
+sample 3f7ff95f 494b47d6 02b3b00d
+sample 3f7ff95f 494b47d6 02b3b00d
+sample 3f8006af 484396e0 5cf3dac1
+sample 3f7ff957 c911768f 6b244f02
+sample 3f8006b5 c88010ff 18bc7792
+sample 3f8006ac c838219b 23c4aba1
+sample 3f7ff951 493b4bfb 070b197c
+sample 3f7ff94d 47450e89 3bbcb537
+sample 3f8006b6 c6c82e59 3bac71f3
+sample 3f8006b8 47593f61 47aed78b
+sample 3f7ff949 4852de67 2f8748b0
+sample 3f7ff94f c939a21e 7780bb82
+sample 3f8006ba 489101a6 6b75b594
+sample 3f7ff948 48056e04 355d618d
+sample 3f8006bf 48d32800 7f800000
+sample 3f8006c5 c8aeacca 0a27b3ab
+sample 3f7ff946 c92f3372 749a3bee
+sample 3f8006c2 4883cb5e 679d8860
+sample 3f8006c1 48507f0e 5f3275c3
+sample 3f7ff93f c910f8a3 6b9c8c6b
+sample 3f7ff93e 487dc474 2c220bd2
+sample 3f8006c4 c8b7b5e0 07758857
+sample 3f7ff938 c8df31ac 61972c37
+near x=0x1.fff26cp-1 y=0x1.4dfaf4p+19 bits 3f7ff936 4926fd7a log2dist -25.63 cr 0c5a4c59 crd 398b498b2ffffff6 narrowed 0c5a4c59 host 0c5a4c5a
+sample 3f7ff92d 46ab1630 3dd161ea
+sample 3f8006d1 48253965 58da4c61
+sample 3f8006d7 48946cb1 6d38c340
+sample 3f8006d1 c89ff7b0 0e4e8867
+sample 3f8006db c7eab9b9 2d545184
+sample 3f7ff92f 48abac40 25172c92
+sample 3f8006d9 c8c0c45e 03fe3521
+sample 3f7ff927 c93da813 7a09f62c
+sample 3f8006e5 c853be64 1e91fbb2
+sample 3f8006e6 471f3d54 45a6924f
+near x=0x1.fff23ap-1 y=-0x1.17cf02p+19 bits 3f7ff91d c90be781 log2dist -26.48 cr 6aeb99e0 crd 455d733bf0000006 narrowed 6aeb99e0 host 6aeb99df
+sample 3f7ff91a 496d8d7b 00000002
+sample 3f7ff91f c93c0e96 79c8e85a
+sample 3f7ff918 c8f4d089 659624af
+sample 3f8006fb 484675ac 5eaee663
+sample 3f7ff909 c8cd76d3 5fb78f5f
+sample 3f8006f8 c7e039a0 2ddbd0d1
+sample 3f7ff903 c92faf78 76d14557
+sample 3f7ff906 c8bd9a99 5d477175
+sample 3f7ff908 494c0bc7 001b7262
+sample 3f7ff906 c87ae502 532ffed9
+sample 3f7ff906 48c4e2f8 20864eb5
+near x=0x1.000df8p+0 y=-0x1.c80ee2p+18 bits 3f8006fc c8e40771 log2dist -25.93 cr 0000002b crd 36f5400000217d88 narrowed 0000002b host 0000002b
+near x=0x1.000ep+0 y=-0x1.9a8bfcp+18 bits 3f800700 c8cd45fe log2dist -25.86 cr 000aecca crd 37d5d994ffffff73 narrowed 000aecca host 000aeccb
+sample 3f800707 c80c2854 2941f9a0
+sample 3f800707 48bd2efe 7b68b1e2
+sample 3f7ff8fb c84f0599 4fd8bf42
+sample 3f800704 c8e012a9 0000009a
+sample 3f80070b c8981982 0f2b21e7
+sample 3f7ff8f5 c8efd7b6 658f10ff
+sample 3f80070f c89419d1 1057332a
+sample 3f800709 c891ad4c 1141ff20
+sample 3f7ff8f8 c94801a5 7ee072f7
+sample 3f80070f 482d6269 5b100bd1
+sample 3f7ff8f8 c82f3221 4d5a41f5
+near x=0x1.000e2p+0 y=-0x1.d3e02p+15 bits 3f800710 c769f010 log2dist -26.24 cr 3626965b crd 3ec4d2cb6ffffff9 narrowed 3626965b host 3626965b
+sample 3f800715 c81a9ce9 26c75eaa
+near x=0x1.000e18p+0 y=-0x1.b365c8p+18 bits 3f80070c c8d9b2e4 log2dist -24.35 cr 00000671 crd 3749c5fffffcda91 narrowed 00000671 host 00000672
+sample 3f7ff8eb 49535d8c 000040e3
+sample 3f7ff8f4 48c2bb28 208c131d
+sample 3f7ff8e9 c8edb1a2 657c9498
+near x=0x1.fff1d4p-1 y=0x1.a50ebep+19 bits 3f7ff8ea 4952875f log2dist -24.21 cr 00005943 crd 378650dfffffc8d2 narrowed 00005943 host 00005944
+sample 3f7ff8e8 c837783d 4e2200b6
+near x=0x1.000e3cp+0 y=0x1.d2069cp+16 bits 3f80071e 47e9034e log2dist -24.60 cr 52268976 crd 4244d12eb0000015 narrowed 52268976 host 52268975
+sample 3f7ff8e3 467c6ff6 3e314b0b
+sample 3f800723 c86495cf 1ab01014
+sample 3f800723 c786f6cf 349c7988
+sample 3f800725 c75420c3 36f22f10
+sample 3f800722 c8e62c5a 00000002
+sample 3f7ff8e4 494e6357 00019ce1
+sample 3f80072b 487154ea 667c9c5a
+sample 3f7ff8de c9136b01 6ee19d1d
+sample 3f7ff8d9 483d496b 30328194
+sample 3f80072e c84b7cee 1e8d0cac
+near x=0x1.000e5cp+0 y=0x1.813958p+17 bits 3f80072e 48409cac log2dist -27.37 cr 5ea20079 crd 43d4400f2ffffffd narrowed 5ea20079 host 5ea2007a
+sample 3f800733 4869d78f 656d36a2
+sample 3f800737 c8bf7961 012ed9d0
+sample 3f800736 4837a0b1 5d4e99e9
+sample 3f800731 c8a3398c 0a900e05
+sample 3f7ff8c9 c93393e6 79e3b11d
+sample 3f7ff8cf 460c24cb 3ebf577e
+sample 3f800739 48ae2c70 782b23c5
+sample 3f7ff8cc 49685245 00000000
+sample 3f800739 489fa561 7378cfc2
+sample 3f7ff8c1 493dba0a 0182d59b
+sample 3f80073c c832b5c2 2252b411
+sample 3f800742 480591a0 555005e4
+sample 3f7ff8bd c8e3d9d6 64c2030e
+sample 3f7ff8c0 49671085 00000000
+sample 3f7ff8be c932929e 79e9c8f7
+sample 3f7ff8be 4823fb66 32100206
+sample 3f80074b 456b8df5 40140ed9
+sample 3f80074f c7b1fcf3 30cd01ec
+sample 3f800748 c802ab27 2a0a2a9f
+sample 3f7ff8b1 c9063d6d 6bb14095
+sample 3f7ff8b1 c90bcb07 6d8c02f9
+sample 3f800755 c74d5f5f 3702afc5
+sample 3f7ff8ab 490af8d1 118ae9a7
+sample 3f800751 47e528a9 525d5e9d
+sample 3f7ff8ae 4913a81f 0eb91739
+sample 3f80075d 4892155a 6ffc5050
+sample 3f7ff8a7 48a544e4 241825f1
+sample 3f7ff89b 4951229e 000002ee
+sample 3f800762 481c017e 59724371
+sample 3f7ff89e 49290b18 07305292
+sample 3f800764 c7f97ce7 2aada31f
+sample 3f7ff89a 48e76743 18e07966
+near x=0x1.000ed2p+0 y=-0x1.d83742p+17 bits 3f800769 c86c1ba1 log2dist -27.46 cr 180c0ad3 crd 3b01815a50000003 narrowed 180c0ad3 host 180c0ad2
+sample 3f7ff896 c7c3c453 47a448c1
+sample 3f7ff892 4912ef08 0e3cb80d
+sample 3f800770 c6b8345c 3b9b6d0e
+sample 3f7ff88b c8dea70d 64e821f0
+sample 3f7ff88d 48501fdd 2e047856
+sample 3f7ff889 47c232d2 374a3ae8
+sample 3f80077e 489bc568 74152406
+sample 3f7ff887 48c4aaf9 1e55a3ec
+sample 3f800780 c8ac062b 054d0917
+sample 3f800782 c8a924e7 06360613
+sample 3f800786 4856a7ad 63dee088
+sample 3f7ff87f 49211992 08fe6bec
+sample 3f80078d 48183d7b 5961f060
+near x=0x1.fff0f2p-1 y=0x1.1d5746p+17 bits 3f7ff879 480eaba3 log2dist -24.86 cr 335d512e crd 3e6baa25cfffffee narrowed 335d512e host 335d512f
+sample 3f7ff87c c8fcbb84 6a477028
+sample 3f800793 47e3195f 52da4ca8
+sample 3f7ff878 4881df53 296ef1f6
+sample 3f800796 48839e6d 6c81a64b
+sample 3f7ff86b 494bbeac 00000340
+sample 3f7ff86f 488307f8 291d842c
+sample 3f7ff86e c883cfd7 55fe44a3
+sample 3f800799 c80299b3 291a5988
+sample 3f80079b 48aa61ac 79e37896
+sample 3f7ff863 c89b30c4 5a1a6597
+sample 3f7ff866 48866b7d 2873e9bc
+sample 3f8007a0 c8951689 0c361fee
+sample 3f8007a0 c88066e8 13543b69
+sample 3f7ff85f 48585c6d 2cdd4d3c
+sample 3f7ff85a c8c6680b 61ab2a96
+near x=0x1.fff0b4p-1 y=-0x1.0d6c48p+19 bits 3f7ff85a c906b624 log2dist -24.15 cr 6df05507 crd 45be0aa0d000001d narrowed 6df05507 host 6df05507
+sample 3f8007a4 c7bb7f7e 2f515e03
+sample 3f8007a9 480de66c 57fff5cb
+sample 3f8007ad c8cab80c 000001a3
+sample 3f8007a9 c89c865c 096ee5be
+near x=0x1.000f52p+0 y=-0x1.75757ep+18 bits 3f8007a9 c8bababf log2dist -26.91 cr 001073c7 crd 37e073c680000022 narrowed 001073c7 host 001073c7
+sample 3f7ff853 49537fe2 00000006
+sample 3f8007b7 c85aca7b 19707330
+sample 3f8007ac c8b5d1cd 00971185
+sample 3f8007b6 c8b32468 0130144c
+near x=0x1.000f6cp+0 y=0x1.401b34p+18 bits 3f8007b6 48a00d9a log2dist -24.17 cr 771a40fc crd 46e3481f8fffffe4 narrowed 771a40fc host 771a40fc
+sample 3f7ff849 48d686f3 1a267cb3
+sample 3f8007b4 4838e140 5f92f5a0
+sample 3f8007b4 4782af47 4ace814d
+sample 3f8007be 4804002f 56865088
+sample 3f8007bb c7c4656b 2e5bc44a
+near x=0x1.000f76p+0 y=-0x1.6558cap+18 bits 3f8007bb c8b2ac65 log2dist -24.20 cr 0131775b crd 38262eeb6fffffe4 narrowed 0131775b host 0131775c
+sample 3f7ff846 c8d83c68 6520d430
+sample 3f7ff845 c889be2b 5780d318
+sample 3f7ff846 c92871c8 7a245fc8
+sample 3f8007c5 4865c84d 67b273cf
+sample 3f7ff83b c85febba 53151abe
+sample 3f8007cd 4875cf0e 6aad7e4d
+sample 3f8007cf 4808b4b3 578b2db0
+sample 3f7ff832 c6dd6e26 41e9ee0e
+sample 3f7ff836 c81932dd 4ceef119
+sample 3f8007d7 47bd4cca 502ee4f7
+sample 3f8007d4 c82dda4e 20c8e75c
+sample 3f7ff830 489d1b98 23ca448c
+sample 3f7ff829 48e17976 179da5ac
+sample 3f7ff825 c8df724e 670d0c31
+sample 3f7ff82c 4952c1df 00000001
+sample 3f8007dc c897d666 09aa2441
+sample 3f8007e9 c8d49605 00000000
+sample 3f7ff81a c8b99dc3 608947da
+sample 3f8007e8 47bb6d74 5028e4e8
+sample 3f7ff813 c894b497 5a0d05a7
+sample 3f8007e8 4751c30b 48ce8014
+near x=0x1.fff02cp-1 y=0x1.25b5aep+17 bits 3f7ff816 4812dad7 log2dist -24.72 cr 325ecb1d crd 3e4bd963afffffed narrowed 325ecb1d host 325ecb1e
+sample 3f8007ec c697a946 3c162122
+sample 3f8007f6 c82bd8dc 20a0d461
+sample 3f7ff80b c885278f 575a51b4
+sample 3f8007f7 c7726bea 349728ee
+sample 3f7ff814 489dcbd5 2347631b
+sample 3f7ff80e c930de13 7ed29cde
+sample 3f8007fd 483d64f0 61932731
+sample 3f7ff806 48e802b3 15bcb3a1
+sample 3f7ff801 c776fa16 450c11e4
+sample 3f800805 c40da0ad 3f5edc6e
+sample 3f7ff7ff 4783913f 398c183c
+sample 3f7ff7fe 488e0757 25d2f5cd
+sample 3f80080d 479f51d0 4df08570
+sample 3f80080e 46375036 418f0369
+sample 3f80080b 48911efc 741655ee
+sample 3f80080b 48911efc 741655ee
+sample 3f80080f 47954f52 4d0b18e1
+sample 3f800811 c8c7a476 0000000e
+sample 3f7ff7f0 49115b2d 0aa00323
+near x=0x1.ffefdcp-1 y=0x1.9c3d5p+19 bits 3f7ff7ee 494e1ea8 log2dist -25.24 cr 00000001 crd 369000000d8c407f narrowed 00000001 host 00000001
+sample 3f80081a c80b51a2 260b12cf
+sample 3f80081f c7afb272 2f651530
+sample 3f7ff7e3 4749dba8 3ada445e
+sample 3f7ff7e2 c89e5e23 5c78e45e
+sample 3f800821 c8332e88 1ea216d7
+sample 3f800821 c8b6f325 00007914
+near x=0x1.00104ep+0 y=-0x1.35d384p+18 bits 3f800827 c89ae9c2 log2dist -24.15 cr 068d0b02 crd 38d1a1604fffffe3 narrowed 068d0b02 host 068d0b03
+sample 3f7ff7e4 c7f1c653 4a892caa
+sample 3f7ff7e4 488b4471 26074d21
+sample 3f7ff7da c8ba42f7 61ac7ee9
+near x=0x1.00105ap+0 y=-0x1.96ff54p+18 bits 3f80082d c8cb7faa log2dist -24.33 cr 00000001 crd 369000001973c8d0 narrowed 00000001 host 00000001
+sample 3f7ff7d3 48923152 248a2959
+sample 3f7ff7d2 491f6860 04ab7085
+sample 3f800836 46ad5770 4381c9f2
+sample 3f800830 482841da 5e893cfa
+sample 3f80083d 48a67ac6 7d48fd75
+sample 3f800834 47624bb2 49f23966
+sample 3f7ff7d0 c91de062 79bcbd48
+sample 3f80083a 4792b13f 4d1303c3
+sample 3f800839 c8037ed7 2719302e
+sample 3f80083a c7e7417c 2a0b231f
+near x=0x1.001072p+0 y=-0x1.247214p+16 bits 3f800839 c792390a log2dist -24.93 cr 31eee06b crd 3e3ddc0d50000011 narrowed 31eee06b host 31eee06b
+sample 3f80083a c8b12a2f 000307f8
+sample 3f800838 c89dbc83 050b2a9e
+sample 3f80083f c8b31c78 0000e544
+near x=0x1.ffef8ap-1 y=0x1.21f46p+17 bits 3f7ff7c5 4810fa30 log2dist -26.93 cr 320938bd crd 3e412717affffffc narrowed 320938bd host 320938bd
+sample 3f800838 c7ee9a85 295eda0c
+near x=0x1.ffef8cp-1 y=0x1.9468c2p+19 bits 3f7ff7c6 494a3461 log2dist -24.61 cr 00000000 crd 368fffffd63438ca narrowed 00000000 host 00000000
+sample 3f80083c c8942474 0881df1e
+sample 3f800847 c82f8376 1eb65961
+sample 3f800846 c8c8a053 00000001
+sample 3f7ff7bd c73c2282 43d8c244
+sample 3f7ff7b6 494708fb 00000001
+sample 3f800855 48734b5f 6d269a0b
+sample 3f7ff7b4 c8587a03 53b3c443
+sample 3f7ff7aa c8c91134 653dfbb7
+sample 3f7ff7a9 c7d78519 4999448c
+sample 3f80085d c82bda1b 1f142c2f
+sample 3f80085f c88d785d 0a16339b
+sample 3f7ff7ac 49255eb9 01606ec5
+sample 3f800860 485e2069 69684ffa
+sample 3f800861 48a7a7f3 7ec8debf
+sample 3f7ff79f c8c5d016 64d448ba
+sample 3f7ff79f c8b537a5 61b01e62
+sample 3f7ff799 48acbd64 1ebcaad4
+sample 3f80086b 483045e1 60ed38ca
+sample 3f7ff79c 4935cf50 00000ad9
+sample 3f7ff796 4930c87a 000074e5
+near x=0x1.0010e6p+0 y=-0x1.5be072p+17 bits 3f800873 c82df039 log2dist -24.67 cr 1e576438 crd 3bcaec86f0000014 narrowed 1e576438 host 1e576438
+sample 3f800877 c82affcb 1ed73f7d
+sample 3f800876 47f9ddaa 5748de8a
+near x=0x1.0010ep+0 y=-0x1.2840eep+18 bits 3f800870 c8942077 log2dist -25.29 cr 071fce91 crd 38e3f9d22ffffff3 narrowed 071fce91 host 071fce92
+sample 3f7ff78a 481fcc1e 303795c9
+sample 3f80087e 48a62354 7f13067a
+sample 3f800879 486b0a95 6c5a4e84
+sample 3f7ff787 48622caf 29ded3ba
+sample 3f7ff785 c7320d5f 43b64786
+sample 3f7ff78c c835ef49 50cbacd8
+near x=0x1.0010fcp+0 y=-0x1.1159dcp+16 bits 3f80087e c788acee log2dist -24.31 cr 326505dd crd 3e4ca0bbafffffe6 narrowed 326505dd host 326505de
+near x=0x1.ffef18p-1 y=0x1.814092p+19 bits 3f7ff78c 4940a049 log2dist -24.71 cr 00000004 crd 36c1fffffd8f45b2 narrowed 00000004 host 00000004
+sample 3f7ff77b 48ecab1c 12084bf5
+near x=0x1.ffef08p-1 y=0x1.d43f3ep+18 bits 3f7ff784 48ea1f9f log2dist -24.30 cr 12ad8f0a crd 3a55b1e14fffffe6 narrowed 12ad8f0a host 12ad8f0b
+sample 3f7ff779 4736b0c7 3b1516fd
+near x=0x1.ffeefcp-1 y=-0x1.5cb2bap+15 bits 3f7ff77e c72e595d log2dist -26.30 cr 43a443f5 crd 4074887eaffffffa narrowed 43a443f5 host 43a443f6
+near x=0x1.00111ep+0 y=0x1.5d1622p+17 bits 3f80088f 482e8b11 log2dist -24.12 cr 61220500 crd 442440a00fffffe3 narrowed 61220500 host 61220501
+sample 3f800891 c8050068 25c77e8f
+sample 3f800893 c81cc2d0 212a1526
+sample 3f7ff774 c8e89055 6c44a5a0
+sample 3f800891 4827ba2f 5fda30bf
+sample 3f7ff76b 46f0a834 3c9102ca
+sample 3f800897 c86ee26d 11350b18
+sample 3f7ff76d c882c2cd 58bb7839
+sample 3f7ff76a 489900b0 21da508f
+sample 3f800894 c87bfc6a 0ebcbabe
+sample 3f80089e 47ba1254 518d00b1
+sample 3f7ff76c 47ab93b9 372a1481
+sample 3f7ff766 48fb39d6 0ebdf48d
+sample 3f7ff768 48d7942f 15b14edd
+sample 3f7ff768 48bbd521 1b152e4a
+sample 3f7ff760 49194930 03dbfd4e
+sample 3f8008a8 c87568e1 0f970fdb
+sample 3f8008b7 c8b977b2 0000000a
+sample 3f8008b6 c785b2db 32574635
+sample 3f7ff74f c8e22b9a 6bc60a35
+sample 3f7ff74e c897279e 5d194248
+sample 3f7ff749 c765ddd9 451c8311
+sample 3f7ff74a 491d251b 01bcf947
+sample 3f7ff74a c8f6df73 6ff8f67c
+sample 3f8008bb 4799ba06 4e983451
+sample 3f8008bd c86ee39b 106ee120
+sample 3f8008b8 c82c4df9 1d9b66eb
+sample 3f7ff746 492e5a90 00000deb
+sample 3f7ff747 c8c79abc 66b514e1
+near x=0x1.ffee72p-1 y=0x1.9a77d4p+17 bits 3f7ff739 484d3bea log2dist -27.52 cr 2b27b22d crd 3d64f645affffffd narrowed 2b27b22d host 2b27b22d
+sample 3f7ff73f c9169cc1 7aed3c15
+sample 3f8008c4 480c6ebd 5b33ceff
+sample 3f8008cb c89aaaae 0227a374
+sample 3f8008cf c8a8c2e7 00007e13
+sample 3f8008cf c80ec4ab 231eb670
+near x=0x1.ffee62p-1 y=0x1.4c90a6p+19 bits 3f7ff731 49264853 log2dist -24.26 cr 0001e466 crd 37ae465800000d59 narrowed 0001e466 host 0001e465
+sample 3f7ff732 c7abccfa 48048b24
+sample 3f7ff738 c920bd17 7f1b6b86
+sample 3f8008d2 c8907afd 0609f7b2
+sample 3f8008d2 46ae3e65 43ca3fb2
+sample 3f8008df c82444e9 1e9eafb1
+sample 3f8008dc 478b9ff6 4d6ba947
+sample 3f7ff722 492aafad 000016f2
+sample 3f7ff727 4895815b 21a44310
+sample 3f7ff726 46460cf9 3e38d212
+sample 3f8008e5 c8b0c77e 00000097
+sample 3f8008e7 c8194002 20b519f0
+sample 3f8008e6 c7850645 321fd1c5
+sample 3f8008e1 c7d4d1bd 2a2a16a8
+near x=0x1.ffee34p-1 y=0x1.5b6198p+19 bits 3f7ff71a 492db0cc log2dist -24.81 cr 00000317 crd 3738bbfffffb6d1f narrowed 00000317 host 00000318
+sample 3f8008e8 484288ab 66894402
+sample 3f7ff715 46b8a231 3d244990
+sample 3f8008e8 48830462 741319d6
+sample 3f8008f6 c5f19ed5 3df746d7
+sample 3f7ff714 48b76f23 1a942e1f
+sample 3f7ff70f c8e0a20f 6cbca195
+sample 3f7ff70c 491d158d 004873ba
+sample 3f7ff707 c9055be2 756f19c5
+sample 3f7ff702 48a618c0 1dca1627
+sample 3f8008f8 c7efa09e 273cb708
+sample 3f800900 4884bef6 75517a83
+sample 3f800907 47c32a53 53515993
+sample 3f7ff6f2 4851b9a2 2a11fc2e
+near x=0x1.ffedeap-1 y=0x1.9d76d6p+18 bits 3f7ff6f5 48cebb6b log2dist -24.16 cr 155174a1 crd 3aaa2e942fffffe3 narrowed 155174a1 host 155174a2
+near x=0x1.ffedeap-1 y=0x1.30463ep+18 bits 3f7ff6f5 4898231f log2dist -24.84 cr 207ac091 crd 3c0f581210000012 narrowed 207ac091 host 207ac091
+sample 3f7ff6e9 c865cc2e 570837ab
+sample 3f7ff6ed c9155da8 7c952b81
+sample 3f7ff6f0 48242b01 2eb01688
+sample 3f800914 47e6ba38 5714024b
+sample 3f80091c c88878ff 07722e0b
+sample 3f80091c c88878ff 07722e0b
+sample 3f800923 c8733662 0d637514
+sample 3f7ff6db c90dfe47 7a0817ea
+sample 3f7ff6db 487a1be1 25ad9bdd
+sample 3f800922 4746fcb2 49b28c43
+near x=0x1.ffedbap-1 y=-0x1.f3aa7ep+18 bits 3f7ff6dd c8f9d53f log2dist -27.51 cr 72f1ff00 crd 465e3fe00ffffffd narrowed 72f1ff00 host 72f1ff00
+near x=0x1.ffedb2p-1 y=-0x1.2d77ccp+19 bits 3f7ff6d9 c916bbe6 log2dist -25.77 cr 7da92a43 crd 47b525486ffffff7 narrowed 7da92a43 host 7da92a43
+sample 3f80092a 47570e25 4a940579
+sample 3f800935 48869796 7752e94b
+sample 3f7ff6ce c8c8c0da 691635d1
+sample 3f800939 480b5132 5c721766
+sample 3f800939 480b5132 5c721766
+sample 3f7ff6c7 c91a643a 7f800000
+sample 3f800945 c89c9c58 00045906
+sample 3f7ff6c1 48317579 2d00e9f8
+sample 3f800943 479b356e 4fa8dc63
+sample 3f800943 4840ab70 67ad8ee7
+sample 3f800941 c88e7767 040d2cc3
+sample 3f7ff6bf 4928d661 00000114
+sample 3f7ff6ba c8a9481a 62dbad6e
+sample 3f800940 4853bd42 6b9c62e4
+sample 3f800949 c8511389 13b3c8be
+near x=0x1.ffed64p-1 y=0x1.661e9ap+16 bits 3f7ff6b2 47b30f4d log2dist -25.40 cr 3615166c crd 3ec2a2cd7000000c narrowed 3615166c host 3615166c
+sample 3f800957 c80ea71c 2175a364
+near x=0x1.001298p+0 y=0x1.347b5ep+14 bits 3f80094c 469a3daf log2dist -24.16 cr 43874b9c crd 4070e9737000001d narrowed 43874b9c host 43874b9c
+sample 3f800951 485247f1 6b9eb6fe
+sample 3f80095d c7b31d16 2c930e76
+sample 3f800959 479ae0a8 4fc6288f
+sample 3f7ff6a6 491c5163 00024462
+sample 3f800961 483de255 679b55af
+sample 3f800966 47f8377b 59bf50a5
+sample 3f7ff699 48da02eb 113f328c
+near x=0x1.0012dap+0 y=-0x1.2d6488p+17 bits 3f80096d c816b244 log2dist -24.77 cr 1f7ac3db crd 3bef587b6fffffed narrowed 1f7ac3db host 1f7ac3dc
+sample 3f800969 48294ff5 636207a5
+sample 3f80096a 4890b84d 7ce33cd3
+sample 3f7ff6a0 c90ec024 7bcd0cb1
+sample 3f7ff697 c8c99c76 6a3a0e54
+sample 3f7ff69c c8fc7a12 74ee9cce
+near x=0x1.ffed2ep-1 y=-0x1.1b34d8p+18 bits 3f7ff697 c88d9a6c log2dist -24.79 cr 5d873e44 crd 43b0e7c870000012 narrowed 5d873e44 host 5d873e44
+sample 3f7ff697 c8c99c76 6a3a0e54
+near x=0x1.ffed3p-1 y=0x1.fc5d0ap+16 bits 3f7ff698 47fe2e85 log2dist -24.50 cr 320486c8 crd 3e4090d8f0000017 narrowed 320486c8 host 320486c8
+sample 3f800972 c7e2f92c 274d2242
+sample 3f7ff689 c8806f2e 5ae039e7
+sample 3f7ff68a c8e6f56f 70b78c3f
+sample 3f7ff68d c8ffe4ff 7601ef76
+sample 3f800979 c828df27 1b6d585d
+sample 3f800974 c7c784b2 2a33c7d1
+sample 3f800974 c7c784b2 2a33c7d1
+sample 3f80097f 47083d24 46bf4bda
+sample 3f7ff68c c8bbd01a 67846f75
+near x=0x1.ffed18p-1 y=0x1.0847b2p+18 bits 3f7ff68c 488423d9 log2dist -24.28 cr 234d0493 crd 3c69a0925000001a narrowed 234d0493 host 234d0493
+sample 3f800978 c7ad8f9b 2cf8eb0d
+sample 3f7ff687 48f9c7f2 0a1fac2c
+sample 3f7ff685 c8ebf531 71e85deb
+sample 3f80097c 48267730 630ff927
+sample 3f800981 485cca92 6ec0af3a
+sample 3f800982 4786acbb 4de85889
+sample 3f7ff67b c8483ad5 54fad191
+sample 3f7ff684 4928a00a 0000001c
+sample 3f7ff67e 47e73821 331516ef
+sample 3f7ff684 47cf7831 3461fe18
+sample 3f80098a 488c4a5e 7bc8c66d
+sample 3f7ff672 490b2cd1 0388030d
+sample 3f7ff67c c8f9caee 7510015c
+sample 3f7ff676 480da4f2 303a192a
+sample 3f7ff676 c8dbd620 6ebb670d
+sample 3f800997 4828d837 63fe1f85
+sample 3f800996 482c2d27 64a8d277
+sample 3f7ff674 c88d39eb 5ddd561c
+sample 3f7ff66a c835707a 531403e6
+sample 3f80099d c6a03e6e 3b1fc6e8
+sample 3f7ff66f 48326db7 2c377f14
+sample 3f80099d c6a03e6e 3b1fc6e8
+sample 3f80099d 4853e3ee 6d622f20
+sample 3f7ff663 c8fd703d 7666bd40
+sample 3f800999 47ea6b4b 58d14ed1
+sample 3f7ff662 48d95b03 10577847
+sample 3f7ff665 c902c505 781a418c
+sample 3f8009a2 c7ddae67 2769fed5
+sample 3f8009a6 c713e2db 37723245
+sample 3f8009a1 c7d72fa0 281d8755
+sample 3f8009a3 488a7708 7b9d68f4
+sample 3f7ff657 49025129 06b28afb
+sample 3f8009ab c854af06 111ec093
+sample 3f8009b3 c79e800a 2e2333d3
+sample 3f8009c0 c72e1a05 35e9fea0
+sample 3f7ff63e 482f7867 2c28f0ff
+sample 3f7ff63e 482f7867 2c28f0ff
+sample 3f7ff633 c7eb5994 4c7ffbc1
+near x=0x1.ffec66p-1 y=0x1.063d4cp+18 bits 3f7ff633 48831ea6 log2dist -27.69 cr 2285589b crd 3c50ab1350000002 narrowed 2285589b host 2285589b
+sample 3f8009ca c8949e9f 00039373
+sample 3f7ff631 48981c24 1dd44eae
+sample 3f7ff637 4806ff0a 309524f4
+sample 3f8009d3 48739a84 756b939f
+sample 3f8009cc c84a3b25 12cea654
+sample 3f8009d6 471086b8 4781c8e2
+sample 3f7ff634 4852d0d5 282d95c3
+sample 3f8009d3 c5ef2dba 3dce7f8d
+near x=0x1.ffec68p-1 y=0x1.3b17fp+18 bits 3f7ff634 489d8bf8 log2dist -24.36 cr 1ca9ef86 crd 3b953df0b0000019 narrowed 1ca9ef86 host 1ca9ef86
+sample 3f7ff62e 47c083e6 34ce78c8
+near x=0x1.0013a8p+0 y=-0x1.cddf22p+17 bits 3f8009d4 c866ef91 log2dist -25.15 cr 0c4e6395 crd 3989cc72affffff2 narrowed 0c4e6395 host 0c4e6396
+sample 3f7ff62a c8c172e4 6a5d63e6
+sample 3f8009df 484c99af 6d0391eb
+sample 3f7ff623 c8e89961 732d9859
+sample 3f8009de 47577985 4b7904d2
+sample 3f8009df 478361b2 4e161fe3
+sample 3f7ff622 48983dd9 1d9a4b9d
+sample 3f7ff626 4810662e 2f73e691
+sample 3f7ff626 4804a5a7 30ba21e0
+sample 3f8009e6 c8882c77 02b27d8b
+sample 3f7ff624 48a4a458 1ae087ff
+sample 3f8009e2 c8a569bd 00000003
+near x=0x1.ffec36p-1 y=-0x1.205aa4p+14 bits 3f7ff61b c6902d52 log2dist -27.07 cr 4181c9fc crd 4030393f70000004 narrowed 4181c9fc host 4181c9fc
+sample 3f8009e0 c89b01c6 00000801
+sample 3f7ff61e c78a3eac 4728ec02
+sample 3f8009e9 484377a3 6b1fc876
+sample 3f7ff61e c8aa9a5d 6581bbc9
+sample 3f7ff613 490ca0be 008c07b6
+near x=0x1.0013eap+0 y=-0x1.e2aba2p+14 bits 3f8009f5 c6f155d1 log2dist -24.10 cr 38b01142 crd 3f1602283000001e narrowed 38b01142 host 38b01141
+near x=0x1.0013eap+0 y=0x1.031d96p+18 bits 3f8009f5 48818ecb log2dist -26.51 cr 799da700 crd 4733b4e00ffffffa narrowed 799da700 host 799da700
+sample 3f8009f3 c886b58b 03100257
+sample 3f7ff614 c905bb78 7b49099c
+sample 3f7ff60d c854e483 575754bf
+sample 3f8009f9 48784c8e 7744cd7a
+sample 3f8009ff 487cc6f4 786ef9e1
+sample 3f8009ff 477b7d01 4da0e58e
+sample 3f800a06 c80e5512 1f4e811d
+sample 3f800a05 c7ce21f1 282ed1f5
+sample 3f800a00 c7d36ae8 27a31006
+sample 3f800a09 c80e3bfd 1f4a227e
+sample 3f7ff5f8 48b13096 17684264
+sample 3f7ff5ea 45d5eb36 3eb28700
+near x=0x1.00142p+0 y=0x1.693558p+10 bits 3f800a10 44b49aac log2dist -24.67 cr 3fc7776b crd 3ff8eeed50000014 narrowed 3fc7776b host 3fc7776a
+sample 3f7ff5ee 48786ee1 2341fd50
+sample 3f7ff5ee c8e12700 7296191e
+sample 3f7ff5f0 491178ce 0002001d
+sample 3f800a1a c84fcb98 1026993b
+sample 3f7ff5e2 48fb9fe3 0614f53b
+sample 3f7ff5ec 45fc1c41 3e940edb
+sample 3f7ff5e7 c8b62c53 68f58957
+sample 3f7ff5e2 48e3981c 0b910e9b
+sample 3f800a25 c80ce597 1f3df8b0
+sample 3f7ff5e8 47520f10 398487b1
+sample 3f800a23 c788bc4b 2fd8d1d1
+sample 3f800a23 47aa9d1a 52fc6ce9
+sample 3f7ff5e8 c90a6848 7e7c60f6
+sample 3f800a22 c89cdd1c 00000034
+sample 3f800a26 c801e9f9 21bde68a
+sample 3f7ff5df 488403ac 21517407
+sample 3f7ff5e0 473265a6 3a61f5ee
+sample 3f800a29 479e3624 5196197a
+sample 3f800a2f 48596217 715d378a
+sample 3f7ff5e0 484ae236 284e921a
+sample 3f7ff5d3 c6578464 41083d2f
+sample 3f800a24 c7c8a6f7 288d05fb
+sample 3f800a2f c815da1f 1d142124
+sample 3f800a28 438633af 3f8b1a1d
+sample 3f800a28 438633af 3f8b1a1d
+near x=0x1.00145ep+0 y=-0x1.9895f4p+16 bits 3f800a2f c7cc4afa log2dist -24.65 cr 280a211e crd 3d014423b0000014 narrowed 280a211e host 280a211e
+sample 3f7ff5dc c879af99 5c0755d0
+sample 3f7ff5d2 c8b9a13e 6a130d7a
+near x=0x1.001458p+0 y=-0x1.19e808p+17 bits 3f800a2c c80cf404 log2dist -24.18 cr 1f25708c crd 3be4ae117000001c narrowed 1f25708c host 1f25708c
+sample 3f800a2c 487f8423 7a0eefff
+sample 3f800a37 483ce09c 6afab326
+sample 3f800a30 c7a3f80b 2ca33ace
+sample 3f7ff5cb c6bdd3b5 423012fd
+near x=0x1.ffeb96p-1 y=-0x1.7bd3a4p+18 bits 3f7ff5cb c8bde9d2 log2dist -25.85 cr 6b28f12d crd 45651e25affffff7 narrowed 6b28f12d host 6b28f12e
+sample 3f7ff5cb 49120203 000061be
+sample 3f800a34 48285f61 662d902b
+sample 3f800a3b 4793aba9 508481de
+sample 3f800a3b c84b9d19 10895169
+near x=0x1.00147p+0 y=0x1.2021dcp+17 bits 3f800a38 481010ee log2dist -24.09 cr 60a47481 crd 44148e902fffffe2 narrowed 60a47481 host 60a47482
+sample 3f800a34 484660d9 6d17258e
+near x=0x1.00147ep+0 y=0x1.6af714p+16 bits 3f800a3f 47b57b8a log2dist -27.52 cr 54708deb crd 428e11bd50000003 narrowed 54708deb host 54708deb
+sample 3f7ff5c2 48213235 2cdbcccd
+near x=0x1.00148ap+0 y=-0x1.eb5072p+16 bits 3f800a45 c7f5a839 log2dist -24.46 cr 230d0c67 crd 3c61a18cefffffe9 narrowed 230d0c67 host 230d0c67
+sample 3f7ff5c7 473749df 3a2da27b
+sample 3f800a45 c891a939 00004690
+near x=0x1.00148cp+0 y=0x1.0dd4ap+17 bits 3f800a46 4806ea50 log2dist -24.93 cr 5eb26458 crd 43d64c8af0000011 narrowed 5eb26458 host 5eb26458
+near x=0x1.00148ap+0 y=-0x1.4ff428p+17 bits 3f800a45 c827fa14 log2dist -24.96 cr 18972906 crd 3b12e520cffffff0 narrowed 18972906 host 18972906
+sample 3f7ff5c1 487286d7 237c6685
+sample 3f800a3c c798dcd8 2dd5b21c
+sample 3f800a41 4811f2c1 61300aaa
+near x=0x1.00148ep+0 y=-0x1.074da2p+18 bits 3f800a47 c883a6d1 log2dist -25.91 cr 0281a979 crd 3850352f10000009 narrowed 0281a979 host 0281a979
+sample 3f800a4d 48803233 7b048f7d
+sample 3f7ff5bd c7fab64a 4dfff39f
+sample 3f800a4f 48196af0 631c8b59
+sample 3f800a55 c8942490 0000080c
+sample 3f7ff5b8 48d66d7c 0dc20ae7
+sample 3f7ff5b1 c90bc8cd 7f800000
+sample 3f7ff5bc c7fbbec3 4e0c198a
+sample 3f7ff5b8 45a0270a 3ee52055
+sample 3f7ff5ab 48e424ba 0a52cdc7
+sample 3f800a50 c85da81a 0bf9334a
+sample 3f7ff5b4 48b4bc3e 15885bf6
+sample 3f800a5e 452872e8 40161f71
+near x=0x1.0014bcp+0 y=-0x1.2f0b02p+17 bits 3f800a5e c8178581 log2dist -24.88 cr 1c121364 crd 3b82426c70000011 narrowed 1c121364 host 1c121364
+near x=0x1.0014b6p+0 y=-0x1.07ccc6p+17 bits 3f800a5b c803e663 log2dist -25.46 cr 20ac6d08 crd 3c158da10ffffff4 narrowed 20ac6d08 host 20ac6d09
+sample 3f800a5f 48223f78 6566d4bb
+sample 3f7ff5a2 4745d820 39ada8f1
+near x=0x1.ffeb4ap-1 y=-0x1.d731f2p+17 bits 3f7ff5a5 c86b98f9 log2dist -26.73 cr 5b001357 crd 4360026ad0000005 narrowed 5b001357 host 5b001357
+sample 3f7ff5a1 489519d9 1c9b4daa
+sample 3f7ff5a6 48f71461 05cd2f92
+sample 3f800a62 c8695126 08df1329
+sample 3f7ff59b c8b82999 6a9ec501
+sample 3f7ff59f 4870df8d 23477ff1
+sample 3f800a60 c822e42b 1961f340
+sample 3f800a6d 4878e945 79fc54aa
+sample 3f7ff599 488bb241 1eb280f1
+sample 3f7ff5a4 491724a5 000000e0
+near x=0x1.0014d2p+0 y=0x1.b18934p+15 bits 3f800a69 4758c49a log2dist -24.78 cr 4c2c7504 crd 41858ea08fffffed narrowed 4c2c7504 host 4c2c7505
+sample 3f7ff591 46813e0c 3d9309d4
+sample 3f7ff58b 488d0b7b 1e34f541
+sample 3f800a72 c85781a5 0cb8d7aa
+sample 3f7ff58a 477a8479 381621d7
+near x=0x1.0014ep+0 y=0x1.2a53cp+16 bits 3f800a70 479529e0 log2dist -27.10 cr 51083fd6 crd 422107facffffffc narrowed 51083fd6 host 51083fd7
+sample 3f7ff589 485a8cec 25ada225
+sample 3f800a7e 48811d9b 7c8c46f2
+sample 3f800a74 c8a11f4f 00000000
+near x=0x1.ffeb0ep-1 y=0x1.c9c8c8p+17 bits 3f7ff587 4864e464 log2dist -25.35 cr 2478f6b3 crd 3c8f1ed66ffffff3 narrowed 2478f6b3 host 2478f6b3
+near x=0x1.00150ap+0 y=-0x1.2387d6p+13 bits 3f800a85 c611c3eb log2dist -24.29 cr 3d4d124e crd 3fa9a249cfffffe6 narrowed 3d4d124e host 3d4d124f
+sample 3f800a82 c80e6642 1dbb8843
+sample 3f800a8d 485bb9a9 73b51b82
+sample 3f800a8d c8192d06 1b0e060a
+sample 3f7ff57e 48e5ebed 09064597
+sample 3f7ff573 4831cbdd 2a5164a3
+sample 3f7ff573 4904e792 005dcab8
+sample 3f800a84 48384c01 6b242c15
+near x=0x1.001512p+0 y=0x1.664f08p+15 bits 3f800a89 47332784 log2dist -24.22 cr 4a1a520d crd 41434a41afffffe5 narrowed 4a1a520d host 4a1a520e
+sample 3f800a88 4833087b 69fe3db5
+sample 3f800a8f c891b568 000004ed
+sample 3f7ff575 48b5b747 1444a8fc
+sample 3f800a93 4807670c 5fba1eb1
+sample 3f7ff56b 487de5e2 212c70b2
+sample 3f7ff567 47e84d5e 31983826
+sample 3f800aa6 48800a74 7cf1fe11
+sample 3f7ff55b 48227a52 2c00e9a6
+sample 3f800aa3 47186b95 489a5eac
+sample 3f7ff55f c8acc6c1 68deee7a
+sample 3f7ff55a 48e9dc90 0752c1a7
+sample 3f800aa9 c879ff80 0369d298
+sample 3f7ff553 4879b751 216ed19d
+sample 3f800aa9 449fd314 3fc202fc
+sample 3f7ff553 48cfb5be 0d81b5a7
+sample 3f7ff555 48d708a4 0bbdf6c9
+near x=0x1.ffeaacp-1 y=0x1.4c6e94p+18 bits 3f7ff556 48a6374a log2dist -25.51 cr 17874cfc crd 3af0e99f8ffffff5 narrowed 17874cfc host 17874cfd
+near x=0x1.001566p+0 y=0x1.e85716p+9 bits 3f800ab3 44742b8b log2dist -24.56 cr 3fb011c5 crd 3ff6023890000016 narrowed 3fb011c5 host 3fb011c4
+near x=0x1.001558p+0 y=-0x1.e59928p+13 bits 3f800aac c672cc94 log2dist -24.82 cr 3bcff07a crd 3f79fe0f30000012 narrowed 3bcff07a host 3bcff079
+sample 3f7ff554 c8891a02 607aa4c9
+sample 3f7ff549 c77bb31e 471303f9
+near x=0x1.ffea82p-1 y=0x1.88f62cp+17 bits 3f7ff541 48447b16 log2dist -24.74 cr 27a8f96f crd 3cf51f2defffffed narrowed 27a8f96f host 27a8f970
+sample 3f800ac7 c86ae851 066b91a3
+sample 3f800ac2 47c4b033 574e79af
+sample 3f7ff53e 48177d91 2d194609
+sample 3f7ff540 c8c6e8f6 6faa27bf
+sample 3f7ff535 47d770ab 325d506f
+near x=0x1.ffea6ap-1 y=0x1.6b5166p+15 bits 3f7ff535 4735a8b3 log2dist -24.42 cr 39f74112 crd 3f3ee82230000018 narrowed 39f74112 host 39f74111
+sample 3f7ff537 48eeff63 055bd109
+sample 3f7ff537 c9003ae4 7dd199f5
+near x=0x1.ffea5cp-1 y=0x1.6a1bf8p+18 bits 3f7ff52e 48b50dfc log2dist -24.70 cr 134b9c68 crd 3a69738d0fffffec narrowed 134b9c68 host 134b9c68
+sample 3f7ff530 c7d67963 4c8d0517
+sample 3f7ff527 477d5d40 37b646db
+sample 3f800ae2 475fbeea 4d2dad9b
+sample 3f7ff51a 4870bfda 21e69a27
+sample 3f7ff515 4833c737 29575362
+sample 3f800aea 4804d5b5 60233a4c
+sample 3f7ff50b 48ba4d3e 117937bf
+sample 3f800afd c824c306 16a7d8a3
+sample 3f800af4 c890c13f 00000043
+sample 3f800aff 485b71c1 75da7ad1
+sample 3f800aff c80a1da5 1d3a2d78
+sample 3f7ff505 47872bdf 371a4cb7
+sample 3f800afa c8812d92 0023f900
+sample 3f7ff507 490693f5 0000e4fd
+sample 3f800afc c6a3feae 3a66b71d
+near x=0x1.0016p+0 y=-0x1.c331e4p+16 bits 3f800b00 c7e198f2 log2dist -24.20 cr 238651b3 crd 3c70ca366fffffe4 narrowed 238651b3 host 238651b3
+sample 3f7ff4fd c87e2e9b 5f0935d8
+sample 3f7ff4ff c8fd93e0 7e6093d9
+sample 3f7ff4ff c8fd93e0 7e6093d9
+sample 3f7ff4fe 4906327f 0000dd60
+sample 3f7ff4fe 490c7bf3 000002ed
+sample 3f7ff4f3 c8a46905 6871f89c
+sample 3f800b16 c802df25 1ec22fa9
+sample 3f7ff4f1 c7d2439b 4c940d14
+sample 3f800b1b c72d8d74 349b6c08
+sample 3f7ff4ee 4841363e 275bd4a9
+sample 3f7ff4e7 c6b9763e 425edc07
+sample 3f800b25 c7c02ccb 275445ab
+sample 3f7ff4e7 48a7e55c 157e2b9c
+sample 3f800b2d 4837665f 6da7cacf
+sample 3f800b2d 47b12f9c 55c619b9
+sample 3f7ff4e0 48bbd1b0 105d2ebd
+sample 3f7ff4e0 479959a0 35da3b9b
+sample 3f7ff4d5 c6e05437 43056e24
+sample 3f800b29 c817c50b 1948edcb
+sample 3f800b28 c6cc6bed 390e047f
+sample 3f7ff4d3 c7c2f635 4bbcb5df
+sample 3f800b35 c78cd287 2dac7573
+sample 3f800b35 c73b2ee3 33a44704
+sample 3f7ff4d4 c801cbf2 4fce9153
+sample 3f7ff4cf 48fa8e99 005ef4f5
+sample 3f7ff4c3 4811c35d 2d065ce9
+sample 3f800b34 484a7e3c 72992051
+sample 3f800b3a 48184bf9 660666dc
+sample 3f800b45 c808a7e7 1cbf5a5e
+near x=0x1.00168cp+0 y=-0x1.afc9d4p+17 bits 3f800b46 c857e4ea log2dist -24.70 cr 089c789f crd 39138f13efffffec narrowed 089c789f host 089c78a0
+sample 3f800b3c 479ccaa4 534ff3ee
+sample 3f800b42 4806b59a 61a4463a
+near x=0x1.00169cp+0 y=-0x1.260d38p+16 bits 3f800b4e c793069c log2dist -25.64 cr 2cba1039 crd 3d9742072ffffff6 narrowed 2cba1039 host 2cba103a
+sample 3f800b4a 47daa426 5b46194a
+near x=0x1.0016aap+0 y=0x1.77b908p+17 bits 3f800b55 483bdc84 log2dist -25.80 cr 6f792c28 crd 45ef2584f0000009 narrowed 6f792c28 host 6f792c27
+sample 3f7ff4bc c8e8ae04 7a91e18d
+near x=0x1.0016aap+0 y=0x1.9acceep+17 bits 3f800b55 484d6677 log2dist -24.53 cr 73f23022 crd 467e46044fffffea narrowed 73f23022 host 73f23022
+near x=0x1.001698p+0 y=-0x1.fe633cp+17 bits 3f800b4c c87f319e log2dist -24.20 cr 00084763 crd 37d08ec6fffffe43 narrowed 00084763 host 00084764
+near x=0x1.ffe956p-1 y=-0x1.3f18b4p+15 bits 3f7ff4ab c71f8c5a log2dist -24.07 cr 4492032c crd 409240658fffffe1 narrowed 4492032c host 4492032d
+sample 3f7ff4b0 c703479c 43a56d6e
+sample 3f7ff4ae 48e00380 064a5e28
+sample 3f800b5a 4838f446 6ec74c7a
+sample 3f800b66 c7ff8bb7 1ea32c2f
+sample 3f800b58 c834aa8e 114492b6
+sample 3f7ff4a6 48ebc460 0320d868
+sample 3f800b65 46672440 432b4115
+sample 3f7ff4a7 48e39ea1 053a105d
+sample 3f800b5c c80eff2f 1adbc895
+sample 3f7ff49d 4764bfc6 381fc535
+sample 3f7ff49d c80333ec 504d187e
+sample 3f7ff4a0 48c4b152 0d0b2cdd
+sample 3f800b64 c8824979 000093ed
+sample 3f800b64 4822782e 692b368b
+sample 3f800b75 c86825ea 038a1061
+sample 3f7ff498 c8caa64e 739515e4
+sample 3f7ff49c 4801f3d6 2ec6005a
+sample 3f7ff497 c7d2c8b5 4d0a2765
+near x=0x1.ffe92cp-1 y=-0x1.63d286p+16 bits 3f7ff496 c7b1e943 log2dist -26.21 cr 4aed350e crd 415da6a1cffffff9 narrowed 4aed350e host 4aed350e
+sample 3f7ff491 c830de36 564099a9
+sample 3f7ff498 c8caa64e 739515e4
+sample 3f800b6c c839e5b5 0f9c7308
+sample 3f800b7e 4865141d 7acb7353
+sample 3f7ff490 490177c1 0000b10d
+sample 3f7ff48e c8df3c01 7912fffc
+sample 3f800b79 47225a52 49fe3b20
+sample 3f800b7a c7048793 36e84f4e
+sample 3f800b85 c6b69146 398e07ac
+sample 3f7ff47a c8e01b60 79ad93ce
+sample 3f800b8e 47a19541 5487438c
+sample 3f7ff47d 4802ee24 2e81dc6c
+sample 3f800b8d c7804c83 2ec1f3bb
+sample 3f7ff47e 4896bb73 185d5755
+sample 3f800b8b c77c4f51 2f110001
+sample 3f7ff480 48ce0c24 0a0f29e0
+sample 3f7ff479 c861e117 5ccff10d
+sample 3f7ff473 490f1f4d 00000001
+sample 3f800b88 c854820f 083a46d9
+sample 3f7ff471 c83c59ee 5807518a
+sample 3f800b93 47e9f486 5e02acbe
+sample 3f7ff471 4907ab84 000000c1
+sample 3f800b90 c7e980ca 210e003f
+sample 3f7ff46f c8d9ca69 783f4be8
+sample 3f7ff463 48da61da 0648e2c4
+sample 3f7ff474 490e76bf 00000002
+sample 3f7ff469 48e25840 0452dad3
+sample 3f7ff469 c859bb9d 5bed2d2c
+sample 3f800b99 47a3bdda 54dee902
+sample 3f7ff465 4801d661 2e82b079
+sample 3f800ba0 480be663 641e962e
+sample 3f7ff45e 474a8dc4 38d2d6bd
+sample 3f800bad c84bfd56 09c78312
+sample 3f7ff45e c8cbb7e3 74e6da4b
+sample 3f7ff452 c8b545c4 6f303455
+sample 3f800bb5 4821515d 6a0bf223
+sample 3f7ff458 4905d1bc 00000144
+sample 3f800bac c8704933 005fa98e
+sample 3f7ff44d c84a1fa9 5a1eaa38
+sample 3f800bb1 48229ee2 6a502f03
+sample 3f7ff44f c8e3d4e6 7b893717
+sample 3f800bbb c75e5467 30c35c39
+sample 3f7ff442 c85ff98d 5d1c8043
+sample 3f7ff450 4882ce28 1d0655ab
+sample 3f7ff445 c871f8cc 5f7e45ae
+sample 3f800bc3 47248c92 4a6063cc
+sample 3f7ff44c 48b5448c 0fa31fd3
+sample 3f7ff44c 48c3fe5e 0bbf424a
+sample 3f800bc7 c8320b16 1032a3db
+sample 3f800bce 4635ea41 428481a3
+sample 3f7ff433 c7b748b5 4ba69b30
+sample 3f7ff440 c72389b2 44e38c77
+sample 3f7ff440 c879fce8 60951ada
+near x=0x1.ffe872p-1 y=-0x1.746a0cp+14 bits 3f7ff439 c6ba3506 log2dist -24.90 cr 429101e4 crd 4052203c70000011 narrowed 429101e4 host 429101e4
+sample 3f800bc4 c7dc7585 223a186e
+sample 3f7ff42b c8e908dc 7d9fdd8e
+sample 3f800bde 4727a619 4aab3f11
+sample 3f7ff42d 48fa293d 0000c62e
+sample 3f7ff42d 4878a403 1e52ee71
+sample 3f800bde c7fdfaff 1d865418
+sample 3f7ff434 c8785190 6083a345
+sample 3f7ff434 c8785190 6083a345
+sample 3f800bdf 484337d2 73b04343
+sample 3f800be5 c809f64d 1a82bb33
+near x=0x1.0017c6p+0 y=-0x1.083264p+16 bits 3f800be3 c7841932 log2dist -24.40 cr 2dc36b03 crd 3db86d6050000018 narrowed 2dc36b03 host 2dc36b03
+sample 3f7ff427 c8bcb267 71dee0a3
+sample 3f7ff41b 463bf3c6 3de6b8dc
+near x=0x1.ffe83cp-1 y=0x1.0878a4p+18 bits 3f7ff41e 48843c52 log2dist -24.22 cr 1c0e2817 crd 3b81c502efffffe5 narrowed 1c0e2817 host 1c0e2818
+sample 3f7ff412 c7de0d45 4e684cbd
+sample 3f800be8 47a69d4c 55d15cd8
+sample 3f800be9 482bec26 6d9d728c
+sample 3f800be8 c566272b 3e865d1d
+sample 3f7ff41c c82792c6 55f241c7
+sample 3f800bf3 4748a8bb 4d01c72d
+sample 3f7ff418 480b55a1 2cc20ebf
+sample 3f800bf1 47e0e759 5db8c443
+sample 3f7ff402 c8d5cba1 79422118
+sample 3f7ff40e c814a551 5382ad93
+near x=0x1.0017e8p+0 y=0x1.322928p+15 bits 3f800bf4 47191494 log2dist -30.76 cr 49c4b488 crd 4138969110000000 narrowed 49c4b488 host 49c4b489
+sample 3f800bf8 c82e666e 10709d07
+sample 3f800bf8 4720975b 4a4a3b91
+sample 3f800c03 4753494c 4dc1f8be
+sample 3f7ff3fa 46c81a3b 3c1517b9
+sample 3f7ff3fb 4834cb47 2700e778
+near x=0x1.001806p+0 y=0x1.ae4362p+10 bits 3f800c03 44d721b1 log2dist -25.52 cr 3ff084d4 crd 3ffe109a8ffffff5 narrowed 3ff084d4 host 3ff084d4
+sample 3f7ff3fb 488acc08 19dbd3fd
+sample 3f800bfc 47b7bee4 5846242f
+sample 3f800c0a c8872ae3 00000005
+sample 3f7ff3f3 48f19307 0003577a
+sample 3f7ff3f3 47954bed 3552d404
+sample 3f800c09 47739d35 50039753
+sample 3f800c15 47e0033d 5dffedf9
+sample 3f7ff3fc 480586b6 2d638f50
+sample 3f800c12 4836fc38 713c88b5
+sample 3f800c1b c7b20572 272c72f8
+sample 3f7ff3f0 49088e3d 00000001
+sample 3f800c25 c72a2daf 33d16227
+sample 3f7ff3da 476a694b 3777499d
+sample 3f7ff3e1 489692ab 16513556
+sample 3f7ff3da c796de8e 49ca3941
+sample 3f7ff3df 487f03ba 1c9a506e
+sample 3f7ff3e4 c79d8248 4a34f9f8
+sample 3f800c36 471b4cb4 4a2569b8
+sample 3f800c35 c7cca302 234ff4af
+sample 3f800c24 484711e3 75f5b6b4
+sample 3f800c36 47fe5a0d 627ffb6c
+sample 3f7ff3d5 c70b413f 443b6728
+sample 3f7ff3d6 4842408b 24d45e0e
+sample 3f800c3d 48234a84 6c87424c
+sample 3f800c3d 483558e4 71839f62
+sample 3f800c3d 48234a84 6c87424c
+sample 3f7ff3c3 4870c66c 1e3df637
+sample 3f7ff3ce c865b17d 5f0e1107
+sample 3f7ff3c3 c8947e15 68756210
+sample 3f7ff3d0 485442f7 224d0204
+sample 3f800c34 47cc441c 5b90ffc7
+sample 3f7ff3c5 486f266c 1e857044
+sample 3f7ff3ba c8356ddc 589316f0
+sample 3f7ff3c5 c8366467 589c8886
+sample 3f7ff3c1 4748cf1d 388d1104
+sample 3f800c41 46ea7c3c 47920159
+sample 3f7ff3b3 4823a4f5 28c4a79f
+sample 3f7ff3b3 48baf4a9 0b9eafac
+sample 3f800c4a c808e49e 198ff828
+sample 3f800c56 485bb18f 7c8f1b25
+sample 3f7ff3aa c8b63b84 72243175
+near x=0x1.0018aep+0 y=0x1.0e3f7p+17 bits 3f800c57 48071fb8 log2dist -24.04 cr 650ef9e3 crd 44a1df3c6fffffe1 narrowed 650ef9e3 host 650ef9e3
+sample 3f800c5d c7e95801 1efc9709
+sample 3f800c50 481f91b3 6bbcb85e
+sample 3f7ff3ae c82fbb51 57e06233
+sample 3f7ff3af c84e6f02 5c1fb17f
+sample 3f7ff3b4 c83deb64 59c8dfde
+sample 3f7ff3a9 c7c469e9 4d1fd467
+sample 3f7ff3af c84e6f02 5c1fb17f
+sample 3f800c5b c692f233 3a5a4b72
+sample 3f800c54 c7a8e75a 280660d1
+sample 3f7ff3a8 c8cd3478 7893f4c5
+sample 3f800c63 483bb790 73e066c7
+sample 3f7ff39d 485741ba 216d29a7
+sample 3f7ff393 484c9542 22ce868f
+sample 3f800c76 c886142e 00000000
+sample 3f800c6f c7b83580 25a68c86
+sample 3f800c64 47cb0921 5bcfd76b
+near x=0x1.0018e6p+0 y=0x1.cbd43ap+16 bits 3f800c73 47e5ea1d log2dist -24.51 cr 5fb62818 crd 43f6c502f0000016 narrowed 5fb62818 host 5fb62818
+sample 3f800c70 c7e510ed 1f5d3e61
+sample 3f800c72 484595da 76e56030
+sample 3f800c6c 47d12b3b 5cbca011
+sample 3f7ff389 4886da53 19940a6c
+sample 3f800c85 47665d05 4fb5044a
+sample 3f800c78 c7b21199 2678e52c
+near x=0x1.ffe70ep-1 y=-0x1.a7bc48p+18 bits 3f7ff387 c8d3de24 log2dist -29.22 cr 7b0de823 crd 4761bd0450000001 narrowed 7b0de823 host 7b0de822
+sample 3f800c8e c7c86222 231da566
+sample 3f7ff37f 48804f0b 1b4a7ee1
+sample 3f800c88 c825b0f1 10a9ec44
+sample 3f800c84 485d0ed9 7dd158c5
+sample 3f800c8f 47489b93 4da7c3ed
+sample 3f7ff37c c8dd8f25 7e0288d5
+sample 3f7ff36b c8a0903e 6d0819c3
+near x=0x1.ffe6eep-1 y=-0x1.2af1a6p+11 bits 3f7ff377 c51578d3 log2dist -26.81 cr 3fca403e crd 3ff94807b0000005 narrowed 3fca403e host 3fca403d
+sample 3f800c90 47e52635 5feb722d
+sample 3f800c9d 486180e4 7f800000
+sample 3f7ff362 48d03ae9 043a1513
+sample 3f7ff36e 490580bb 00000000
+sample 3f7ff374 c890aa98 68653cc6
+sample 3f7ff36f 47866a76 35f8fe32
+near x=0x1.00194cp+0 y=0x1.bce146p+16 bits 3f800ca6 47de70a3 log2dist -24.52 cr 5f2a1e7c crd 43e543cf70000016 narrowed 5f2a1e7c host 5f2a1e7c
+sample 3f7ff368 c8275650 573642c2
+sample 3f7ff352 c83b4ce9 5a3a3255
+near x=0x1.ffe6bcp-1 y=0x1.817718p+17 bits 3f7ff35e 4840bb8c log2dist -24.38 cr 240a28ff crd 3c81451fd0000019 narrowed 240a28ff host 240a28ff
+sample 3f7ff355 c8397085 59f8f46b
+sample 3f800caa c8332341 0c55f5a5
+near x=0x1.001964p+0 y=-0x1.185ffcp+17 bits 3f800cb2 c80c2ffe log2dist -24.12 cr 175b8039 crd 3aeb70071000001d narrowed 175b8039 host 175b8039
+sample 3f800cb1 47aac8fa 57e6d1e0
+sample 3f7ff34d c82be261 581403df
+sample 3f800cb7 c81d5db1 126049b7
+sample 3f800cb1 4823ca15 6e4fd2e7
+sample 3f800cb1 c826725b 0fdbe29f
+sample 3f800cc6 c7096af0 359510f1
+sample 3f800cc5 485bdc69 7ebb7001
+sample 3f800cb8 c7fbfa57 1b5a4936
+sample 3f7ff34c 48b222c5 0c7ab517
+sample 3f800cce 480a8d49 677a8acc
+sample 3f800cbc c818936c 13ab4905
+sample 3f7ff33e 48157888 2a00df4c
+sample 3f800cca c880e7c3 00000001
+sample 3f800cca c7a6263c 278a1dc9
+sample 3f7ff338 c6a9eaa0 428b1ba9
+sample 3f7ff32b c8bbbc0f 75c49e57
+sample 3f7ff338 c89f4b02 6d5eac5f
+sample 3f7ff331 c8345bc9 5987586b
+sample 3f800cde c7090905 358c14de
+sample 3f7ff330 488e0bf7 16758d02
+sample 3f7ff334 c5a0d5ed 402edaf3
+sample 3f7ff32d c6926054 421c7d1e
+sample 3f7ff32d 48f2f36b 0000016f
+sample 3f800cd8 c87ab3d8 0000000f
+near x=0x1.0019b6p+0 y=0x1.2fd5a2p+17 bits 3f800cdb 4817ead1 log2dist -27.14 cr 6b82c1e4 crd 4570583c8ffffffc narrowed 6b82c1e4 host 6b82c1e4
+sample 3f800cdf c80f2a2f 15f59ab3
+sample 3f7ff328 48f81f30 00000028
+sample 3f7ff325 c8dfe1a2 7f800000
+sample 3f7ff326 c827c695 57c34f14
+sample 3f800ce7 c84f8e38 031c8901
+sample 3f800ce1 c828d05e 0e7ffba2
+near x=0x1.0019c2p+0 y=0x1.09e764p+17 bits 3f800ce1 4804f3b2 log2dist -24.18 cr 66112764 crd 44c224ec7000001c narrowed 66112764 host 66112764
+sample 3f7ff31f 482f226f 260e0f43
+sample 3f800cef 4762a0f8 5002b89d
+sample 3f7ff30d c89b7619 6cd9fde1
+sample 3f7ff310 c832ef9c 5991fed4
+sample 3f7ff302 c803c03f 52c0a89e
+sample 3f800cfb c84978f2 048afc49
+sample 3f800cfa 4702afee 490a2fb3
+sample 3f800cf9 46719b9b 43e3896c
+near x=0x1.ffe602p-1 y=-0x1.918ca8p+18 bits 3f7ff301 c8c8c654 log2dist -26.45 cr 7a48c2eb crd 4749185d6ffffffa narrowed 7a48c2eb host 7a48c2ec
+sample 3f800d0e 461e3f3e 4261f74e
+sample 3f800cfc 47f5ef5a 637aaf37
+sample 3f800d02 c46bc50c 3f3011e0
+sample 3f800cfc c7ad8f0a 261414e3
+sample 3f7ff2fe 48c47c5f 05d8c541
+sample 3f7ff2f1 c8ae4148 72c21470
+sample 3f7ff2eb c8c60ce9 79e20af5
+near x=0x1.001a3cp+0 y=0x1.0d414ap+16 bits 3f800d1e 4786a0a5 log2dist -24.86 cr 535ed950 crd 426bdb29f0000012 narrowed 535ed950 host 535ed950
+sample 3f7ff2ed 48fc508f 00000001
+sample 3f7ff2e2 46e0890a 3b4ff312
+sample 3f7ff2e3 c8a2848e 6f884891
+sample 3f7ff2f0 c766a3af 47fc79ab
+sample 3f800d1b c84f0389 02517010
+sample 3f800d25 c842b800 05c62e67
+sample 3f800d18 48341b52 749d8be4
+sample 3f7ff2da c8a04712 6f01ca16
+sample 3f800d22 c7d1a4dc 20772292
+sample 3f7ff2e4 4854c207 200b3276
+near x=0x1.ffe5bcp-1 y=0x1.faa2a2p+18 bits 3f7ff2de 48fd5151 log2dist -24.19 cr 00000000 crd 368fffffc7d43746 narrowed 00000000 host 00000000
+sample 3f7ff2d5 47c9fafb 3081c227
+sample 3f7ff2d1 48a37b11 0ee24319
+sample 3f7ff2dc 489213db 142ed6f0
+sample 3f7ff2cd 48c9803d 03873f5d
+sample 3f800d31 47cf5dbe 5e48ea38
+sample 3f800d37 4837d449 763500f2
+sample 3f7ff2c2 c7844f26 4957356d
+sample 3f7ff2ce 48abc673 0c5ef38d
+sample 3f800d3a 48501ffe 7d8777b8
+sample 3f7ff2b9 c84d5347 5e301052
+sample 3f800d4e c879412e 00000001
+near x=0x1.ffe572p-1 y=-0x1.482282p+17 bits 3f7ff2b9 c8241141 log2dist -25.62 cr 580a2a06 crd 43014540b000000a narrowed 580a2a06 host 580a2a06
+sample 3f800d40 4729c75e 4c232196
+sample 3f800d56 c8405ba7 05a56f96
+sample 3f800d56 46beb692 46a0e9d1
+near x=0x1.ffe562p-1 y=-0x1.2919cap+18 bits 3f7ff2b1 c8948ce5 log2dist -29.43 cr 6c0d152c crd 4581a2a570000001 narrowed 6c0d152c host 6c0d152b
+near x=0x1.ffe578p-1 y=0x1.6dad12p+17 bits 3f7ff2bc 4836d689 log2dist -24.25 cr 241fba15 crd 3c83f742afffffe5 narrowed 241fba15 host 241fba15
+sample 3f7ff2aa c87f476e 65d73e95
+sample 3f800d53 482cbf2a 735742ed
+sample 3f7ff2b1 c8d0428c 7dfac5bf
+sample 3f800d5d 4690e6ff 44f08f06
+sample 3f800d5b c7d47ec1 1f83857e
+sample 3f7ff2b4 4846738b 21b64ee7
+sample 3f7ff2b4 477f8797 35e6b704
+near x=0x1.001acap+0 y=-0x1.f0e328p+17 bits 3f800d65 c8787194 log2dist -29.32 cr 00000001 crd 3690000000ccd0b1 narrowed 00000001 host 00000001
+sample 3f7ff2a5 47f5a354 2d01d014
+sample 3f800d58 c7f6e50d 1a5748d5
+sample 3f7ff2a6 480a3438 2aa8eb09
+sample 3f800d5c c7c22179 223b5e26
+sample 3f800d62 c73380ec 31f3c9f7
+sample 3f800d5c c7a75354 2644c7e0
+sample 3f7ff2a4 48629b10 1d576dfc
+sample 3f800d6a c8310841 09f8e71e
+sample 3f800d6a c8310841 09f8e71e
+sample 3f800d68 472fbeca 4cbb6b96
+sample 3f7ff28a 48d42e88 00129eb9
+sample 3f800d71 483a105e 77d46aad
+sample 3f800d7d c7b31d82 243b75a7
+sample 3f800d70 c82cdb0c 0b1dd37b
+sample 3f7ff28d c7a2edc4 4bcffe84
+sample 3f7ff283 c89b271a 6ea436c3
+sample 3f7ff285 c85ae909 60b8aef6
+sample 3f7ff27b 48a53e56 0d1a6dde
+sample 3f7ff27b 48a53e56 0d1a6dde
+sample 3f7ff281 c8ccfc05 7dd57732
+sample 3f800d83 483562a7 76b16762
+sample 3f7ff27a 4864c79e 1c983893
+sample 3f800d87 c714a716 342203db
+sample 3f800d87 c7f90e4c 198659c2
+sample 3f800d8b 46683981 43e855ed
+near x=0x1.001b0ep+0 y=-0x1.3dcfbp+17 bits 3f800d87 c81ee7d8 log2dist -25.33 cr 0f09f972 crd 39e13f2e3000000d narrowed 0f09f972 host 0f09f971
+sample 3f800d95 c84d7859 00940073
+sample 3f800d8a c76c6b42 2d73e15b
+sample 3f800d93 46c41fba 46fffe23
+sample 3f7ff26a c78c6453 4a350959
+sample 3f800d90 481b0e40 6edd4e92
+near x=0x1.001b3cp+0 y=0x1.67fcp+17 bits 3f800d9e 4833fe00 log2dist -24.61 cr 76b2447b crd 46d6488f6fffffeb narrowed 76b2447b host 76b2447c
+sample 3f7ff26f 480eeabb 299c6b73
+near x=0x1.001b28p+0 y=-0x1.7dce5cp+15 bits 3f800d94 c73ee72e log2dist -26.36 cr 30dd5da7 crd 3e1babb4d0000006 narrowed 30dd5da7 host 30dd5da7
+sample 3f800d98 4834393c 76ac64dd
+sample 3f800da1 c7249a98 32d2da9d
+sample 3f800dad 476ce931 51b6456e
+sample 3f800da1 c8143ef4 11f3c80b
+sample 3f800da7 c7bf0975 22151938
+sample 3f800dab c552e1a1 3e7abb41
+sample 3f7ff252 481416c1 28a0cf41
+sample 3f7ff255 c85eb162 61c4b589
+sample 3f800da4 4810c04b 6c00021a
+sample 3f800da8 c81bbf8e 0f8bf0d4
+sample 3f7ff258 48216ea2 269d8653
+sample 3f800dbe c6f7b6a8 35e1f7ff
+sample 3f800db1 4844a604 7c242ea0
+sample 3f7ff24f c8bbb6f1 796be619
+near x=0x1.ffe484p-1 y=-0x1.1322fap+16 bits 3f7ff242 c789917d log2dist -25.09 cr 4a1eb00a crd 4143d6014ffffff1 narrowed 4a1eb00a host 4a1eb00a
+sample 3f800dba c78bbdac 29da37e9
+sample 3f7ff23b c747dae3 47364a52
+sample 3f7ff247 48e0e077 000003a1
+sample 3f7ff247 48e0e077 000003a1
+sample 3f7ff24c c8988270 6e96102c
+sample 3f7ff24c c850d1fd 5fb66040
+sample 3f800dc1 48330f89 7700d60f
+sample 3f7ff23d c8053f29 5422014c
+sample 3f7ff23d c8053f29 5422014c
+sample 3f7ff23e c882b87d 68082d4d
+sample 3f7ff232 4883d123 16779e7d
+sample 3f800dd5 c8356f11 06eba957
+sample 3f800dcb 479c8815 57ca1b0a
+sample 3f7ff232 47c25552 3058be29
+sample 3f800dca 468b8683 44e52274
+sample 3f800dc4 c8005177 17a6ab0a
+sample 3f800dc9 47cedea0 5f9a6586
+sample 3f800dd6 482bcfd1 750e145c
+sample 3f7ff235 48b5919f 0707560b
+sample 3f800dd3 4765cf08 515ed2c2
+sample 3f800dd2 c7479117 2ff236d1
+near x=0x1.001b98p+0 y=0x1.62cbaep+14 bits 3f800dcc 46b165d7 log2dist -26.69 cr 465d5c24 crd 40cbab848ffffffb narrowed 465d5c24 host 465d5c25
+sample 3f800dde c76121e3 2de1ee7a
+sample 3f800dd7 c6eee9db 3625696f
+sample 3f800dd7 47c4e15f 5e2a070a
+sample 3f800dd1 c81732b0 1064dc7f
+sample 3f7ff22f 484a1022 20057ed2
+sample 3f800ddf 4773f070 528c0dd7
+sample 3f7ff225 c8b9ce93 79873408
+sample 3f7ff21a 489908e3 0f890534
+sample 3f800de2 481ac9a9 6fe866a4
+sample 3f800dea 4821d660 7234fec7
+sample 3f7ff20a 48e46038 00000026
+near x=0x1.001bfap+0 y=0x1.44d94cp+17 bits 3f800dfd 48226ca6 log2dist -25.82 cr 72aa3720 crd 465546e3f0000009 narrowed 72aa3720 host 72aa371f
+near x=0x1.001bfap+0 y=-0x1.b74b0cp+17 bits 3f800dfd c85ba586 log2dist -26.29 cr 000005b2 crd 3746c6000000d0e6 narrowed 000005b2 host 000005b2
+sample 3f800df1 c7be830a 218d1f8f
+sample 3f800df2 473af6eb 4e26a20c
+sample 3f7ff209 c890ebf8 6d186338
+sample 3f7ff203 c7901685 4ad2cc6b
+sample 3f7ff20f c8c2b3c4 7ca7ce26
+sample 3f800dfa c71e19d5 3309259e
+sample 3f7ff20c 48987eb6 0f85799c
+sample 3f800dfc c7f0a9b7 198e0c73
+sample 3f800e07 c8396c68 04d8ee84
+sample 3f800e02 c81e4430 0d8679b6
+sample 3f800e0e 47d5e3f3 615760e9
+sample 3f7ff200 48ccf561 000c4cf3
+sample 3f7ff1f2 48292949 24a8eb43
+sample 3f7ff200 c82028c5 58bb66ad
+sample 3f7ff1f9 c8a66819 74181746
+sample 3f800e09 47e4caf3 63a5784a
+sample 3f7ff1f5 486a56c2 1a606fc3
+sample 3f800e1d c829cd91 097c7752
+sample 3f7ff1ef c793633b 4b25667e
+sample 3f7ff1e3 c8af5b7f 77409bc5
+sample 3f7ff1e9 c8c73ec2 7ebf581b
+sample 3f7ff1e2 c89f4930 7227c6cf
+sample 3f800e14 476664da 51bb669b
+near x=0x1.ffe3b4p-1 y=0x1.dd4894p+15 bits 3f7ff1da 476ea44a log2dist -24.48 cr 35fac001 crd 3ebf580010000017 narrowed 35fac001 host 35fac001
+sample 3f7ff1da 4863f363 1b1c8e7e
+sample 3f7ff1d9 46cf1c5a 3b55c691
+sample 3f7ff1d2 c8a903eb 75856b42
+sample 3f7ff1d2 c865eb56 6434f0a7
+sample 3f800e2f c80c66bc 12970e19
+sample 3f7ff1d6 c87f6a71 683cb3f0
+sample 3f7ff1d7 c60b554b 40dbcac4
+sample 3f7ff1d7 c8adaef2 76ed6f06
+sample 3f800e30 480a5418 6bb01901
+sample 3f800e3e c734e2b3 30fab033
+sample 3f7ff1c9 c8b30998 78d7778a
+sample 3f7ff1cf 483748cb 22244d71
+sample 3f7ff1c2 47338493 3840a977
+sample 3f7ff1bb c6c178a9 435bc9f5
+sample 3f7ff1c6 c87e8bd1 68479a2a
+sample 3f7ff1c7 c7adc603 4d684572
+sample 3f7ff1bd c7afe92f 4d9b654f
+sample 3f800e41 c7a76903 249525e6
+sample 3f800e41 c6d729c2 36d2d9a9
+sample 3f7ff1b3 48a0430e 0bca7692
+sample 3f7ff1c0 c7f17c0e 52dd4550
+sample 3f800e49 474b82a7 4fd8bd2f
+sample 3f7ff1ab 48a59434 09fff41b
+sample 3f800e57 c804fd4b 1483b1dd
+near x=0x1.001ca8p+0 y=0x1.5d28d4p+17 bits 3f800e54 482e946a log2dist -27.26 cr 77d72030 crd 46fae405f0000003 narrowed 77d72030 host 77d7202f
+sample 3f7ff1a2 48b292d5 059fb410
+sample 3f800e59 47fd7f6a 687ab7b5
+sample 3f800e66 c85473fd 000008af
+sample 3f800e6d c74cba26 2ed2d59a
+sample 3f800e62 c7d3b19d 1d268ff3
+sample 3f800e67 482e286c 780559f6
+sample 3f800e5c 47f493d2 670e0840
+sample 3f800e60 4651a58c 43b3c344
+sample 3f7ff199 c8bb5419 7c48beb6
+sample 3f800e75 c84fcc34 00003031
+sample 3f7ff18b c619a735 410c1197
+sample 3f7ff195 48ccc9a4 0000e9bb
+sample 3f800e6a c7f5a69e 17930484
+sample 3f7ff196 c8af50df 7875be0d
+sample 3f7ff18d 488c8da9 11ac5308
+sample 3f7ff18d 46807014 3cda4bdf
+sample 3f800e7e 483f2c04 7deb4627
+sample 3f800e71 c81681fa 0e829b6d
+sample 3f7ff189 c47b3545 3f9fc94b
+sample 3f7ff190 c8be1109 7d541954
+sample 3f7ff190 c84b33da 608d08c6
+sample 3f7ff18f c89ef6ff 73364c32
+sample 3f800e78 c7fb02d5 168df3e4
+sample 3f800e7a c7dd24d0 1b66a727
+sample 3f7ff181 489d37d1 0c171f0b
+near x=0x1.ffe30ep-1 y=-0x1.6eb492p+18 bits 3f7ff187 c8b75a49 log2dist -25.26 cr 7b48ac89 crd 476915912ffffff3 narrowed 7b48ac89 host 7b48ac89
+sample 3f7ff188 c895f1b3 7062292b
+sample 3f7ff17e c888b655 6c2c6a16
+sample 3f7ff180 48345c0f 2203b14b
+sample 3f7ff180 c772e3dc 4966b822
+sample 3f800e95 480e6444 6e40b3eb
+sample 3f800e8b 47e8f23d 65a31a5f
+sample 3f800e8f c809513d 126d35a5
+sample 3f7ff175 c6ad3d39 43092d4d
+sample 3f7ff17c 46ba8690 3ba56a93
+sample 3f800e9d 4833e3c1 7ab3c4c9
+near x=0x1.ffe2dap-1 y=-0x1.a15374p+17 bits 3f7ff16d c850a9ba log2dist -24.58 cr 61bcc380 crd 4437986ff0000015 narrowed 61bcc380 host 61bcc37f
+sample 3f7ff174 474307a5 3780df99
+sample 3f7ff174 48d3d0b3 00000432
+sample 3f7ff170 c89aacc3 723ce20a
+sample 3f7ff170 476b63c7 35cd1435
+sample 3f7ff162 c847d311 6066b6aa
+sample 3f800e99 47698059 52aa07ef
+sample 3f800e9a c6699f15 3aa7bd53
+sample 3f800ead c8126c21 0f0d3a70
+near x=0x1.001d38p+0 y=0x1.c66de4p+16 bits 3f800e9c 47e336f2 log2dist -24.58 cr 64e092b4 crd 449c125670000015 narrowed 64e092b4 host 64e092b3
+near x=0x1.001d4p+0 y=0x1.f782b8p+16 bits 3f800ea0 47fbc15c log2dist -25.72 cr 68fc6f0b crd 451f8de16ffffff6 narrowed 68fc6f0b host 68fc6f0b
+sample 3f7ff160 c857bb83 630c185a
+near x=0x1.ffe2bep-1 y=-0x1.446eap+17 bits 3f7ff15f c8223750 log2dist -25.07 cr 5a34f113 crd 43469e226ffffff1 narrowed 5a34f113 host 5a34f113
+sample 3f800ea4 c8322859 04ac9b57
+near x=0x1.001d52p+0 y=-0x1.27118p+17 bits 3f800ea9 c81388c0 log2dist -25.20 cr 0eb6516a crd 39d6ca2d4ffffff2 narrowed 0eb6516a host 0eb6516b
+sample 3f7ff156 48ae5665 05d43b0e
+sample 3f7ff14a c8a63e94 769a6fc3
+sample 3f7ff156 c70f7fea 4568574d
+sample 3f800eb3 c724d175 31cfe6a9
+sample 3f800eb2 c7b0d1c3 222d912a
+sample 3f800ec5 c7ec2a30 1827b6c2
+sample 3f800eb9 c820a21b 0a29253e
+sample 3f800ec6 c84ff566 000005bd
+sample 3f7ff147 471d63d8 38f58db5
+sample 3f800ebc c7a60ce9 23e84936
+sample 3f800ec1 c7b0af70 22184526
+sample 3f800ece 47c8bfbe 60fc9510
+sample 3f800ed5 c851e0ab 0000019d
+sample 3f7ff140 473ba6de 37a8e1b1
+near x=0x1.ffe264p-1 y=-0x1.412fc8p+14 bits 3f7ff132 c6a097e4 log2dist -26.82 cr 42cff2f0 crd 4059fe5e0ffffffb narrowed 42cff2f0 host 42cff2f0
+sample 3f800ec8 469bbc87 45fab8b4
+sample 3f7ff137 c8bd6cb0 7e9b7444
+sample 3f7ff138 c686eb71 4244ba05
+near x=0x1.001daep+0 y=-0x1.aaf9e6p+17 bits 3f800ed7 c8557cf3 log2dist -33.40 cr 00000049 crd 37025fffffffe7ac narrowed 00000049 host 0000004a
+sample 3f7ff129 48447056 1e9b5f00
+sample 3f7ff134 c85effb5 64a7c387
+sample 3f800ee5 47b52718 5de03fb9
+sample 3f800edf 459661d7 410e0740
+sample 3f7ff11b c80f5c99 578d0541
+sample 3f7ff11b 48a5a7cb 07d705fa
+sample 3f800eed c61b0f16 3c328acb
+sample 3f800eed 482b25ee 790d4563
+sample 3f7ff12c c80054cd 54eef088
+sample 3f7ff126 c82fc378 5ce6aec7
+sample 3f800ee7 c7a208b2 243f6007
+near x=0x1.001deap+0 y=-0x1.955aaep+16 bits 3f800ef5 c7caad57 log2dist -24.46 cr 1d4d2007 crd 3ba9a400d0000017 narrowed 1d4d2007 host 1d4d2007
+sample 3f7ff11e 48b9b5c8 01265a36
+sample 3f7ff120 c5725fa1 401a581a
+near x=0x1.ffe224p-1 y=0x1.5502e8p+17 bits 3f7ff112 482a8174 log2dist -26.05 cr 22c36881 crd 3c586d1010000008 narrowed 22c36881 host 22c36881
+sample 3f800ef6 c8074df4 11d869ae
+sample 3f800ee8 473a4897 4f1c85cd
+sample 3f7ff117 48973349 0ca31a75
+sample 3f800eff 481e2669 74eea697
+sample 3f7ff0fb c75483fc 487e3be0
+sample 3f800f06 46d960bc 48a8e7fd
+sample 3f7ff106 48bb4149 005daee5
+sample 3f7ff105 c891c06f 70aec8ca
+sample 3f800f07 c8299649 060c3dfc
+sample 3f800f01 455d7117 40a20341
+sample 3f800f01 472c6916 4e0dfd4c
+sample 3f800efc 482d207c 79f3fd30
+near x=0x1.001e2ap+0 y=-0x1.941dap+17 bits 3f800f15 c84a0ed0 log2dist -24.90 cr 00000c77 crd 3758eefffffeede3 narrowed 00000c77 host 00000c78
+sample 3f800f0b c7ff9e07 14220451
+sample 3f7ff0f8 c78992e4 4b1eb324
+sample 3f7ff0f8 c881d3e5 6b7e5bd5
+near x=0x1.ffe1dap-1 y=0x1.5f4fd4p+18 bits 3f7ff0ed 48afa7ea log2dist -24.51 cr 03c334ec crd 3878669d8fffffe9 narrowed 03c334ec host 03c334ed
+near x=0x1.ffe1c6p-1 y=0x1.9c1fbp+18 bits 3f7ff0e3 48ce0fd8 log2dist -24.74 cr 0000017e crd 3727e7fffff66b64 narrowed 0000017e host 0000017f
+sample 3f7ff0f4 4854ce25 1b608374
+sample 3f7ff0f0 489be226 0a8c1b18
+sample 3f800f18 c5b425c5 3d9001a0
+sample 3f800f2d 4817acf9 73575f76
+sample 3f7ff0ec c8a5506b 77a7db27
+sample 3f7ff0da 486d2d47 17000065
+sample 3f7ff0de 489d109e 09e38837
+sample 3f800f20 c82a9f18 054d1cbb
+sample 3f7ff0d2 c8674fbf 670eff58
+sample 3f800f24 475ec9f2 5280eb34
+sample 3f7ff0d8 c8bc5e0d 7f800000
+sample 3f7ff0d7 48c341dc 0000b8be
+near x=0x1.ffe1aep-1 y=0x1.a8f3cp+17 bits 3f7ff0d7 485479e0 log2dist -25.10 cr 1b26872a crd 3b64d0e53000000f narrowed 1b26872a host 1b26872a
+sample 3f7ff0cd c89da2f4 7582e2bd
+sample 3f7ff0ce c8aba067 7a409fc5
+sample 3f800f45 c7ec3835 16d1711c
+sample 3f7ff0cf c8517048 635446ab
+sample 3f800f3f 48354981 7dbf5eb2
+sample 3f800f38 c7f34e6c 15bb687d
+sample 3f800f34 47cec888 62e6c822
+sample 3f800f4d 4823fe36 78092ce0
+sample 3f7ff0c7 4604dea4 3e0e06f2
+sample 3f7ff0c8 4817620f 2585719d
+sample 3f7ff0cc 48a7ef6b 05eb9e64
+sample 3f7ff0bd 48c67d6b 00001545
+sample 3f800f4b c810f8bc 0d865163
+sample 3f7ff0b2 48d80452 00000001
+sample 3f800f44 c6b09bd0 37e0662b
+sample 3f7ff0b1 c7e13fae 52e9eb12
+sample 3f800f49 482568a2 7878f5e7
+sample 3f800f57 c8347063 011732fd
+sample 3f800f48 c7b9d568 1f800bb1
+sample 3f7ff0b7 c89d9234 75c1bce8
+near x=0x1.ffe17p-1 y=-0x1.bf799ap+17 bits 3f7ff0b8 c85fbccd log2dist -24.04 cr 66075154 crd 44c0ea2a8fffffe1 narrowed 66075154 host 66075155
+sample 3f7ff0b8 47db6287 2c940581
+sample 3f800f53 4785052a 5675889d
+sample 3f7ff0bc c88815f1 6e4bb5ce
+sample 3f7ff0b8 47e98cea 2b5a3538
+sample 3f800f5e 46595d12 442a0ea0
+sample 3f800f50 481dc471 75ed235c
+sample 3f800f5b 46bb3fbc 479308dc
+sample 3f800f5a 463a237c 438481d6
+sample 3f7ff0b4 48770d25 14defe89
+sample 3f800f58 481b0f03 75170041
+sample 3f7ff0a1 c6cb9d78 43e1fa37
+sample 3f800f63 45f1c6e8 42172b84
+near x=0x1.ffe126p-1 y=-0x1.076b08p+18 bits 3f7ff093 c883b584 log2dist -24.21 cr 6d433c0a crd 45a867814fffffe4 narrowed 6d433c0a host 6d433c0a
+sample 3f7ff0ac 48d51c15 00000003
+sample 3f800f60 c7f0b0d2 15c1fbcd
+sample 3f800f6b 474bfced 512da662
+sample 3f7ff091 48814981 1282aef8
+sample 3f800f68 c763963c 2bb3c614
+sample 3f800f72 472e260f 4e9ea14a
+sample 3f7ff09c c7f39650 54993e4f
+sample 3f7ff09c 48156008 25900550
+sample 3f800f70 c70d6a74 3328e1ed
+near x=0x1.ffe11cp-1 y=-0x1.08ab5ap+14 bits 3f7ff08e c68455ad log2dist -27.10 cr 4258c625 crd 404b18c4affffffc narrowed 4258c625 host 4258c626
+sample 3f800f6c c81830ed 0a93f330
+sample 3f7ff090 48c056a0 00008b04
+sample 3f7ff085 47efe274 2a8d03c8
+sample 3f800f86 c83f239d 00009959
+sample 3f800f78 479da69e 5af8ee81
+sample 3f7ff073 48c1c69f 000022fc
+sample 3f800f95 c7a38214 22bf7d44
+near x=0x1.ffe0e4p-1 y=-0x1.0ae8c8p+14 bits 3f7ff072 c6857464 log2dist -24.88 cr 4266b5bc crd 404cd6b78fffffef narrowed 4266b5bc host 4266b5bc
+sample 3f7ff07f 48ca24cd 000000ce
+sample 3f800f96 c792f57c 25a68aab
+near x=0x1.ffe0dcp-1 y=-0x1.82852cp+10 bits 3f7ff06e c4c14296 log2dist -26.45 cr 3fb8d2ab crd 3ff71a5550000006 narrowed 3fb8d2ab host 3fb8d2aa
+sample 3f800f9b 478667a1 571a4f78
+sample 3f800f9b c7eb0f42 1620f06f
+sample 3f7ff05b c825bf81 5cb00be9
+sample 3f7ff05b c825bf81 5cb00be9
+sample 3f800f98 c58895bd 3dfffef6
+sample 3f800f99 47aa4914 5d68227a
+sample 3f7ff05a c789dfd8 4b9fd51b
+sample 3f800f9c c7b86e57 1f0b1af6
+sample 3f7ff05a c88aa3cb 70623e82
+sample 3f7ff052 481f686d 2348db0c
+sample 3f7ff05f 487b5e0a 132c83f7
+sample 3f7ff060 4811e2f6 25c34ff1
+sample 3f7ff051 489950df 093f57eb
+sample 3f800fab 4784d24c 56eed638
+sample 3f7ff055 47229c2b 38478099
+sample 3f800fbd c82ac443 02e8a2e6
+sample 3f7ff05c c84f73e5 640e1cd1
+near x=0x1.ffe0b8p-1 y=-0x1.28b224p+17 bits 3f7ff05c c8145912 log2dist -24.66 cr 599ea57c crd 4333d4af8fffffec narrowed 599ea57c host 599ea57c
+sample 3f7ff04f c6fdbb57 45151651
+sample 3f7ff050 4881c0c9 119516c2
+sample 3f800fba c8005934 1201cee7
+sample 3f800fb4 478ef3a2 58c0b0d2
+sample 3f800fc2 c829cc0b 0328eec9
+near x=0x1.001f86p+0 y=0x1.8b15fap+16 bits 3f800fc3 47c58afd log2dist -25.52 cr 6290113c crd 445202277000000b narrowed 6290113c host 6290113b
+sample 3f7ff033 481ea23b 2333d6d7
+sample 3f7ff033 488f96bb 0c4fec6c
+near x=0x1.ffe088p-1 y=0x1.14b0acp+18 bits 3f7ff044 488a5856 log2dist -24.48 cr 0e66bc75 crd 39ccd78eafffffe9 narrowed 0e66bc75 host 0e66bc75
+sample 3f7ff02b c88be6bb 7169f40c
+sample 3f7ff02b c8864cfc 6f6a45ed
+sample 3f800fc8 c71caabe 318d0ee3
+sample 3f800fc8 c71caabe 318d0ee3
+sample 3f7ff02b c5e2d218 40b8d1df
+sample 3f800fc8 c7960faf 24c60a80
+sample 3f800fdd 468fa9aa 45e52258
+sample 3f800fd3 47a3a507 5ca44169
+near x=0x1.ffe06ep-1 y=-0x1.3061f6p+15 bits 3f7ff037 c71830fb log2dist -24.36 cr 463a22fe crd 40c7445fcfffffe7 narrowed 463a22fe host 463a22ff
+near x=0x1.001fa4p+0 y=0x1.3ff75ep+16 bits 3f800fd2 479ffbaf log2dist -25.42 cr 5c0397b6 crd 438072f6b000000c narrowed 5c0397b6 host 5c0397b6
+sample 3f7ff02e 485c4a67 182c6ace
+sample 3f7ff02f 486f6a26 14c61521
+sample 3f800fdb c70c99f6 32eb7c84
+near x=0x1.ffe068p-1 y=0x1.9c48dp+18 bits 3f7ff034 48ce2468 log2dist -24.59 cr 00000004 crd 36c1fffffd573518 narrowed 00000004 host 00000004
+sample 3f800fe6 482b072e 7cbc6bae
+sample 3f7ff026 c8aecdbb 7df57ace
+sample 3f800fed 47baa520 60fe2109
+sample 3f800fe6 c8112c55 0b7aabf8
+sample 3f7ff013 48c12d8b 000004dc
+sample 3f800fe0 4641a4ec 43ca4000
+sample 3f7ff01d 48beb55d 000014f9
+sample 3f7ff01f 45aabb66 3e883d58
+sample 3f7ff01f 45aabb66 3e883d58
+sample 3f800fef 47f602ca 6ba20276
+sample 3f7ff020 c8a61b9b 7aeed182
+sample 3f800fea 4801bcd5 6e057f23
+sample 3f7ff01c c88112ed 6db2c313
+sample 3f800ff7 47fd25f8 6d0767fc
+sample 3f800ff0 472d6598 4f0d0e68
+worker 4 near1: pairs 268435456 mpfr 24916 filterchecks 16628 filtermismatch 0 undecided 0 | host wrong 1615661 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 38 near2^-28 3 near2^-32 0 witnesses 1 | nearest log2dist -30.88 at 3f8004f5 c8fdee3d
+rows worker 4: exactmid 0 near 38 witness 1 sample 282
+sample 3f7ff010 48b9fbc7 0000a30a
+sample 3f7ff00f c88491ca 6f1c811e
+worker 6 near1: pairs 268435456 mpfr 24598 filterchecks 16322 filtermismatch 0 undecided 0 | host wrong 1614502 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 32 near2^-28 3 near2^-32 1 witnesses 0 | nearest log2dist -33.40 at 3f800ed7 c8557cf3
+rows worker 6: exactmid 0 near 32 witness 0 sample 229
+worker 5 near1: pairs 268435456 mpfr 24905 filterchecks 16678 filtermismatch 0 undecided 0 | host wrong 1618859 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 34 near2^-28 2 near2^-32 0 witnesses 1 | nearest log2dist -31.01 at 3f7ffeaa 4a43aa27
+rows worker 5: exactmid 0 near 34 witness 1 sample 242
+sample 3f800ff9 c6a5200c 380d0ae3
+worker 2 near1: pairs 268435456 mpfr 24806 filterchecks 16534 filtermismatch 0 undecided 0 | host wrong 1617099 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 26 near2^-28 2 near2^-32 1 witnesses 1 | nearest log2dist -33.32 at 3f800453 c8c8e85e
+rows worker 2: exactmid 0 near 26 witness 1 sample 227
+worker 1 near1: pairs 268435456 mpfr 24885 filterchecks 16600 filtermismatch 0 undecided 0 | host wrong 1617586 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 28 near2^-28 2 near2^-32 0 witnesses 0 | nearest log2dist -29.27 at 3f800672 c8973e44
+rows worker 1: exactmid 0 near 28 witness 0 sample 239
+sample 3f7ff007 c884d623 6f4b89fa
+worker 0 near1: pairs 268435456 mpfr 24934 filterchecks 16613 filtermismatch 0 undecided 0 | host wrong 1617235 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 24 near2^-28 1 near2^-32 0 witnesses 0 | nearest log2dist -29.22 at 3f7ff387 c8d3de24
+rows worker 0: exactmid 0 near 24 witness 0 sample 261
+sample 3f7ff004 c7d5acbe 52b5153f
+worker 3 near1: pairs 268435456 mpfr 25063 filterchecks 16641 filtermismatch 0 undecided 0 | host wrong 1620617 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 40 near2^-28 2 near2^-32 0 witnesses 0 | nearest log2dist -30.76 at 3f800bf4 47191494
+rows worker 3: exactmid 0 near 40 witness 0 sample 242
+worker 7 near1: pairs 268435456 mpfr 25154 filterchecks 16923 filtermismatch 0 undecided 0 | host wrong 1617991 (nan-ness 0) max 1 ulps, wrong on exact midpoints 0 | exactmid 0 near2^-24 23 near2^-28 0 near2^-32 0 witnesses 0 | nearest log2dist -27.62 at 3f800100 4a199e4e
+rows worker 7: exactmid 0 near 23 witness 0 sample 249
+rows complete: workers 8
+seconds 26

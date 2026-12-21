@@ -1,0 +1,50 @@
+not glibc
+aarch64
+float disagreement at 0x1.000048p+0: host 0x1.7ffff6p-9 ref 0x1.7ffff8p-9
+float disagreement at 0x1.01361cp+0: host 0x1.8e4f62p-4 ref 0x1.8e4f64p-4
+float disagreement at 0x1.01609ap+0: host 0x1.a8b346p-4 ref 0x1.a8b348p-4
+float disagreement at 0x1.024b1ap+0: host 0x1.11edcep-3 ref 0x1.11eddp-3
+float disagreement at 0x1.057f2ap+0: host 0x1.a7a56ep-3 ref 0x1.a7a56cp-3
+float disagreement at 0x1.06e7c6p+0: host 0x1.da9ef4p-3 ref 0x1.da9ef2p-3
+float disagreement at 0x1.07417p+0: host 0x1.e6743p-3 ref 0x1.e6742ep-3
+float disagreement at 0x1.071ddcp+0: host 0x1.e1cb46p-3 ref 0x1.e1cb44p-3
+float disagreement at 0x1.0726f4p+0: host 0x1.e2fd4cp-3 ref 0x1.e2fd4ap-3
+float disagreement at 0x1.0919c8p+0: host 0x1.103dd2p-2 ref 0x1.103ddp-2
+float disagreement at 0x1.0aff4ep+0: host 0x1.2b15d8p-2 ref 0x1.2b15d6p-2
+float disagreement at 0x1.09f626p+0: host 0x1.1cbf46p-2 ref 0x1.1cbf44p-2
+float disagreement at 0x1.0a708cp+0: host 0x1.2374bp-2 ref 0x1.2374aep-2
+float disagreement at 0x1.0ba02p+0: host 0x1.33727ep-2 ref 0x1.33727cp-2
+float disagreement at 0x1.0cdcfep+0: host 0x1.4345bp-2 ref 0x1.4345aep-2
+float disagreement at 0x1.0c26f8p+0: host 0x1.3a4836p-2 ref 0x1.3a4834p-2
+float disagreement at 0x1.0c2022p+0: host 0x1.39f074p-2 ref 0x1.39f072p-2
+float disagreement at 0x1.0c1226p+0: host 0x1.393c9ep-2 ref 0x1.393c9cp-2
+float disagreement at 0x1.0c80f2p+0: host 0x1.3ec23cp-2 ref 0x1.3ec23ap-2
+float disagreement at 0x1.0eecfp+0: host 0x1.5bfe8ap-2 ref 0x1.5bfe88p-2
+float disagreement at 0x1.0dc1b4p+0: host 0x1.4e36f2p-2 ref 0x1.4e36fp-2
+float disagreement at 0x1.0ec372p+0: host 0x1.5a1e18p-2 ref 0x1.5a1e16p-2
+float disagreement at 0x1.0e21a4p+0: host 0x1.52b222p-2 ref 0x1.52b22p-2
+float disagreement at 0x1.145d5ep+0: host 0x1.95c906p-2 ref 0x1.95c904p-2
+midpoint x=0x1.bacb4ap+24 (bits 4bdd65a5): crDouble 0x1.1e0695p+4 (4031e06950000000), once 0x1.1e0694p+4 (418f034a), narrowed 0x1.1e0694p+4 (418f034a)
+midpoint x=0x1.c09d7cp+26 (bits 4ce04ebe): crDouble 0x1.346a57p+4 (403346a570000000), once 0x1.346a58p+4 (419a352c), narrowed 0x1.346a58p+4 (419a352c)
+midpoint x=0x1.b121a6p+75 (bits 655890d3): crDouble 0x1.a9a3f1p+5 (404a9a3f10000000), once 0x1.a9a3f2p+5 (4254d1f9), narrowed 0x1.a9a3fp+5 (4254d1f8)
+witness x=0x1.b121a6p+75 (bits 655890d3): correct 0x1.a9a3f2p+5 (4254d1f9), double-rounded 0x1.a9a3fp+5 (4254d1f8)
+midpoint x=0x1.5190cp+77 (bits 6628c860): crDouble 0x1.b2bc8bp+5 (404b2bc8b0000000), once 0x1.b2bc8cp+5 (42595e46), narrowed 0x1.b2bc8cp+5 (42595e46)
+midpoint x=0x1.6351d8p+94 (bits 6eb1a8ec): crDouble 0x1.08b511p+6 (40508b5110000000), once 0x1.08b512p+6 (42845a89), narrowed 0x1.08b51p+6 (42845a88)
+witness x=0x1.6351d8p+94 (bits 6eb1a8ec): correct 0x1.08b512p+6 (42845a89), double-rounded 0x1.08b51p+6 (42845a88)
+worker 5: 0=134216674 1=1054 2+=0 max 1 at bits 3f80b04d; midpoints 1 witnesses 0; NaN mismatches 0
+worker 5: float domain error result 7fc00000: 400556032
+worker 1: 0=134216737 1=991 2+=0 max 1 at bits 3f861011; midpoints 0 witnesses 0; NaN mismatches 0
+worker 1: float domain error result 7fc00000: 400556032
+worker 7: 0=134216683 1=1045 2+=0 max 1 at bits 3f857fa7; midpoints 0 witnesses 0; NaN mismatches 0
+worker 7: float domain error result 7fc00000: 400556032
+worker 6: 0=134216750 1=978 2+=0 max 1 at bits 3f809b0e; midpoints 1 witnesses 0; NaN mismatches 0
+worker 6: float domain error result 7fc00000: 400556032
+worker 4: 0=134216680 1=1048 2+=0 max 1 at bits 3f800024; midpoints 1 witnesses 1; NaN mismatches 0
+worker 4: float domain error result 7fc00000: 400556032
+worker 3: 0=134216676 1=1052 2+=0 max 1 at bits 3f8373e3; midpoints 1 witnesses 1; NaN mismatches 0
+worker 3: float domain error result 7fc00000: 400556032
+worker 2: 0=134216703 1=1025 2+=0 max 1 at bits 3f83937a; midpoints 0 witnesses 0; NaN mismatches 0
+worker 2: float domain error result 7fc00000: 400556032
+worker 0: 0=134216664 1=1064 2+=0 max 1 at bits 3f83a0b8; midpoints 1 witnesses 0; NaN mismatches 0
+worker 0: float domain error result 7fc00000: 400556033
+seconds 1029

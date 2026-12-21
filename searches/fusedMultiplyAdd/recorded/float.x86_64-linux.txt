@@ -1,0 +1,25 @@
+glibc 2.44
+x86_64 fma-hw 16384
+GLIBC_TUNABLES=(unset)
+float ulp 0: 20000000, 1: 0, 2+: 0; zero-sign mismatches 0
+region 0: 2500810 samples, 0 wrong
+region 1: 2499718 samples, 0 wrong
+region 2: 2499545 samples, 0 wrong
+region 3: 2498876 samples, 0 wrong
+region 4: 2500619 samples, 0 wrong
+region 5: 2499476 samples, 0 wrong
+region 6: 2499597 samples, 0 wrong
+region 7: 2501359 samples, 0 wrong
+glibc 2.44
+x86_64 fma-hw 16384
+GLIBC_TUNABLES=glibc.cpu.hwcaps=-FMA,-FMA4,-AVX2
+float ulp 0: 20000000, 1: 0, 2+: 0; zero-sign mismatches 0
+region 0: 2500419 samples, 0 wrong
+region 1: 2500580 samples, 0 wrong
+region 2: 2499255 samples, 0 wrong
+region 3: 2501420 samples, 0 wrong
+region 4: 2501632 samples, 0 wrong
+region 5: 2495940 samples, 0 wrong
+region 6: 2499546 samples, 0 wrong
+region 7: 2501208 samples, 0 wrong
+seconds 10

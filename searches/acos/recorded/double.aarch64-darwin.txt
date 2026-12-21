@@ -1,0 +1,18 @@
+not glibc
+aarch64
+double disagreement at -0x1.d964634268b06p-55: host 0x1.921fb54442d18p+0 ref 0x1.921fb54442d19p+0
+double disagreement at 0x1.fffffffbdd55dp-1: host 0x1.044c0a8ae0a5dp-15 ref 0x1.044c0a8ae0a5ep-15
+double disagreement at -0x1.512d904ce55a6p-28: host 0x1.921fb55955aa8p+0 ref 0x1.921fb55955aa9p+0
+double disagreement at -0x1.4713dd98748ddp-54: host 0x1.921fb54442d18p+0 ref 0x1.921fb54442d19p+0
+double disagreement at -0x1.23cbacb4364acp-2: host 0x1.dc1911afdccacp+0 ref 0x1.dc1911afdccadp+0
+double disagreement at 0x1.9572d9db76492p-49: host 0x1.921fb54442d0bp+0 ref 0x1.921fb54442d0cp+0
+double ulp 0: 5432598
+double ulp 1: 567402
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 1 at -0x1.d964634268b06p-55
+seconds 8

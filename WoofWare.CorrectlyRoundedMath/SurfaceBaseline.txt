@@ -1,0 +1,52 @@
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded inherit obj
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.acos [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.acosh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.acoshSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.acosSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.asin [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.asinh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.asinhSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.asinSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atan [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atan2 [static method]: float -> float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atan2Single [static method]: single -> single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atanh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atanhSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.atanSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.cbrt [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.cbrtSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.ceiling [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.ceilingSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.cos [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.cosh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.coshSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.cosSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.exp [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.expSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.floor [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.floorSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.fusedMultiplyAdd [static method]: float -> float -> float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.fusedMultiplyAddSingle [static method]: single -> single -> single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.log [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.log10 [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.log10Single [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.log2 [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.log2Single [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.logSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.pow [static method]: float -> float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.powSingle [static method]: single -> single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.round [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sin [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sinCos [static method]: float -> (float * float)
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sinCosSingle [static method]: single -> (single * single)
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sinh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sinhSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sinSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sqrt [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.sqrtSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.tan [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.tanh [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.tanhSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.tanSingle [static method]: single -> single
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.truncate [static method]: float -> float
+WoofWare.CorrectlyRoundedMath.CorrectlyRounded.truncateSingle [static method]: single -> single

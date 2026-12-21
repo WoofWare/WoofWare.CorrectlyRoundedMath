@@ -1,0 +1,148 @@
+glibc 2.40
+x86_64
+float disagreement at (-0x1.9f7e0ep+113, -0x1.f5281ap-54): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (0x1.cb18d4p+40, 0x1.74ff2p+41): host 0x1.1a759cp-1 ref 0x1.1a759ep-1
+float disagreement at (-0x1.2cec84p+68, -0x1.c69d0ep+47): host -0x1.921fcp+0 ref -0x1.921fc2p+0
+float disagreement at (0x1.2ad3a2p+58, -0x1.e8e872p-118): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (-0x1.2f7906p+36, -0x1.12a204p-112): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (0x1.37145p+27, -0x1.0a072ap-119): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (-0x1.111bd8p+118, -0x1.494198p-20): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (0x1.b41eep+46, 0x1.dcedcp+20): host 0x1.921fb6p+0 ref 0x1.921fb4p+0
+float disagreement at (0x1.014df2p+124, -0x1.6b60acp-124): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (0x1.dfa264p+92, -0x1.0cedb6p+38): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (0x1.d0489ep+84, -0x1.cf9f06p+61): host 0x1.921fb6p+0 ref 0x1.921fb8p+0
+float disagreement at (0x1.a731c4p+95, -0x1.f4cfb8p+76): host 0x1.921fdap+0 ref 0x1.921fdcp+0
+float disagreement at (0x1.ffc01ep-112, -0x1.01e02cp-118): host 0x1.9423b2p+0 ref 0x1.9423b4p+0
+float disagreement at (-0x1.c69bbep+69, -0x1.84d62p-50): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (-0x1.caaaf6p-41, -0x1.c54616p-67): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (-0x1.9e1fa2p+99, -0x1.45042cp-45): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (-0x1.26801ep-90, 0x1.d63d9ep-80): host -0x1.40a73ep-11 ref -0x1.40a73cp-11
+float disagreement at (0x1.cc5edcp+116, -0x1.b0f6e4p-62): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (0x1.8d0666p-55, -0x1.719842p-118): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at (-0x1.595ce6p-19, -0x1.7d5p-137): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (-0x1.9988b2p+96, -0x1.9496c6p-79): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (-0x1.f4e712p-73, -0x1.2bp-141): host -0x1.921fb4p+0 ref -0x1.921fb6p+0
+float disagreement at (0x1.ba83b2p-80, -0x1.73becp-81): host 0x1.f7ecbap+0 ref 0x1.f7ecbcp+0
+float disagreement at (0x1.e5a926p-74, -0x1.abeb64p-114): host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+midpoint (-0x1.d64caep-96, 0x1.91528p+48) (bits 8feb2657 57c8a940): crDouble -0x1.2cp-144 (b6f2c00000000000), once -0x1.28p-144 (80000025), narrowed -0x1.3p-144 (80000026)
+witness (-0x1.d64caep-96, 0x1.91528p+48) (bits 8feb2657 57c8a940): correct -0x1.28p-144, double-rounded -0x1.3p-144
+midpoint (-0x1.e7e36ap-90, 0x1.4p+39) (bits 92f3f1b5 53200000): crDouble -0x1.864f88p-129 (b7e864f880000000), once -0x1.864f8p-129 (801864f8), narrowed -0x1.864f8p-129 (801864f8)
+midpoint (0x1.358ebap+87, 0x1.68de42p+108) (bits 6b1ac75d 75b46f21): crDouble 0x1.b7334dp-22 (3e9b7334d0000000), once 0x1.b7334ep-22 (34db99a7), narrowed 0x1.b7334cp-22 (34db99a6)
+witness (0x1.358ebap+87, 0x1.68de42p+108) (bits 6b1ac75d 75b46f21): correct 0x1.b7334ep-22, double-rounded 0x1.b7334cp-22
+midpoint (-0x1.f4ea26p-35, 0x1.f4ea26p+115) (bits ae7a7513 797a7513): crDouble -0x1p-150 (b690000000000000), once -0x0p+0 (80000000), narrowed -0x0p+0 (80000000)
+midpoint (-0x1.c8a388p-13, -0x1.474252p-34) (bits b96451c4 aea3a129): crDouble -0x1.921fbbp+0 (bff921fbb0000000), once -0x1.921fbcp+0 (bfc90fde), narrowed -0x1.921fbcp+0 (bfc90fde)
+midpoint (0x1.44032ap-70, 0x1p+57) (bits 1ca20195 5c000000): crDouble 0x1.44032ap-127 (38044032a0000000), once 0x1.440328p-127 (005100ca), narrowed 0x1.440328p-127 (005100ca)
+midpoint (0x1.5d3eecp-72, 0x1.6bdp+68) (bits 1bae9f76 61b5e800): crDouble 0x1.eb8p-141 (372eb80000000000), once 0x1.ebp-141 (000001eb), narrowed 0x1.ecp-141 (000001ec)
+witness (0x1.5d3eecp-72, 0x1.6bdp+68) (bits 1bae9f76 61b5e800): correct 0x1.ebp-141, double-rounded 0x1.ecp-141
+midpoint (-0x1.ad9f66p-2, 0x1.8p+126) (bits bed6cfb3 7ec00000): crDouble -0x1.1e6a44p-128 (b7f1e6a440000000), once -0x1.1e6a4p-128 (8023cd48), narrowed -0x1.1e6a4p-128 (8023cd48)
+midpoint (-0x1.8e3066p+80, 0x1.a8b326p+54) (bits e7c71833 5ad45993): crDouble -0x1.921fb5p+0 (bff921fb50000000), once -0x1.921fb4p+0 (bfc90fda), narrowed -0x1.921fb4p+0 (bfc90fda)
+midpoint (-0x1.496afp-75, -0x1.4a21cp-83) (bits 9a24b578 962510e0): crDouble -0x1.932043p+0 (bff9320430000000), once -0x1.932042p+0 (bfc99021), narrowed -0x1.932044p+0 (bfc99022)
+witness (-0x1.496afp-75, -0x1.4a21cp-83) (bits 9a24b578 962510e0): correct -0x1.932042p+0, double-rounded -0x1.932044p+0
+midpoint (0x1.24b61p-64, 0x1.d4568p+83) (bits 1f925b08 696a2b40): crDouble 0x1.4p-148 (36b4000000000000), once 0x1p-148 (00000002), narrowed 0x1p-148 (00000002)
+midpoint (-0x1.8337e6p-112, -0x1.b87028p-95) (bits 87c19bf3 905c3814): crDouble -0x1.921f7dp+1 (c00921f7d0000000), once -0x1.921f7ep+1 (c0490fbf), narrowed -0x1.921f7cp+1 (c0490fbe)
+witness (-0x1.8337e6p-112, -0x1.b87028p-95) (bits 87c19bf3 905c3814): correct -0x1.921f7ep+1, double-rounded -0x1.921f7cp+1
+worker 4: 0=435210997 1=64789003 2+=0 max 1 at (0x1.d0489ep+84, -0x1.cf9f06p+61); not odd 0; midpoints 2 witnesses 1
+worker 4 band 0: 0 of 41668045 disagree
+worker 4 band 1: 1 of 41658704 disagree
+worker 4 band 2: 0 of 41668660 disagree
+worker 4 band 3: 9 of 41676394 disagree
+worker 4 band 4: 20359 of 41671785 disagree
+worker 4 band 5: 3658872 of 41674558 disagree
+worker 4 band 6: 5443069 of 41670916 disagree
+worker 4 band 7: 6895626 of 41659685 disagree
+worker 4 band 8: 5771428 of 41663740 disagree
+worker 4 band 9: 12836694 of 41665706 disagree
+worker 4 band 10: 20830923 of 41653674 disagree
+worker 4 band 11: 9332022 of 41668133 disagree
+worker 3: 0=435204625 1=64795375 2+=0 max 1 at (0x1.cb18d4p+40, 0x1.74ff2p+41); not odd 0; midpoints 0 witnesses 0
+worker 3 band 0: 0 of 41660026 disagree
+worker 3 band 1: 0 of 41665430 disagree
+worker 3 band 2: 0 of 41671008 disagree
+worker 3 band 3: 7 of 41668329 disagree
+worker 3 band 4: 20382 of 41668848 disagree
+worker 3 band 5: 3660272 of 41667351 disagree
+worker 3 band 6: 5441414 of 41672384 disagree
+worker 3 band 7: 6894404 of 41659583 disagree
+worker 3 band 8: 5771396 of 41659329 disagree
+worker 3 band 9: 12837711 of 41666527 disagree
+worker 3 band 10: 20833987 of 41671464 disagree
+worker 3 band 11: 9335802 of 41669721 disagree
+worker 1: 0=435197074 1=64802925 2+=1 max 2 at (-0x1.a8d516p-106, 0x1.a1b688p-104); not odd 0; midpoints 2 witnesses 1
+worker 1 band 0: 0 of 41664653 disagree
+worker 1 band 1: 1 of 41663144 disagree
+worker 1 band 2: 0 of 41657953 disagree
+worker 1 band 3: 5 of 41670670 disagree
+worker 1 band 4: 20430 of 41661388 disagree
+worker 1 band 5: 3659708 of 41672391 disagree
+worker 1 band 6: 5441597 of 41669342 disagree
+worker 1 band 7: 6901118 of 41673774 disagree
+worker 1 band 8: 5773521 of 41664099 disagree
+worker 1 band 9: 12840410 of 41672436 disagree
+worker 1 band 10: 20831350 of 41669725 disagree
+worker 1 band 11: 9334786 of 41660425 disagree
+worker 0: 0=435215185 1=64784815 2+=0 max 1 at (-0x1.2cec84p+68, -0x1.c69d0ep+47); not odd 0; midpoints 2 witnesses 1
+worker 0 band 0: 0 of 41666822 disagree
+worker 0 band 1: 0 of 41672154 disagree
+worker 0 band 2: 0 of 41660869 disagree
+worker 0 band 3: 5 of 41666934 disagree
+worker 0 band 4: 20176 of 41664580 disagree
+worker 0 band 5: 3660796 of 41675057 disagree
+worker 0 band 6: 5444388 of 41670549 disagree
+worker 0 band 7: 6897064 of 41658856 disagree
+worker 0 band 8: 5772832 of 41670096 disagree
+worker 0 band 9: 12830108 of 41659865 disagree
+worker 0 band 10: 20831249 of 41665478 disagree
+worker 0 band 11: 9328197 of 41668740 disagree
+worker 5: 0=435209040 1=64790960 2+=0 max 1 at (0x1.8d0666p-55, -0x1.719842p-118); not odd 0; midpoints 0 witnesses 0
+worker 5 band 0: 0 of 41673941 disagree
+worker 5 band 1: 0 of 41672099 disagree
+worker 5 band 2: 0 of 41668411 disagree
+worker 5 band 3: 3 of 41658383 disagree
+worker 5 band 4: 20523 of 41670507 disagree
+worker 5 band 5: 3657448 of 41676198 disagree
+worker 5 band 6: 5443249 of 41672298 disagree
+worker 5 band 7: 6902314 of 41660670 disagree
+worker 5 band 8: 5773343 of 41662265 disagree
+worker 5 band 9: 12830861 of 41659028 disagree
+worker 5 band 10: 20829359 of 41655633 disagree
+worker 5 band 11: 9333860 of 41670567 disagree
+worker 6: 0=435211064 1=64788936 2+=0 max 1 at (-0x1.f4e712p-73, -0x1.2bp-141); not odd 0; midpoints 0 witnesses 0
+worker 6 band 0: 0 of 41675623 disagree
+worker 6 band 1: 0 of 41667663 disagree
+worker 6 band 2: 0 of 41666967 disagree
+worker 6 band 3: 7 of 41674644 disagree
+worker 6 band 4: 20306 of 41669940 disagree
+worker 6 band 5: 3662191 of 41666651 disagree
+worker 6 band 6: 5441612 of 41659889 disagree
+worker 6 band 7: 6899165 of 41663485 disagree
+worker 6 band 8: 5774097 of 41662464 disagree
+worker 6 band 9: 12833985 of 41668687 disagree
+worker 6 band 10: 20829475 of 41659833 disagree
+worker 6 band 11: 9328098 of 41664154 disagree
+worker 2: 0=435195976 1=64804024 2+=0 max 1 at (-0x1.9f7e0ep+113, -0x1.f5281ap-54); not odd 0; midpoints 4 witnesses 1
+worker 2 band 0: 0 of 41674903 disagree
+worker 2 band 1: 0 of 41666118 disagree
+worker 2 band 2: 0 of 41668518 disagree
+worker 2 band 3: 3 of 41661168 disagree
+worker 2 band 4: 20147 of 41663685 disagree
+worker 2 band 5: 3660132 of 41683775 disagree
+worker 2 band 6: 5443327 of 41662716 disagree
+worker 2 band 7: 6897530 of 41660534 disagree
+worker 2 band 8: 5772493 of 41661323 disagree
+worker 2 band 9: 12833965 of 41665049 disagree
+worker 2 band 10: 20839611 of 41664056 disagree
+worker 2 band 11: 9336816 of 41668155 disagree
+worker 7: 0=435207097 1=64792903 2+=0 max 1 at (-0x1.caaaf6p-41, -0x1.c54616p-67); not odd 0; midpoints 2 witnesses 1
+worker 7 band 0: 0 of 41668828 disagree
+worker 7 band 1: 0 of 41660975 disagree
+worker 7 band 2: 0 of 41676901 disagree
+worker 7 band 3: 6 of 41668027 disagree
+worker 7 band 4: 20248 of 41664743 disagree
+worker 7 band 5: 3659380 of 41669479 disagree
+worker 7 band 6: 5446016 of 41674157 disagree
+worker 7 band 7: 6898036 of 41659383 disagree
+worker 7 band 8: 5777341 of 41672336 disagree
+worker 7 band 9: 12835435 of 41660808 disagree
+worker 7 band 10: 20832197 of 41667261 disagree
+worker 7 band 11: 9324244 of 41657102 disagree
+seconds 1160

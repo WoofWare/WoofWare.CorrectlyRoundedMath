@@ -1,0 +1,50 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.00004p+0: host 0x1.6a09ep-9 ref 0x1.6a09dep-9
+float disagreement at 0x1.0000fp+0: host 0x1.5e8acp-8 ref 0x1.5e8ac2p-8
+float disagreement at 0x1.00015p+0: host 0x1.9ec446p-8 ref 0x1.9ec448p-8
+float disagreement at 0x1.000006p+0: host 0x1.bb67acp-11 ref 0x1.bb67aep-11
+float disagreement at 0x1.000036p+0: host 0x1.4c8dbcp-9 ref 0x1.4c8dbep-9
+float disagreement at 0x1.000056p+0: host 0x1.a3ad08p-9 ref 0x1.a3ad06p-9
+float disagreement at 0x1.000018p+0: host 0x1.bb67aap-10 ref 0x1.bb67acp-10
+float disagreement at 0x1.000048p+0: host 0x1.7ffff6p-9 ref 0x1.7ffff8p-9
+float disagreement at 0x1.000078p+0: host 0x1.efbdd6p-9 ref 0x1.efbdd8p-9
+float disagreement at 0x1.00004ap+0: host 0x1.854bfp-9 ref 0x1.854bf2p-9
+float disagreement at 0x1.00007ap+0: host 0x1.f3db0cp-9 ref 0x1.f3db0ep-9
+float disagreement at 0x1.0000aap+0: host 0x1.27067p-8 ref 0x1.270672p-8
+float disagreement at 0x1.0000d4p+0: host 0x1.4975b8p-8 ref 0x1.4975b6p-8
+float disagreement at 0x1.000114p+0: host 0x1.77ea12p-8 ref 0x1.77ea14p-8
+float disagreement at 0x1.000124p+0: host 0x1.82a82ap-8 ref 0x1.82a82cp-8
+float disagreement at 0x1.00002ep+0: host 0x1.32eee4p-9 ref 0x1.32eee2p-9
+float disagreement at 0x1.00007ep+0: host 0x1.fbfbe2p-9 ref 0x1.fbfbe4p-9
+float disagreement at 0x1.00002cp+0: host 0x1.2c2fcp-9 ref 0x1.2c2fc2p-9
+float disagreement at 0x1.000002p+0: host 0x1.fffffep-12 ref 0x1p-11
+float disagreement at 0x1.000012p+0: host 0x1.7ffffcp-10 ref 0x1.7ffffep-10
+float disagreement at 0x1.000032p+0: host 0x1.3ffffcp-9 ref 0x1.3ffffap-9
+float disagreement at 0x1.0000acp+0: host 0x1.28c16cp-8 ref 0x1.28c16ap-8
+float disagreement at 0x1.00011ep+0: host 0x1.7ea9fp-8 ref 0x1.7ea9eep-8
+float disagreement at 0x1.00010cp+0: host 0x1.726d2p-8 ref 0x1.726d22p-8
+midpoint x=0x1.bacb4ap+24 (bits 4bdd65a5): crDouble 0x1.1e0695p+4 (4031e06950000000), once 0x1.1e0694p+4 (418f034a), narrowed 0x1.1e0694p+4 (418f034a)
+midpoint x=0x1.c09d7cp+26 (bits 4ce04ebe): crDouble 0x1.346a57p+4 (403346a570000000), once 0x1.346a58p+4 (419a352c), narrowed 0x1.346a58p+4 (419a352c)
+midpoint x=0x1.5190cp+77 (bits 6628c860): crDouble 0x1.b2bc8bp+5 (404b2bc8b0000000), once 0x1.b2bc8cp+5 (42595e46), narrowed 0x1.b2bc8cp+5 (42595e46)
+midpoint x=0x1.b121a6p+75 (bits 655890d3): crDouble 0x1.a9a3f1p+5 (404a9a3f10000000), once 0x1.a9a3f2p+5 (4254d1f9), narrowed 0x1.a9a3fp+5 (4254d1f8)
+witness x=0x1.b121a6p+75 (bits 655890d3): correct 0x1.a9a3f2p+5 (4254d1f9), double-rounded 0x1.a9a3fp+5 (4254d1f8)
+midpoint x=0x1.6351d8p+94 (bits 6eb1a8ec): crDouble 0x1.08b511p+6 (40508b5110000000), once 0x1.08b512p+6 (42845a89), narrowed 0x1.08b51p+6 (42845a88)
+witness x=0x1.6351d8p+94 (bits 6eb1a8ec): correct 0x1.08b512p+6 (42845a89), double-rounded 0x1.08b51p+6 (42845a88)
+worker 0: 0=103792330 1=30425058 2+=340 max 2 at bits 3f8003f8; midpoints 1 witnesses 0; NaN mismatches 0
+worker 0: float domain error result ffc00000: 400556033
+worker 5: 0=103790609 1=30426782 2+=337 max 2 at bits 3f803d15; midpoints 1 witnesses 0; NaN mismatches 0
+worker 5: float domain error result ffc00000: 400556032
+worker 4: 0=103791301 1=30426077 2+=350 max 2 at bits 3f8003f4; midpoints 1 witnesses 1; NaN mismatches 0
+worker 4: float domain error result ffc00000: 400556032
+worker 6: 0=103790822 1=30426597 2+=309 max 2 at bits 3f803c86; midpoints 1 witnesses 0; NaN mismatches 0
+worker 6: float domain error result ffc00000: 400556032
+worker 3: 0=103793053 1=30424353 2+=322 max 2 at bits 3f803c73; midpoints 1 witnesses 1; NaN mismatches 0
+worker 3: float domain error result ffc00000: 400556032
+worker 2: 0=103790818 1=30426561 2+=349 max 2 at bits 3f800fc2; midpoints 0 witnesses 0; NaN mismatches 0
+worker 2: float domain error result ffc00000: 400556032
+worker 7: 0=103789599 1=30427775 2+=354 max 2 at bits 3f8003ff; midpoints 0 witnesses 0; NaN mismatches 0
+worker 7: float domain error result ffc00000: 400556032
+worker 1: 0=103789837 1=30427554 2+=337 max 2 at bits 3f803ce1; midpoints 0 witnesses 0; NaN mismatches 0
+worker 1: float domain error result ffc00000: 400556032
+seconds 406

@@ -1,0 +1,25 @@
+not glibc
+aarch64
+double disagreement at 0x1.acd084c74abe1p+300: host 0x1.3007af9ecec31p+100 ref 0x1.3007af9ecec3p+100
+double disagreement at 0x1.1d80a4d2e83c3p+769: host 0x1.4e7b7f72ca6f5p+256 ref 0x1.4e7b7f72ca6f4p+256
+double disagreement at 0x1.1dc474f3d79ddp+677: host 0x1.a58d3e02ca336p+225 ref 0x1.a58d3e02ca335p+225
+double disagreement at -0x1.803945901729p-186: host -0x1.251a8f00f3bb5p-62 ref -0x1.251a8f00f3bb4p-62
+double disagreement at -0x1.811690fda1b9ap-439: host -0x1.d19f3209cd2d9p-147 ref -0x1.d19f3209cd2d8p-147
+double disagreement at 0x1.25f4c89a00b9fp+396: host 0x1.0c12dcc57830bp+132 ref 0x1.0c12dcc57830ap+132
+double ulp 0: 5612394
+double ulp 1: 387606
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 1 at 0x1.acd084c74abe1p+300
+double exact cubes 1000000, host not exact on 0
+double small-integer cubes (n <= 200000, times 2^0, 2^150, 2^-150) host misses: 0
+double NaN fff102d86d776f3d -> fff102d86d776f3d
+double NaN 7ff1a8659920bf10 -> 7ff1a8659920bf10
+double NaN 7ff10b871fc7959e -> 7ff10b871fc7959e
+double NaN fff0bf0000e43eae -> fff0bf0000e43eae
+double NaN arguments not returned quieted with sign and payload: 300040
+seconds 3

@@ -1,0 +1,48 @@
+glibc 2.40
+x86_64 fma-hw 16384
+float disagreement at 0x1.2238p-136 (bits 00002447): host -0x1.7891fap+6 (bits c2bc48fd) ref -0x1.7891fcp+6 (bits c2bc48fe)
+float disagreement at 0x1.0496p-132 (bits 0002092c): host -0x1.6de922p+6 (bits c2b6f491) ref -0x1.6de924p+6 (bits c2b6f492)
+float disagreement at 0x1.3aa9p-132 (bits 00027552): host -0x1.6d280ep+6 (bits c2b69407) ref -0x1.6d280cp+6 (bits c2b69406)
+float disagreement at 0x1.63ebp-132 (bits 0002c7d6): host -0x1.6ca9e2p+6 (bits c2b654f1) ref -0x1.6ca9e4p+6 (bits c2b654f2)
+float disagreement at 0x1.7a6fp-132 (bits 0002f4de): host -0x1.6c6b14p+6 (bits c2b6358a) ref -0x1.6c6b12p+6 (bits c2b63589)
+float disagreement at 0x1.08048p-131 (bits 00042012): host -0x1.6b15f6p+6 (bits c2b58afb) ref -0x1.6b15f4p+6 (bits c2b58afa)
+float disagreement at 0x1.95688p-131 (bits 000655a2): host -0x1.695ec8p+6 (bits c2b4af64) ref -0x1.695ecap+6 (bits c2b4af65)
+float disagreement at 0x1.83e9cp-131 (bits 00060fa7): host -0x1.698bf4p+6 (bits c2b4c5fa) ref -0x1.698bf6p+6 (bits c2b4c5fb)
+float disagreement at 0x1.f302cp-131 (bits 0007cc0b): host -0x1.688a1p+6 (bits c2b44508) ref -0x1.688a12p+6 (bits c2b44509)
+float disagreement at 0x1.35c92p-130 (bits 0009ae49): host -0x1.67ac7ap+6 (bits c2b3d63d) ref -0x1.67ac78p+6 (bits c2b3d63c)
+float disagreement at 0x1.549f6p-130 (bits 000aa4fb): host -0x1.674b4cp+6 (bits c2b3a5a6) ref -0x1.674b4ep+6 (bits c2b3a5a7)
+float disagreement at 0x1.5515ep-130 (bits 000aa8af): host -0x1.6749e8p+6 (bits c2b3a4f4) ref -0x1.6749eap+6 (bits c2b3a4f5)
+float disagreement at 0x1.85752p-130 (bits 000c2ba9): host -0x1.66c21ap+6 (bits c2b3610d) ref -0x1.66c21cp+6 (bits c2b3610e)
+float disagreement at 0x1.67ccap-130 (bits 000b3e65): host -0x1.671338p+6 (bits c2b3899c) ref -0x1.671336p+6 (bits c2b3899b)
+float disagreement at 0x1.b590ap-130 (bits 000dac85): host -0x1.664ad6p+6 (bits c2b3256b) ref -0x1.664ad8p+6 (bits c2b3256c)
+float disagreement at 0x1.05779p-129 (bits 00105779): host -0x1.659454p+6 (bits c2b2ca2a) ref -0x1.659456p+6 (bits c2b2ca2b)
+float disagreement at 0x1.f6188p-130 (bits 000fb0c4): host -0x1.65bdfap+6 (bits c2b2defd) ref -0x1.65bdf8p+6 (bits c2b2defc)
+float disagreement at 0x1.15d23p-129 (bits 00115d23): host -0x1.655636p+6 (bits c2b2ab1b) ref -0x1.655634p+6 (bits c2b2ab1a)
+float disagreement at 0x1.25274p-129 (bits 00125274): host -0x1.651f34p+6 (bits c2b28f9a) ref -0x1.651f32p+6 (bits c2b28f99)
+float disagreement at 0x1.11fc6p-129 (bits 00111fc6): host -0x1.65647p+6 (bits c2b2b238) ref -0x1.656472p+6 (bits c2b2b239)
+float disagreement at 0x1.3a35dp-129 (bits 0013a35d): host -0x1.64d82cp+6 (bits c2b26c16) ref -0x1.64d82ap+6 (bits c2b26c15)
+float disagreement at 0x1.375dp-129 (bits 001375d0): host -0x1.64e17ep+6 (bits c2b270bf) ref -0x1.64e17cp+6 (bits c2b270be)
+float disagreement at 0x1.668p-129 (bits 00166800): host -0x1.645124p+6 (bits c2b22892) ref -0x1.645122p+6 (bits c2b22891)
+float disagreement at 0x1.96a7p-129 (bits 00196a70): host -0x1.63d016p+6 (bits c2b1e80b) ref -0x1.63d014p+6 (bits c2b1e80a)
+midpoint x=0x1.22d57p-65 (bits 1f116ab8): double -0x1.676a7bp+5 (bits c04676a7b0000000), correct -0x1.676a7cp+5 (bits c233b53e), narrowed -0x1.676a7cp+5 (bits c233b53e)
+midpoint x=0x1.827a74p-7 (bits 3c413d3a): double -0x1.1c2b1fp+2 (bits c011c2b1f0000000), correct -0x1.1c2b1ep+2 (bits c08e158f), narrowed -0x1.1c2b2p+2 (bits c08e1590)
+witness x=0x1.827a74p-7 (bits 3c413d3a): correct -0x1.1c2b1ep+2 (bits c08e158f), double-rounded -0x1.1c2b2p+2 (bits c08e1590)
+midpoint x=0x1.2f1fd6p+3 (bits 41178feb): double 0x1.1fcbcfp+1 (bits 4001fcbcf0000000), correct 0x1.1fcbcep+1 (bits 400fe5e7), narrowed 0x1.1fcbdp+1 (bits 400fe5e8)
+witness x=0x1.2f1fd6p+3 (bits 41178feb): correct 0x1.1fcbcep+1 (bits 400fe5e7), double-rounded 0x1.1fcbdp+1 (bits 400fe5e8)
+midpoint x=0x1.bacb4ap+25 (bits 4c5d65a5): double 0x1.1e0695p+4 (bits 4031e06950000000), correct 0x1.1e0696p+4 (bits 418f034b), narrowed 0x1.1e0694p+4 (bits 418f034a)
+witness x=0x1.bacb4ap+25 (bits 4c5d65a5): correct 0x1.1e0696p+4 (bits 418f034b), double-rounded 0x1.1e0694p+4 (bits 418f034a)
+midpoint x=0x1.c09d7cp+27 (bits 4d604ebe): double 0x1.346a57p+4 (bits 403346a570000000), correct 0x1.346a58p+4 (bits 419a352c), narrowed 0x1.346a58p+4 (bits 419a352c)
+midpoint x=0x1.b121a6p+76 (bits 65d890d3): double 0x1.a9a3f1p+5 (bits 404a9a3f10000000), correct 0x1.a9a3f2p+5 (bits 4254d1f9), narrowed 0x1.a9a3fp+5 (bits 4254d1f8)
+witness x=0x1.b121a6p+76 (bits 65d890d3): correct 0x1.a9a3f2p+5 (bits 4254d1f9), double-rounded 0x1.a9a3fp+5 (bits 4254d1f8)
+midpoint x=0x1.5190cp+78 (bits 66a8c860): double 0x1.b2bc8bp+5 (bits 404b2bc8b0000000), correct 0x1.b2bc8cp+5 (bits 42595e46), narrowed 0x1.b2bc8cp+5 (bits 42595e46)
+midpoint x=0x1.6351d8p+95 (bits 6f31a8ec): double 0x1.08b511p+6 (bits 40508b5110000000), correct 0x1.08b512p+6 (bits 42845a89), narrowed 0x1.08b51p+6 (bits 42845a88)
+witness x=0x1.6351d8p+95 (bits 6f31a8ec): correct 0x1.08b512p+6 (bits 42845a89), double-rounded 0x1.08b51p+6 (bits 42845a88)
+worker 4: 0=267334664 1=52216 2+=0 max 1 at bits 000b3e65; midpoints 1 witnesses 1
+worker 6: 0=267334966 1=51914 2+=0 max 1 at bits 00002447; midpoints 0 witnesses 0
+worker 2: 0=267334829 1=52051 2+=0 max 1 at bits 0007cc0b; midpoints 2 witnesses 2
+worker 5: 0=267334793 1=52087 2+=0 max 1 at bits 0002c7d6; midpoints 1 witnesses 0
+worker 1: 0=267334951 1=51929 2+=0 max 1 at bits 00027552; midpoints 1 witnesses 1
+worker 3: 0=267334989 1=51891 2+=0 max 1 at bits 0002092c; midpoints 1 witnesses 1
+worker 0: 0=267334563 1=52317 2+=0 max 1 at bits 0009ae49; midpoints 0 witnesses 0
+worker 7: 0=267334376 1=52503 2+=0 max 1 at bits 001375d0; midpoints 2 witnesses 0
+seconds 501

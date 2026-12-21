@@ -1,0 +1,4 @@
+glibc 2.44, glibc sincos
+x86_64 fma-hw 16384
+tested 20000000: sin differs 0, cos differs 0; where they differ, sincos's sine 0/1/2+ ulp from mpfr 0/0/0, sin's 0/0/0; sincos's cosine 0/0/0, cos's 0/0/0
+seconds 4

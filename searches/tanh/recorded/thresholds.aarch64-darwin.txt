@@ -1,0 +1,7 @@
+not glibc
+aarch64
+tanh is x on bits [00000001, 39b89ba2] = [0x1p-149, 0x1.713744p-12]
+up to 2^-10, 13067358 positive float32s whose tanh is not x
+at 20 (bits 41a00000) tanh is 1
+tanh is 1 on bits [41102cb4, 7f7fffff] = [0x1.205968p+3, 0x1.fffffep+127]
+seconds 459

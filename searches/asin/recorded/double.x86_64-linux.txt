@@ -1,0 +1,18 @@
+glibc 2.44
+x86_64
+double disagreement at -0x1.d9fc47a5f83c6p-4: host -0x1.db0cbc005424cp-4 ref -0x1.db0cbc005424dp-4
+double disagreement at 0x1.520d107e5d97bp-3: host 0x1.539af26f41282p-3 ref 0x1.539af26f41283p-3
+double disagreement at 0x1.d1d250b213b56p-1: host 0x1.248fe242b7ea4p+0 ref 0x1.248fe242b7ea5p+0
+double disagreement at 0x1.f32ef0adb8b7cp-1: host 0x1.58b920ba16996p+0 ref 0x1.58b920ba16995p+0
+double disagreement at 0x1.520ad0b1dbf2cp-1: host 0x1.7138d1b08d474p-1 ref 0x1.7138d1b08d475p-1
+double disagreement at -0x1.a97ce91623b1dp-1: host -0x1.f6403ea3ddde6p-1 ref -0x1.f6403ea3ddde7p-1
+double ulp 0: 5998405
+double ulp 1: 1595
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 1 at -0x1.d9fc47a5f83c6p-4; not odd on 0
+seconds 12

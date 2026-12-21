@@ -1,0 +1,52 @@
+glibc 2.44
+x86_64 fma-hw 16384
+near x=0x1.1e377ap-11 (bits 3a0f1bbd): cos 0xf.ffffd7fffffcf5e6384f874e68f010p-4, 1.13e-08 ulp from a midpoint
+near x=0x1.a8872ap-11 (bits 3a544395): cos 0xf.ffffa8000001004e9f246af90358f0p-4, 3.73e-09 ulp from a midpoint
+near x=0x1p-12 (bits 39800000): cos 0xf.fffff8000000aaaaaaa4fa4fa51450p-4, 2.48e-09 ulp from a midpoint
+near x=0x1.20ffccp-7 (bits 3c107fe6): cos 0xf.ffd738000000746c76b426317b8120p-4, 1.69e-09 ulp from a midpoint
+near x=0x1.bf4e1cp-3 (bits 3e5fa70e): cos 0xf.9eb107fffffc30724ddd5c4b1ee620p-4, 1.42e-08 ulp from a midpoint
+near x=0x1.6f1b7p+5 (bits 42378db8): cos -0x5.43d03bffffff28ca7a94c0ac442ed0p-4, 6.26e-09 ulp from a midpoint
+near x=0x1.8f219cp+5 (bits 424790ce): cos 0xe.e4c017ffffff065fe2bf7943e9e420p-4, 3.63e-09 ulp from a midpoint
+near x=0x1.f0b444p+14 (bits 46f85a22): cos -0xc.232b88000002d53426dd5fdf5456b0p-4, 1.06e-08 ulp from a midpoint
+near x=0x1.41c47p+16 (bits 47a0e238): cos 0xf.e19dd7fffffdd82ae701b485e9c930p-4, 8.03e-09 ulp from a midpoint
+near x=0x1.0d5fdcp+20 (bits 4986afee): cos 0x8.90d158000001fd4b58106323c85860p-4, 7.41e-09 ulp from a midpoint
+near x=0x1.03b948p+21 (bits 4a01dca4): cos 0xb.0b31780000018adddd97dfe3bcfc30p-4, 5.75e-09 ulp from a midpoint
+near x=0x1.b6cbfep+29 (bits 4e5b65ff): cos -0xe.2075c800000312654e0b7ceca18030p-4, 1.14e-08 ulp from a midpoint
+near x=0x1.97cb02p+33 (bits 504be581): cos 0x1.f1b93700000067c2eaa981f9c4ec3ap-4, 1.21e-08 ulp from a midpoint
+near x=0x1.57eb54p+36 (bits 51abf5aa): cos -0x6.35bd23fffffe86da667f8b3ed0d3e0p-8, 1.1e-08 ulp from a midpoint
+near x=0x1.b3a7fcp+38 (bits 52d9d3fe): cos -0xd.e187a80000019f326fb39cf46a2f60p-4, 6.04e-09 ulp from a midpoint
+near x=0x1.f10928p+38 (bits 52f88494): cos 0xd.c59708000002560095ffd970acd280p-4, 8.7e-09 ulp from a midpoint
+near x=0x1.7edc08p+41 (bits 543f6e04): cos 0x8.f018680000026e8ea73df8d2bd4bc0p-4, 9.06e-09 ulp from a midpoint
+near x=0x1.ca46bap+44 (bits 55e5235d): cos -0x4.1e08d3ffffffb8cf1c0a254845ed20p-4, 2.07e-09 ulp from a midpoint
+near x=0x1.4555p+51 (bits 5922aa80): cos 0x8.8aebe800000058837402dd397b9620p-4, 1.29e-09 ulp from a midpoint
+near x=0x1.887814p+51 (bits 59443c0a): cos 0xc.25f627ffffffef09a740e8d8aec500p-4, 2.47e-10 ulp from a midpoint
+near x=0x1.346c4cp+53 (bits 5a1a3626): cos -0xd.fdc788000003b8a08f71246d00c740p-4, 1.39e-08 ulp from a midpoint
+near x=0x1.192436p+54 (bits 5a8c921b): cos 0xd.ea9137fffffd7d489a05a87cff71e0p-4, 9.35e-09 ulp from a midpoint
+near x=0x1.3170fp+63 (bits 5f18b878): cos 0xf.f14bb7ffffffea7926ea107adf30f0p-4, 3.13e-10 ulp from a midpoint
+near x=0x1.2b9622p+67 (bits 6115cb11): cos 0xf.8142e800000010afad4e5b1f6b7e20p-4, 2.43e-10 ulp from a midpoint
+near x=0x1.e072ecp+67 (bits 61703976): cos 0x6.d662ac000000328b4da6d6e2a3a2d0p-4, 1.47e-09 ulp from a midpoint
+near x=0x1.267628p+74 (bits 64933b14): cos 0xc.bf7538000002d3eca84f49fbfd7c30p-8, 1.05e-08 ulp from a midpoint
+near x=0x1.048faep+75 (bits 650247d7): cos 0xa.5bdc78000003333fcffc2aebf05eb0p-4, 1.19e-08 ulp from a midpoint
+near x=0x1.f1d224p+83 (bits 6978e912): cos -0xf.69ca57fffffd5400ad306be817b0a0p-8, 9.95e-09 ulp from a midpoint
+near x=0x1.9fabbp+105 (bits 744fd5d8): cos 0xe.cb54a7fffffdbb99791288459f26b0p-4, 8.45e-09 ulp from a midpoint
+near x=0x1.078e38p+105 (bits 7403c71c): cos -0x4.203963fffffe1630750b297881a7f0p-4, 1.43e-08 ulp from a midpoint
+near x=0x1.b4992ap+108 (bits 75da4c95): cos 0xf.aeabb7fffffc9b1a263c0b4aa48170p-4, 1.26e-08 ulp from a midpoint
+near x=0x1.ae2e7ep+110 (bits 76d7173f): cos 0xa.66b3d800000229dc27982fd288b480p-4, 8.06e-09 ulp from a midpoint
+near x=0x1.ef6c48p+112 (bits 77f7b624): cos 0xe.7741e7fffffcf7b645759444b17f20p-4, 1.13e-08 ulp from a midpoint
+near x=0x1.119ae6p+115 (bits 7908cd73): cos 0xf.98bb57ffffffa0e669ca97801e5310p-4, 1.38e-09 ulp from a midpoint
+near x=0x1.f9de9ep+115 (bits 797cef4f): cos 0xf.de01780000032b8f2ca67908bd0ec0p-4, 1.18e-08 ulp from a midpoint
+near x=0x1.96344ep+117 (bits 7a4b1a27): cos 0xf.c54da7ffffffd68a3e0191aca2b4f0p-4, 6.03e-10 ulp from a midpoint
+near x=0x1.715668p+117 (bits 7a38ab34): cos 0xf.b3194800000199949bd881559fd910p-4, 5.96e-09 ulp from a midpoint
+near x=0x1.c9083cp+121 (bits 7c64841e): cos -0xf.fc6f7800000240a4c24698a44a0b00p-4, 8.39e-09 ulp from a midpoint
+near x=0x1.d35c3cp+121 (bits 7c69ae1e): cos -0xf.ff9fd8000001f519ee4390eb0861f0p-4, 7.29e-09 ulp from a midpoint
+near x=0x1.722d0ep+124 (bits 7db91687): cos 0x6.ff1364000001b933b8431bb7fc6c00p-4, 1.28e-08 ulp from a midpoint
+worker 0: 6 within 2^-26 ulp; nearest at bits 5f18b878, 3.13e-10 ulp
+near x=0x1.05fd48p+126 (bits 7e82fea4): cos -0x2.35f69dffffff0f33116562d2842010p-4, 1.4e-08 ulp from a midpoint
+worker 1: 2 within 2^-26 ulp; nearest at bits 6115cb11, 2.43e-10 ulp
+worker 3: 2 within 2^-26 ulp; nearest at bits 7908cd73, 1.38e-09 ulp
+worker 7: 6 within 2^-26 ulp; nearest at bits 7a4b1a27, 6.03e-10 ulp
+worker 2: 4 within 2^-26 ulp; nearest at bits 59443c0a, 2.47e-10 ulp
+worker 4: 8 within 2^-26 ulp; nearest at bits 4a01dca4, 5.75e-09 ulp
+worker 5: 4 within 2^-26 ulp; nearest at bits 55e5235d, 2.07e-09 ulp
+worker 6: 9 within 2^-26 ulp; nearest at bits 61703976, 1.47e-09 ulp
+seconds 572

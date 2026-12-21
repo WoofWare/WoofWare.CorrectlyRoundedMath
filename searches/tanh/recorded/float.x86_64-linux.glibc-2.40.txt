@@ -1,0 +1,35 @@
+glibc 2.40
+x86_64 fma-hw 16384
+float disagreement at 0x1.00001p-25 (bits 33000008): host 0x1.000012p-25 (bits 33000009) ref 0x1.00001p-25 (bits 33000008)
+float disagreement at 0x1.00002p-25 (bits 33000010): host 0x1.000022p-25 (bits 33000011) ref 0x1.00002p-25 (bits 33000010)
+float disagreement at 0x1.00003p-25 (bits 33000018): host 0x1.000032p-25 (bits 33000019) ref 0x1.00003p-25 (bits 33000018)
+float disagreement at 0x1.00000ap-25 (bits 33000005): host 0x1.00000cp-25 (bits 33000006) ref 0x1.00000ap-25 (bits 33000005)
+float disagreement at 0x1.00001ap-25 (bits 3300000d): host 0x1.00001cp-25 (bits 3300000e) ref 0x1.00001ap-25 (bits 3300000d)
+float disagreement at 0x1.00002ap-25 (bits 33000015): host 0x1.00002cp-25 (bits 33000016) ref 0x1.00002ap-25 (bits 33000015)
+float disagreement at 0x1.000004p-25 (bits 33000002): host 0x1.000006p-25 (bits 33000003) ref 0x1.000004p-25 (bits 33000002)
+float disagreement at 0x1.000014p-25 (bits 3300000a): host 0x1.000016p-25 (bits 3300000b) ref 0x1.000014p-25 (bits 3300000a)
+float disagreement at 0x1.000024p-25 (bits 33000012): host 0x1.000026p-25 (bits 33000013) ref 0x1.000024p-25 (bits 33000012)
+float disagreement at 0x1.00000cp-25 (bits 33000006): host 0x1.00000ep-25 (bits 33000007) ref 0x1.00000cp-25 (bits 33000006)
+float disagreement at 0x1.00001cp-25 (bits 3300000e): host 0x1.00001ep-25 (bits 3300000f) ref 0x1.00001cp-25 (bits 3300000e)
+float disagreement at 0x1.00002cp-25 (bits 33000016): host 0x1.00002ep-25 (bits 33000017) ref 0x1.00002cp-25 (bits 33000016)
+float disagreement at 0x1.000008p-25 (bits 33000004): host 0x1.00000ap-25 (bits 33000005) ref 0x1.000008p-25 (bits 33000004)
+float disagreement at 0x1.000018p-25 (bits 3300000c): host 0x1.00001ap-25 (bits 3300000d) ref 0x1.000018p-25 (bits 3300000c)
+float disagreement at 0x1.000028p-25 (bits 33000014): host 0x1.00002ap-25 (bits 33000015) ref 0x1.000028p-25 (bits 33000014)
+float disagreement at 0x1.000002p-25 (bits 33000001): host 0x1.000004p-25 (bits 33000002) ref 0x1.000002p-25 (bits 33000001)
+float disagreement at 0x1.000012p-25 (bits 33000009): host 0x1.000014p-25 (bits 3300000a) ref 0x1.000012p-25 (bits 33000009)
+float disagreement at 0x1.000022p-25 (bits 33000011): host 0x1.000024p-25 (bits 33000012) ref 0x1.000022p-25 (bits 33000011)
+float disagreement at 0x1.00000ep-25 (bits 33000007): host 0x1.00001p-25 (bits 33000008) ref 0x1.00000ep-25 (bits 33000007)
+float disagreement at 0x1.00001ep-25 (bits 3300000f): host 0x1.00002p-25 (bits 33000010) ref 0x1.00001ep-25 (bits 3300000f)
+float disagreement at 0x1.00002ep-25 (bits 33000017): host 0x1.00003p-25 (bits 33000018) ref 0x1.00002ep-25 (bits 33000017)
+float disagreement at 0x1.000006p-25 (bits 33000003): host 0x1.000008p-25 (bits 33000004) ref 0x1.000006p-25 (bits 33000003)
+float disagreement at 0x1.000016p-25 (bits 3300000b): host 0x1.000018p-25 (bits 3300000c) ref 0x1.000016p-25 (bits 3300000b)
+float disagreement at 0x1.000026p-25 (bits 33000013): host 0x1.000028p-25 (bits 33000014) ref 0x1.000026p-25 (bits 33000013)
+worker 0: 0=259969929 1=7371407 2+=45544 max 2 at bits 3cef6e20; not odd 0; midpoints 0 witnesses 0
+worker 5: 0=259969221 1=7371629 2+=46030 max 2 at bits 3cf1072d; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=259969599 1=7372039 2+=45242 max 2 at bits 3c7e51da; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=259971702 1=7369569 2+=45609 max 2 at bits 3cf1f111; not odd 0; midpoints 0 witnesses 0
+worker 4: 0=259970070 1=7370704 2+=46106 max 2 at bits 3c7b912c; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=259968313 1=7373216 2+=45351 max 2 at bits 3c7c36af; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=259970483 1=7370808 2+=45589 max 2 at bits 3cf534ae; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=259968566 1=7372894 2+=45420 max 2 at bits 3c7e521b; not odd 0; midpoints 0 witnesses 0
+seconds 223

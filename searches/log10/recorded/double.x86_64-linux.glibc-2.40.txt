@@ -1,0 +1,18 @@
+glibc 2.40
+x86_64
+double disagreement at 0x1.caceec0049eb3p+0: host 0x1.03790199dbadcp-2 ref 0x1.03790199dbaddp-2
+double disagreement at 0x1.fffffed5ab054p-1: host -0x1.0320ba7006ba5p-26 ref -0x1.0320ba7006ba6p-26
+double disagreement at 0x1.b4e11682bce74p+0: host 0x1.db627df5c23fdp-3 ref 0x1.db627df5c23fcp-3
+double disagreement at 0x1.fffffffffffffp-1: host -0x1.bcb7b1526e50ep-55 ref -0x1.bcb7b1526e50fp-55
+double disagreement at 0x1.f648c6e05a448p+0: host 0x1.2bbc12692313p-2 ref 0x1.2bbc126923131p-2
+double disagreement at 0x1.b8059da489423p+0: host 0x1.e1c28dbb433dfp-3 ref 0x1.e1c28dbb433ep-3
+double ulp 0: 5127957
+double ulp 1: 870993
+double ulp 2: 1050
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 2 at 0x1.0000000004843p+0
+seconds 22

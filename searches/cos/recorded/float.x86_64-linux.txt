@@ -1,0 +1,41 @@
+glibc 2.44
+x86_64 fma-hw 16384
+float disagreement at 0x1.1e377ap-11 (bits 3a0f1bbd): host 0x1.fffffcp-1 (bits 3f7ffffe) ref 0x1.fffffap-1 (bits 3f7ffffd)
+float disagreement at 0x1.5a80cp-8 (bits 3bad4060): host 0x1.fffe2cp-1 (bits 3f7fff16) ref 0x1.fffe2ap-1 (bits 3f7fff15)
+float disagreement at 0x1.80557p-8 (bits 3bc02ab8): host 0x1.fffdcp-1 (bits 3f7ffee0) ref 0x1.fffdbep-1 (bits 3f7ffedf)
+float disagreement at 0x1.ccadcp-8 (bits 3be656e0): host 0x1.fffcc4p-1 (bits 3f7ffe62) ref 0x1.fffcc2p-1 (bits 3f7ffe61)
+float disagreement at 0x1.0da308p-9 (bits 3b06d184): host 0x1.ffffbap-1 (bits 3f7fffdd) ref 0x1.ffffb8p-1 (bits 3f7fffdc)
+float disagreement at 0x1.79464ap-9 (bits 3b3ca325): host 0x1.ffff76p-1 (bits 3f7fffbb) ref 0x1.ffff74p-1 (bits 3f7fffba)
+float disagreement at 0x1.869c24p-9 (bits 3b434e12): host 0x1.ffff6cp-1 (bits 3f7fffb6) ref 0x1.ffff6ap-1 (bits 3f7fffb5)
+float disagreement at 0x1.83fac2p-9 (bits 3b41fd61): host 0x1.ffff6ep-1 (bits 3f7fffb7) ref 0x1.ffff6cp-1 (bits 3f7fffb6)
+float disagreement at 0x1.ac218ap-9 (bits 3b5610c5): host 0x1.ffff4ep-1 (bits 3f7fffa7) ref 0x1.ffff4cp-1 (bits 3f7fffa6)
+float disagreement at 0x1.c5adb4p-9 (bits 3b62d6da): host 0x1.ffff38p-1 (bits 3f7fff9c) ref 0x1.ffff36p-1 (bits 3f7fff9b)
+float disagreement at 0x1.d3065ep-9 (bits 3b69832f): host 0x1.ffff2cp-1 (bits 3f7fff96) ref 0x1.ffff2ap-1 (bits 3f7fff95)
+float disagreement at 0x1.24d92cp-8 (bits 3b926c96): host 0x1.fffeb2p-1 (bits 3f7fff59) ref 0x1.fffebp-1 (bits 3f7fff58)
+float disagreement at 0x1.50c2ecp-8 (bits 3ba86176): host 0x1.fffe46p-1 (bits 3f7fff23) ref 0x1.fffe44p-1 (bits 3f7fff22)
+float disagreement at 0x1.3f999ep-8 (bits 3b9fcccf): host 0x1.fffe72p-1 (bits 3f7fff39) ref 0x1.fffe7p-1 (bits 3f7fff38)
+float disagreement at 0x1.88e5c4p-8 (bits 3bc472e2): host 0x1.fffda6p-1 (bits 3f7ffed3) ref 0x1.fffda4p-1 (bits 3f7ffed2)
+float disagreement at 0x1.7c50f2p-8 (bits 3bbe2879): host 0x1.fffdccp-1 (bits 3f7ffee6) ref 0x1.fffdcap-1 (bits 3f7ffee5)
+float disagreement at 0x1.a35f26p-8 (bits 3bd1af93): host 0x1.fffd52p-1 (bits 3f7ffea9) ref 0x1.fffd5p-1 (bits 3f7ffea8)
+float disagreement at 0x1.b6788cp-8 (bits 3bdb3c46): host 0x1.fffd12p-1 (bits 3f7ffe89) ref 0x1.fffd1p-1 (bits 3f7ffe88)
+float disagreement at 0x1.e9c4b8p-8 (bits 3bf4e25c): host 0x1.fffc58p-1 (bits 3f7ffe2c) ref 0x1.fffc56p-1 (bits 3f7ffe2b)
+float disagreement at 0x1.280042p-7 (bits 3c140021): host 0x1.fffaa8p-1 (bits 3f7ffd54) ref 0x1.fffaa6p-1 (bits 3f7ffd53)
+float disagreement at 0x1.4a55a6p-7 (bits 3c252ad3): host 0x1.fff958p-1 (bits 3f7ffcac) ref 0x1.fff956p-1 (bits 3f7ffcab)
+float disagreement at 0x1.59ac06p-7 (bits 3c2cd603): host 0x1.fff8b6p-1 (bits 3f7ffc5b) ref 0x1.fff8b4p-1 (bits 3f7ffc5a)
+float disagreement at 0x1.4fe7fep-7 (bits 3c27f3ff): host 0x1.fff91ep-1 (bits 3f7ffc8f) ref 0x1.fff91cp-1 (bits 3f7ffc8e)
+float disagreement at 0x1.7be598p-7 (bits 3c3df2cc): host 0x1.fff732p-1 (bits 3f7ffb99) ref 0x1.fff73p-1 (bits 3f7ffb98)
+midpoint x=0x1.887814p+51 (bits 59443c0a): double 0x1.84bec5p-1 (bits 3fe84bec50000000), correct 0x1.84bec4p-1 (bits 3f425f62), narrowed 0x1.84bec4p-1
+midpoint x=0x1.3170fp+63 (bits 5f18b878): double 0x1.fe2977p-1 (bits 3fefe29770000000), correct 0x1.fe2976p-1 (bits 3f7f14bb), narrowed 0x1.fe2978p-1
+witness x=0x1.3170fp+63 (bits 5f18b878): correct 0x1.fe2976p-1 (bits 3f7f14bb), double-rounded 0x1.fe2978p-1 (bits 3f7f14bc)
+midpoint x=0x1.2b9622p+67 (bits 6115cb11): double 0x1.f0285dp-1 (bits 3fef0285d0000000), correct 0x1.f0285ep-1 (bits 3f78142f), narrowed 0x1.f0285cp-1
+witness x=0x1.2b9622p+67 (bits 6115cb11): correct 0x1.f0285ep-1 (bits 3f78142f), double-rounded 0x1.f0285cp-1 (bits 3f78142e)
+midpoint x=0x1.96344ep+117 (bits 7a4b1a27): double 0x1.f8a9b5p-1 (bits 3fef8a9b50000000), correct 0x1.f8a9b4p-1 (bits 3f7c54da), narrowed 0x1.f8a9b4p-1
+worker 0: 0=265623612 1=1763268 2+=0 max 1 at bits 3bad4060; not even 0; midpoints 1 witnesses 1; smallest |cos| 0x1.f7e04be410e25p-28 at bits 65898498
+worker 7: 0=265622742 1=1764138 2+=0 max 1 at bits 3b69832f; not even 0; midpoints 1 witnesses 0; smallest |cos| 0x1.149dafd6b8987p-29 at bits 50a3e87f
+worker 4: 0=265623509 1=1763371 2+=0 max 1 at bits 3b06d184; not even 0; midpoints 0 witnesses 0; smallest |cos| 0x1.99bc5b961b1adp-27 at bits 4096cbe4
+worker 1: 0=265625611 1=1761269 2+=0 max 1 at bits 3b41fd61; not even 0; midpoints 1 witnesses 1; smallest |cos| 0x1.1fa3bb9a07e78p-28 at bits 437ce5f1
+worker 6: 0=265625125 1=1761755 2+=0 max 1 at bits 3b926c96; not even 0; midpoints 0 witnesses 0; smallest |cos| 0x1.db49e303ea778p-28 at bits 53b146a6
+worker 2: 0=265622088 1=1764792 2+=0 max 1 at bits 3b434e12; not even 0; midpoints 1 witnesses 0; smallest |cos| 0x1.1e7cf9ec1091ap-26 at bits 723fa09a
+worker 3: 0=265623251 1=1763629 2+=0 max 1 at bits 3bd1af93; not even 0; midpoints 0 witnesses 0; smallest |cos| 0x1.625d82e0e3263p-26 at bits 642e0733
+worker 5: 0=265624281 1=1762599 2+=0 max 1 at bits 3a0f1bbd; not even 0; midpoints 0 witnesses 0; smallest |cos| 0x1.bbdd52a58eafbp-30 at bits 6f79be45
+seconds 340

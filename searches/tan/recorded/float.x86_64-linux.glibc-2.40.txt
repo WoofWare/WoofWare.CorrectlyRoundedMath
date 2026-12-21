@@ -1,0 +1,35 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.943f34p-10: host 0x1.943f48p-10 ref 0x1.943f4ap-10
+float disagreement at 0x1.c22a8cp-10: host 0x1.c22aaap-10 ref 0x1.c22aa8p-10
+float disagreement at 0x1.f0e444p-10: host 0x1.f0e46cp-10 ref 0x1.f0e46ap-10
+float disagreement at 0x1.df49a2p-10: host 0x1.df49c4p-10 ref 0x1.df49c6p-10
+float disagreement at 0x1.4850aap-9: host 0x1.4850d8p-9 ref 0x1.4850d6p-9
+float disagreement at 0x1.5f06fcp-9: host 0x1.5f0734p-9 ref 0x1.5f0732p-9
+float disagreement at 0x1.76e588p-9: host 0x1.76e5ccp-9 ref 0x1.76e5cap-9
+float disagreement at 0x1.addc2p-9: host 0x1.addc84p-9 ref 0x1.addc86p-9
+float disagreement at 0x1.81c4e8p-9: host 0x1.81c53p-9 ref 0x1.81c532p-9
+float disagreement at 0x1.8542aep-9: host 0x1.8542fap-9 ref 0x1.8542f8p-9
+float disagreement at 0x1.a81bcap-9: host 0x1.a81c2cp-9 ref 0x1.a81c2ap-9
+float disagreement at 0x1.88b0b4p-9: host 0x1.88b1p-9 ref 0x1.88b102p-9
+float disagreement at 0x1.a52c68p-9: host 0x1.a52cc6p-9 ref 0x1.a52cc8p-9
+float disagreement at 0x1.b0adbep-9: host 0x1.b0ae26p-9 ref 0x1.b0ae24p-9
+float disagreement at 0x1.e7254p-9: host 0x1.e725d4p-9 ref 0x1.e725d2p-9
+float disagreement at 0x1.9900b6p-9: host 0x1.99010cp-9 ref 0x1.99010ep-9
+float disagreement at 0x1.a23266p-9: host 0x1.a232c4p-9 ref 0x1.a232c2p-9
+float disagreement at 0x1.d263eep-9: host 0x1.d2647p-9 ref 0x1.d2646ep-9
+float disagreement at 0x1.d4c9ccp-9: host 0x1.d4ca5p-9 ref 0x1.d4ca4ep-9
+float disagreement at 0x1.bb9a42p-9: host 0x1.bb9ab2p-9 ref 0x1.bb9abp-9
+float disagreement at 0x1.3b03ep-8: host 0x1.3b048p-8 ref 0x1.3b047ep-8
+float disagreement at 0x1.de24a2p-9: host 0x1.de252cp-9 ref 0x1.de252ep-9
+float disagreement at 0x1.3da28ap-8: host 0x1.3da32cp-8 ref 0x1.3da32ep-8
+float disagreement at 0x1.25cea6p-8: host 0x1.25cf28p-8 ref 0x1.25cf26p-8
+worker 7: 0=262175549 1=5211330 2+=0 max 1 at bits 3b56ee10; not odd 0; midpoints 0 witnesses 0
+worker 4: 0=262177028 1=5209852 2+=0 max 1 at bits 3b242855; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=262174425 1=5212455 2+=0 max 1 at bits 3b3b72c4; not odd 0; midpoints 1 witnesses 0
+worker 6: 0=262170985 1=5215895 2+=0 max 1 at bits 3b42a157; not odd 0; midpoints 0 witnesses 0
+worker 0: 0=262172031 1=5214849 2+=0 max 1 at bits 3aefa4d1; not odd 0; midpoints 0 witnesses 0
+worker 5: 0=262172831 1=5214049 2+=0 max 1 at bits 3ae11546; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=262172978 1=5213902 2+=0 max 1 at bits 3aca1f9a; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=262173587 1=5213293 2+=0 max 1 at bits 3b4c805b; not odd 0; midpoints 0 witnesses 0
+seconds 566

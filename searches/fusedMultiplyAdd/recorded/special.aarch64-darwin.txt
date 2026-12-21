@@ -1,0 +1,71 @@
+not glibc
+aarch64
+GLIBC_TUNABLES=(unset)
+q,1,1              fma 7ff8000000000aaa   fmaf(7fc00aaa,3f800000,3f800000) 7fc00aaa
+1,q,1              fma 7ff8000000000bbb   fmaf(3f800000,7fc00bbb,3f800000) 7fc00bbb
+1,1,q              fma fff8000000000ccc   fmaf(3f800000,3f800000,ffc00ccc) ffc00ccc
+s,1,1              fma 7ff8000000000aaa   fmaf(7f800aaa,3f800000,3f800000) 7fc00aaa
+1,s,1              fma fff8000000000bbb   fmaf(3f800000,ff800bbb,3f800000) ffc00bbb
+1,1,s              fma 7ff8000000000ccc   fmaf(3f800000,3f800000,7f800ccc) 7fc00ccc
+qa,qb,1            fma 7ff8000000000aaa   fmaf(7fc00aaa,7fc00bbb,3f800000) 7fc00aaa
+qa,1,qc            fma fff8000000000ccc   fmaf(7fc00aaa,3f800000,ffc00ccc) ffc00ccc
+1,qb,qc            fma fff8000000000ccc   fmaf(3f800000,7fc00bbb,ffc00ccc) ffc00ccc
+qa,qb,qc           fma fff8000000000ccc   fmaf(7fc00aaa,7fc00bbb,ffc00ccc) ffc00ccc
+sa,qb,1            fma 7ff8000000000aaa   fmaf(7f800aaa,7fc00bbb,3f800000) 7fc00aaa
+qa,sb,1            fma fff8000000000bbb   fmaf(7fc00aaa,ff800bbb,3f800000) ffc00bbb
+sa,1,qc            fma 7ff8000000000aaa   fmaf(7f800aaa,3f800000,ffc00ccc) 7fc00aaa
+qa,1,sc            fma 7ff8000000000ccc   fmaf(7fc00aaa,3f800000,7f800ccc) 7fc00ccc
+1,sb,qc            fma fff8000000000bbb   fmaf(3f800000,ff800bbb,ffc00ccc) ffc00bbb
+1,qb,sc            fma 7ff8000000000ccc   fmaf(3f800000,7fc00bbb,7f800ccc) 7fc00ccc
+sa,sb,sc           fma 7ff8000000000ccc   fmaf(7f800aaa,ff800bbb,7f800ccc) 7fc00ccc
+0,inf,qc           fma 7ff8000000000000   fmaf(00000000,7f800000,ffc00ccc) 7fc00000
+inf,0,qc           fma 7ff8000000000000   fmaf(7f800000,00000000,ffc00ccc) 7fc00000
+0,inf,sc           fma 7ff8000000000ccc   fmaf(00000000,7f800000,7f800ccc) 7fc00ccc
+0,inf,1            fma 7ff8000000000000   fmaf(00000000,7f800000,3f800000) 7fc00000
+inf,1,-inf         fma 7ff8000000000000   fmaf(7f800000,3f800000,ff800000) 7fc00000
+0,inf,+canon       fma 7ff8000000000000   fmaf(00000000,7f800000,7fc00000) 7fc00000
+0,inf,-canon       fma 7ff8000000000000   fmaf(00000000,7f800000,ffc00000) 7fc00000
+-0,1,-0            fma 8000000000000000   fmaf(80000000,3f800000,80000000) 80000000
+0,1,-0             fma 0000000000000000   fmaf(00000000,3f800000,80000000) 00000000
+1,1,-1             fma 0000000000000000   fmaf(3f800000,3f800000,bf800000) 00000000
+2^-600,2^-600,-0   fma 0000000000000000   fmaf(00000000,00000000,80000000) 00000000
+-2^-600,2^-600,0   fma 8000000000000000   fmaf(80000000,00000000,00000000) 00000000
+2^-80,2^-80,-0     fma 35f0000000000000   fmaf(17800000,17800000,80000000) 00000000
+-2^-80,2^-80,0     fma b5f0000000000000   fmaf(97800000,17800000,00000000) 80000000
+2^-80,2^-80,-2^-149 fma b69ffc0000000000   fmaf(17800000,17800000,80000001) 80000001
+not glibc
+aarch64
+GLIBC_TUNABLES=glibc.cpu.hwcaps=-FMA,-FMA4,-AVX2
+q,1,1              fma 7ff8000000000aaa   fmaf(7fc00aaa,3f800000,3f800000) 7fc00aaa
+1,q,1              fma 7ff8000000000bbb   fmaf(3f800000,7fc00bbb,3f800000) 7fc00bbb
+1,1,q              fma fff8000000000ccc   fmaf(3f800000,3f800000,ffc00ccc) ffc00ccc
+s,1,1              fma 7ff8000000000aaa   fmaf(7f800aaa,3f800000,3f800000) 7fc00aaa
+1,s,1              fma fff8000000000bbb   fmaf(3f800000,ff800bbb,3f800000) ffc00bbb
+1,1,s              fma 7ff8000000000ccc   fmaf(3f800000,3f800000,7f800ccc) 7fc00ccc
+qa,qb,1            fma 7ff8000000000aaa   fmaf(7fc00aaa,7fc00bbb,3f800000) 7fc00aaa
+qa,1,qc            fma fff8000000000ccc   fmaf(7fc00aaa,3f800000,ffc00ccc) ffc00ccc
+1,qb,qc            fma fff8000000000ccc   fmaf(3f800000,7fc00bbb,ffc00ccc) ffc00ccc
+qa,qb,qc           fma fff8000000000ccc   fmaf(7fc00aaa,7fc00bbb,ffc00ccc) ffc00ccc
+sa,qb,1            fma 7ff8000000000aaa   fmaf(7f800aaa,7fc00bbb,3f800000) 7fc00aaa
+qa,sb,1            fma fff8000000000bbb   fmaf(7fc00aaa,ff800bbb,3f800000) ffc00bbb
+sa,1,qc            fma 7ff8000000000aaa   fmaf(7f800aaa,3f800000,ffc00ccc) 7fc00aaa
+qa,1,sc            fma 7ff8000000000ccc   fmaf(7fc00aaa,3f800000,7f800ccc) 7fc00ccc
+1,sb,qc            fma fff8000000000bbb   fmaf(3f800000,ff800bbb,ffc00ccc) ffc00bbb
+1,qb,sc            fma 7ff8000000000ccc   fmaf(3f800000,7fc00bbb,7f800ccc) 7fc00ccc
+sa,sb,sc           fma 7ff8000000000ccc   fmaf(7f800aaa,ff800bbb,7f800ccc) 7fc00ccc
+0,inf,qc           fma 7ff8000000000000   fmaf(00000000,7f800000,ffc00ccc) 7fc00000
+inf,0,qc           fma 7ff8000000000000   fmaf(7f800000,00000000,ffc00ccc) 7fc00000
+0,inf,sc           fma 7ff8000000000ccc   fmaf(00000000,7f800000,7f800ccc) 7fc00ccc
+0,inf,1            fma 7ff8000000000000   fmaf(00000000,7f800000,3f800000) 7fc00000
+inf,1,-inf         fma 7ff8000000000000   fmaf(7f800000,3f800000,ff800000) 7fc00000
+0,inf,+canon       fma 7ff8000000000000   fmaf(00000000,7f800000,7fc00000) 7fc00000
+0,inf,-canon       fma 7ff8000000000000   fmaf(00000000,7f800000,ffc00000) 7fc00000
+-0,1,-0            fma 8000000000000000   fmaf(80000000,3f800000,80000000) 80000000
+0,1,-0             fma 0000000000000000   fmaf(00000000,3f800000,80000000) 00000000
+1,1,-1             fma 0000000000000000   fmaf(3f800000,3f800000,bf800000) 00000000
+2^-600,2^-600,-0   fma 0000000000000000   fmaf(00000000,00000000,80000000) 00000000
+-2^-600,2^-600,0   fma 8000000000000000   fmaf(80000000,00000000,00000000) 00000000
+2^-80,2^-80,-0     fma 35f0000000000000   fmaf(17800000,17800000,80000000) 00000000
+-2^-80,2^-80,0     fma b5f0000000000000   fmaf(97800000,17800000,00000000) 80000000
+2^-80,2^-80,-2^-149 fma b69ffc0000000000   fmaf(17800000,17800000,80000001) 80000001
+seconds 0

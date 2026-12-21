@@ -1,0 +1,32 @@
+not glibc
+aarch64
+double disagreement at (0x1.5c5bf17e58ddcp+903, 0x1.3beaee31eef2bp+930): host 0x1.1a49dd50b76edp-27 ref 0x1.1a49dd50b76eep-27
+double disagreement at (0x1.b388568b051afp+395, 0x1.934b042ca4b16p+418): host 0x1.1476fed6e4962p-23 ref 0x1.1476fed6e4963p-23
+double disagreement at (-0x1.0b167078e85e3p-220, -0x1.e04634bbed00ep-221): host -0x1.26cc5825d024fp+1 ref -0x1.26cc5825d024ep+1
+double disagreement at (0x1.2b9ab1fe962f5p-132, 0x1.062f88b6bf65fp-132): host 0x1.b42d048bf6d3ap-1 ref 0x1.b42d048bf6d3bp-1
+double disagreement at (-0x1.36359033e8d11p-151, 0x1.50ceb7ab3ea58p-129): host -0x1.d791059f60cd6p-23 ref -0x1.d791059f60cd7p-23
+double disagreement at (0x1.6bc0c12d664cep-781, 0x1.7d29c094c631p-755): host 0x1.e89d1b4baf4dfp-27 ref 0x1.e89d1b4baf4ep-27
+double disagreement at (-0x1.85f35560f1588p+86, 0x1.801310f50ba67p+114): host -0x1.03eaa67f6ab97p-28 ref -0x1.03eaa67f6ab98p-28
+double disagreement at (-0x1.1f40906b00721p+157, 0x1.6de2dfbcd07fdp+183): host -0x1.91f6cf5ad0a18p-27 ref -0x1.91f6cf5ad0a19p-27
+double ulp 0: 5983627
+double ulp 1: 16373
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double band 0: 0 of 499981 disagree
+double band 1: 0 of 499222 disagree
+double band 2: 0 of 499530 disagree
+double band 3: 0 of 500002 disagree
+double band 4: 248 of 500983 disagree
+double band 5: 2825 of 499777 disagree
+double band 6: 2503 of 500998 disagree
+double band 7: 10718 of 500705 disagree
+double band 8: 31 of 500452 disagree
+double band 9: 0 of 499297 disagree
+double band 10: 0 of 500261 disagree
+double band 11: 48 of 498792 disagree
+double max 1 at (0x1.5c5bf17e58ddcp+903, 0x1.3beaee31eef2bp+930); not odd in y on 0
+seconds 5

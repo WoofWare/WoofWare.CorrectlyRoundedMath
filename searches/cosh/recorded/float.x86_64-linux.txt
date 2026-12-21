@@ -1,0 +1,12 @@
+glibc 2.44
+x86_64
+midpoint x=0x1.deeeap-11 (bits 3a6f7750): crDouble 0x1.000007p+0 (3ff0000070000000), once 0x1.000008p+0 (3f800004), narrowed 0x1.000008p+0 (3f800004)
+worker 0: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 7: 0=267386879 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 1 witnesses 0
+worker 1: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 2: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 3: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 4: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 6: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+worker 5: 0=267386880 1=0 2+=0 max 0 at bits 00000000; not even 0; midpoints 0 witnesses 0
+seconds 489

@@ -1,0 +1,43 @@
+not glibc
+aarch64
+float disagreement at 0x1.713744p-12: host 0x1.713744p-12 ref 0x1.713746p-12
+float disagreement at -0x1.713744p-12: host -0x1.713744p-12 ref -0x1.713746p-12
+float disagreement at 0x1.e3cf42p-11: host 0x1.e3cf4ap-11 ref 0x1.e3cf4cp-11
+float disagreement at -0x1.e3cf42p-11: host -0x1.e3cf4ap-11 ref -0x1.e3cf4cp-11
+float disagreement at 0x1.943f3p-10: host 0x1.943f44p-10 ref 0x1.943f46p-10
+float disagreement at -0x1.943f3p-10: host -0x1.943f44p-10 ref -0x1.943f46p-10
+float disagreement at 0x1.4850a2p-9: host 0x1.4850cep-9 ref 0x1.4850dp-9
+float disagreement at 0x1.51c49cp-9: host 0x1.51c4ccp-9 ref 0x1.51c4cep-9
+float disagreement at -0x1.51c49cp-9: host -0x1.51c4ccp-9 ref -0x1.51c4cep-9
+float disagreement at 0x1.43608ep-9: host 0x1.4360b8p-9 ref 0x1.4360bap-9
+float disagreement at -0x1.43608ep-9: host -0x1.4360b8p-9 ref -0x1.4360bap-9
+float disagreement at 0x1.9900a4p-9: host 0x1.9900fap-9 ref 0x1.9900fcp-9
+float disagreement at 0x1.addc0cp-9: host 0x1.addc7p-9 ref 0x1.addc72p-9
+float disagreement at 0x1.b376p-9: host 0x1.b37668p-9 ref 0x1.b3766ap-9
+float disagreement at 0x1.c0de36p-9: host 0x1.c0dea8p-9 ref 0x1.c0deaap-9
+float disagreement at -0x1.c0de36p-9: host -0x1.c0dea8p-9 ref -0x1.c0deaap-9
+float disagreement at 0x1.b0adaap-9: host 0x1.b0ae1p-9 ref 0x1.b0ae12p-9
+float disagreement at -0x1.b0adaap-9: host -0x1.b0ae1p-9 ref -0x1.b0ae12p-9
+float disagreement at 0x1.cff796p-9: host 0x1.cff814p-9 ref 0x1.cff816p-9
+float disagreement at 0x1.dbd69ep-9: host 0x1.dbd726p-9 ref 0x1.dbd728p-9
+float disagreement at 0x1.1091e8p-8: host 0x1.10924ep-8 ref 0x1.10925p-8
+float disagreement at -0x1.1091e8p-8: host -0x1.10924ep-8 ref -0x1.10925p-8
+float disagreement at 0x1.2bc248p-8: host 0x1.2bc2dp-8 ref 0x1.2bc2d2p-8
+float disagreement at 0x1.7a216ap-8: host 0x1.7a227cp-8 ref 0x1.7a227ep-8
+worker 0: 0=266326542 1=11762 2+=0 max 1 at bits 3aca1f98; midpoints 0 witnesses 0; NaN mismatches 0
+worker 0: float domain error result 7fc00000: 268435456
+worker 2: 0=266326676 1=11628 2+=0 max 1 at bits 39b89ba2; midpoints 0 witnesses 0; NaN mismatches 0
+worker 2: float domain error result 7fc00000: 268435456
+worker 3: 0=266326622 1=11682 2+=0 max 1 at bits 3b606f1b; midpoints 0 witnesses 0; NaN mismatches 0
+worker 3: float domain error result 7fc00000: 268435456
+worker 1: 0=266326638 1=11666 2+=0 max 1 at bits 3a71e7a1; midpoints 0 witnesses 0; NaN mismatches 0
+worker 1: float domain error result 7fc00000: 268435456
+worker 7: 0=266326932 1=11372 2+=0 max 1 at bits 3b21b047; midpoints 0 witnesses 0; NaN mismatches 0
+worker 7: float domain error result 7fc00000: 268435456
+worker 4: 0=266326798 1=11506 2+=0 max 1 at bits 3b8848f4; midpoints 0 witnesses 0; NaN mismatches 0
+worker 4: float domain error result 7fc00000: 268435456
+worker 6: 0=266326648 1=11656 2+=0 max 1 at bits 3b28e24e; midpoints 0 witnesses 0; NaN mismatches 0
+worker 6: float domain error result 7fc00000: 268435456
+worker 5: 0=266326898 1=11406 2+=0 max 1 at bits 3b5856d5; midpoints 0 witnesses 0; NaN mismatches 0
+worker 5: float domain error result 7fc00000: 268435456
+seconds 98

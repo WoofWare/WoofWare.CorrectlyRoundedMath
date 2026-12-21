@@ -1,0 +1,35 @@
+glibc 2.44
+cpus 9
+float disagreement at 0x1.fefe02p-16: host 0x1.0002p+0 ref 0x1.0001fep+0
+float disagreement at 0x1.5b3c52p-14: host 0x1.00056ep+0 ref 0x1.00056cp+0
+float disagreement at 0x1.cd3982p-14: host 0x1.000736p+0 ref 0x1.000734p+0
+float disagreement at 0x1.dfb8fap-14: host 0x1.00078p+0 ref 0x1.00077ep+0
+float disagreement at 0x1.625856p-13: host 0x1.000b14p+0 ref 0x1.000b12p+0
+float disagreement at 0x1.b75438p-13: host 0x1.000dbcp+0 ref 0x1.000dbap+0
+float disagreement at 0x1.cbd318p-13: host 0x1.000e6p+0 ref 0x1.000e5ep+0
+float disagreement at 0x1.9655ecp-13: host 0x1.000cb4p+0 ref 0x1.000cb2p+0
+float disagreement at 0x1.8716aap-13: host 0x1.000c3ap+0 ref 0x1.000c38p+0
+float disagreement at 0x1.f99066p-13: host 0x1.000fcep+0 ref 0x1.000fccp+0
+float disagreement at 0x1.068796p-12: host 0x1.00106ap+0 ref 0x1.001068p+0
+float disagreement at 0x1.1a2648p-12: host 0x1.0011a4p+0 ref 0x1.0011a2p+0
+float disagreement at 0x1.f310ccp-13: host 0x1.000f9ap+0 ref 0x1.000f98p+0
+float disagreement at 0x1.ce52f4p-13: host 0x1.000e74p+0 ref 0x1.000e72p+0
+float disagreement at 0x1.24659p-12: host 0x1.001248p+0 ref 0x1.001246p+0
+float disagreement at 0x1.49a2bcp-12: host 0x1.00149cp+0 ref 0x1.00149ap+0
+float disagreement at 0x1.58a18p-12: host 0x1.00158cp+0 ref 0x1.00158ap+0
+float disagreement at 0x1.34e45ap-12: host 0x1.00135p+0 ref 0x1.00134ep+0
+float disagreement at 0x1.eed10ep-13: host 0x1.000f78p+0 ref 0x1.000f76p+0
+float disagreement at 0x1.873d5p-12: host 0x1.001876p+0 ref 0x1.001874p+0
+float disagreement at 0x1.18e65ep-12: host 0x1.00119p+0 ref 0x1.00118ep+0
+float disagreement at 0x1.971bc4p-12: host 0x1.001974p+0 ref 0x1.001972p+0
+float disagreement at 0x1.48c2cep-12: host 0x1.00148ep+0 ref 0x1.00148cp+0
+float disagreement at 0x1.c0f764p-12: host 0x1.001c12p+0 ref 0x1.001c1p+0
+worker 3: 0=534752493 1=21267 2+=0 max 1 at bits 39312c2b
+worker 4: 0=534752597 1=21163 2+=0 max 1 at bits 395baa1c
+worker 1: 0=534752144 1=21616 2+=0 max 1 at bits 37ff7f01
+worker 6: 0=534752497 1=21263 2+=0 max 1 at bits 394b2af6
+worker 0: 0=534752585 1=21175 2+=0 max 1 at bits 399232c8
+worker 7: 0=534752506 1=21254 2+=0 max 1 at bits 39776887
+worker 2: 0=534752302 1=21458 2+=0 max 1 at bits 3967297a
+worker 5: 0=534752310 1=21450 2+=0 max 1 at bits 38efdc7d
+seconds 59

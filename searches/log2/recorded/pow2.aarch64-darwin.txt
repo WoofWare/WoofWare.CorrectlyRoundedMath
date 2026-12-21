@@ -1,0 +1,2 @@
+log2(max) 0x1p+10 log2f(max) 0x1p+7 bad 0
+seconds 1

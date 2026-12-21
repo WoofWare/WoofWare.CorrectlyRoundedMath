@@ -1,0 +1,35 @@
+not glibc
+aarch64
+float disagreement at 0x1.71375p-12 (bits 39b89ba8): host 0x1.71375p-12 (bits 39b89ba8) ref 0x1.71374ep-12 (bits 39b89ba7)
+float disagreement at 0x1.71376p-12 (bits 39b89bb0): host 0x1.71376p-12 (bits 39b89bb0) ref 0x1.71375ep-12 (bits 39b89baf)
+float disagreement at 0x1.71377p-12 (bits 39b89bb8): host 0x1.71377p-12 (bits 39b89bb8) ref 0x1.71376ep-12 (bits 39b89bb7)
+float disagreement at 0x1.713748p-12 (bits 39b89ba4): host 0x1.713748p-12 (bits 39b89ba4) ref 0x1.713746p-12 (bits 39b89ba3)
+float disagreement at 0x1.713758p-12 (bits 39b89bac): host 0x1.713758p-12 (bits 39b89bac) ref 0x1.713756p-12 (bits 39b89bab)
+float disagreement at 0x1.713768p-12 (bits 39b89bb4): host 0x1.713768p-12 (bits 39b89bb4) ref 0x1.713766p-12 (bits 39b89bb3)
+float disagreement at 0x1.713752p-12 (bits 39b89ba9): host 0x1.713752p-12 (bits 39b89ba9) ref 0x1.71375p-12 (bits 39b89ba8)
+float disagreement at 0x1.713762p-12 (bits 39b89bb1): host 0x1.713762p-12 (bits 39b89bb1) ref 0x1.71376p-12 (bits 39b89bb0)
+float disagreement at 0x1.713772p-12 (bits 39b89bb9): host 0x1.713772p-12 (bits 39b89bb9) ref 0x1.71377p-12 (bits 39b89bb8)
+float disagreement at 0x1.713746p-12 (bits 39b89ba3): host 0x1.713746p-12 (bits 39b89ba3) ref 0x1.713744p-12 (bits 39b89ba2)
+float disagreement at 0x1.713756p-12 (bits 39b89bab): host 0x1.713756p-12 (bits 39b89bab) ref 0x1.713754p-12 (bits 39b89baa)
+float disagreement at 0x1.713766p-12 (bits 39b89bb3): host 0x1.713766p-12 (bits 39b89bb3) ref 0x1.713764p-12 (bits 39b89bb2)
+float disagreement at 0x1.71374cp-12 (bits 39b89ba6): host 0x1.71374cp-12 (bits 39b89ba6) ref 0x1.71374ap-12 (bits 39b89ba5)
+float disagreement at 0x1.71375cp-12 (bits 39b89bae): host 0x1.71375cp-12 (bits 39b89bae) ref 0x1.71375ap-12 (bits 39b89bad)
+float disagreement at 0x1.71376cp-12 (bits 39b89bb6): host 0x1.71376cp-12 (bits 39b89bb6) ref 0x1.71376ap-12 (bits 39b89bb5)
+float disagreement at 0x1.71374ap-12 (bits 39b89ba5): host 0x1.71374ap-12 (bits 39b89ba5) ref 0x1.713748p-12 (bits 39b89ba4)
+float disagreement at 0x1.71375ap-12 (bits 39b89bad): host 0x1.71375ap-12 (bits 39b89bad) ref 0x1.713758p-12 (bits 39b89bac)
+float disagreement at 0x1.71376ap-12 (bits 39b89bb5): host 0x1.71376ap-12 (bits 39b89bb5) ref 0x1.713768p-12 (bits 39b89bb4)
+float disagreement at 0x1.71374ep-12 (bits 39b89ba7): host 0x1.71374ep-12 (bits 39b89ba7) ref 0x1.71374cp-12 (bits 39b89ba6)
+float disagreement at 0x1.71375ep-12 (bits 39b89baf): host 0x1.71375ep-12 (bits 39b89baf) ref 0x1.71375cp-12 (bits 39b89bae)
+float disagreement at 0x1.71376ep-12 (bits 39b89bb7): host 0x1.71376ep-12 (bits 39b89bb7) ref 0x1.71376cp-12 (bits 39b89bb6)
+float disagreement at 0x1.713754p-12 (bits 39b89baa): host 0x1.713754p-12 (bits 39b89baa) ref 0x1.713752p-12 (bits 39b89ba9)
+float disagreement at 0x1.713764p-12 (bits 39b89bb2): host 0x1.713764p-12 (bits 39b89bb2) ref 0x1.713762p-12 (bits 39b89bb1)
+float disagreement at 0x1.713774p-12 (bits 39b89bba): host 0x1.713774p-12 (bits 39b89bba) ref 0x1.713772p-12 (bits 39b89bb9)
+worker 4: 0=267110406 1=276474 2+=0 max 1 at bits 39b89ba4; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=267110051 1=276829 2+=0 max 1 at bits 39b89ba6; not odd 0; midpoints 0 witnesses 0
+worker 0: 0=267110528 1=276352 2+=0 max 1 at bits 39b89ba8; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=267111019 1=275861 2+=0 max 1 at bits 39b89ba7; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=267111003 1=275877 2+=0 max 1 at bits 39b89ba9; not odd 0; midpoints 0 witnesses 0
+worker 5: 0=267110562 1=276318 2+=0 max 1 at bits 39b89ba5; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=267110207 1=276673 2+=0 max 1 at bits 39b89ba3; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=267110591 1=276289 2+=0 max 1 at bits 39b89baa; not odd 0; midpoints 0 witnesses 0
+seconds 124

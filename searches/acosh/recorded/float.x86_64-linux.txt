@@ -1,0 +1,26 @@
+glibc 2.44
+x86_64
+midpoint x=0x1.bacb4ap+24 (bits 4bdd65a5): crDouble 0x1.1e0695p+4 (4031e06950000000), once 0x1.1e0694p+4 (418f034a), narrowed 0x1.1e0694p+4 (418f034a)
+midpoint x=0x1.c09d7cp+26 (bits 4ce04ebe): crDouble 0x1.346a57p+4 (403346a570000000), once 0x1.346a58p+4 (419a352c), narrowed 0x1.346a58p+4 (419a352c)
+midpoint x=0x1.5190cp+77 (bits 6628c860): crDouble 0x1.b2bc8bp+5 (404b2bc8b0000000), once 0x1.b2bc8cp+5 (42595e46), narrowed 0x1.b2bc8cp+5 (42595e46)
+midpoint x=0x1.b121a6p+75 (bits 655890d3): crDouble 0x1.a9a3f1p+5 (404a9a3f10000000), once 0x1.a9a3f2p+5 (4254d1f9), narrowed 0x1.a9a3fp+5 (4254d1f8)
+witness x=0x1.b121a6p+75 (bits 655890d3): correct 0x1.a9a3f2p+5 (4254d1f9), double-rounded 0x1.a9a3fp+5 (4254d1f8)
+midpoint x=0x1.6351d8p+94 (bits 6eb1a8ec): crDouble 0x1.08b511p+6 (40508b5110000000), once 0x1.08b512p+6 (42845a89), narrowed 0x1.08b51p+6 (42845a88)
+witness x=0x1.6351d8p+94 (bits 6eb1a8ec): correct 0x1.08b512p+6 (42845a89), double-rounded 0x1.08b51p+6 (42845a88)
+worker 0: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 1 witnesses 0; NaN mismatches 0
+worker 0: float domain error result ffc00000: 400556033
+worker 1: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 0 witnesses 0; NaN mismatches 0
+worker 1: float domain error result ffc00000: 400556032
+worker 6: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 1 witnesses 0; NaN mismatches 0
+worker 6: float domain error result ffc00000: 400556032
+worker 4: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 1 witnesses 1; NaN mismatches 0
+worker 4: float domain error result ffc00000: 400556032
+worker 5: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 1 witnesses 0; NaN mismatches 0
+worker 5: float domain error result ffc00000: 400556032
+worker 7: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 0 witnesses 0; NaN mismatches 0
+worker 7: float domain error result ffc00000: 400556032
+worker 2: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 0 witnesses 0; NaN mismatches 0
+worker 2: float domain error result ffc00000: 400556032
+worker 3: 0=134217728 1=0 2+=0 max 0 at bits 00000000; midpoints 1 witnesses 1; NaN mismatches 0
+worker 3: float domain error result ffc00000: 400556032
+seconds 368

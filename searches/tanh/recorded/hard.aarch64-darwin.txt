@@ -1,0 +1,12 @@
+not glibc
+aarch64
+near x=0x1.86fbc4p-10 (bits 3ac37de2): tanh 0x6.1beec4000001425c9f2b73aa87a018p-12, 9.38e-09 ulp from a midpoint
+worker 4: 0 within 2^-26 ulp; nearest at bits 4013cd84, 4.93e-08 ulp
+worker 7: 0 within 2^-26 ulp; nearest at bits 3f20b67f, 4.41e-08 ulp
+worker 3: 0 within 2^-26 ulp; nearest at bits 39b89ba3, 6.4e-08 ulp
+worker 2: 1 within 2^-26 ulp; nearest at bits 3ac37de2, 9.38e-09 ulp
+worker 6: 0 within 2^-26 ulp; nearest at bits 3eee0566, 1.7e-08 ulp
+worker 5: 0 within 2^-26 ulp; nearest at bits 3d7c3055, 3.43e-08 ulp
+worker 1: 0 within 2^-26 ulp; nearest at bits 3cd41b91, 2.35e-08 ulp
+worker 0: 0 within 2^-26 ulp; nearest at bits 40acb4d0, 2.57e-08 ulp
+seconds 225

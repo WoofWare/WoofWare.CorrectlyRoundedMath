@@ -1,0 +1,39 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.110b4p-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at 0x1.110b42p-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at 0x1.110b44p-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at 0x1.110b3ep-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+midpoint x=0x1.110b46p-26 (bits 328885a3): crDouble 0x1.921fb5p+0 (3ff921fb50000000), once 0x1.921fb6p+0 (3fc90fdb), narrowed 0x1.921fb4p+0 (3fc90fda)
+witness x=0x1.110b46p-26 (bits 328885a3): correct 0x1.921fb6p+0 (3fc90fdb), double-rounded 0x1.921fb4p+0 (3fc90fda)
+float disagreement at 0x1.110b46p-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at 0x1.110b3cp-26: host 0x1.921fb4p+0 ref 0x1.921fb6p+0
+float disagreement at -0x1.bbbd2ep-24: host 0x1.921fb8p+0 ref 0x1.921fb6p+0
+float disagreement at -0x1.ddde98p-23: host 0x1.921fb8p+0 ref 0x1.921fbap+0
+float disagreement at -0x1.ddde9ap-23: host 0x1.921fb8p+0 ref 0x1.921fbap+0
+float disagreement at 0x1.1110b4p-22: host 0x1.921fbp+0 ref 0x1.921fb2p+0
+float disagreement at 0x1.08885ap-21: host 0x1.921facp+0 ref 0x1.921faep+0
+float disagreement at -0x1.eeef4ep-22: host 0x1.921fbcp+0 ref 0x1.921fbep+0
+float disagreement at -0x1.eeef4cp-22: host 0x1.921fbcp+0 ref 0x1.921fbep+0
+float disagreement at 0x1.88885ap-21: host 0x1.921fa8p+0 ref 0x1.921faap+0
+float disagreement at -0x1.7777a6p-21: host 0x1.921fcp+0 ref 0x1.921fc2p+0
+float disagreement at -0x1.f777a8p-21: host 0x1.921fc4p+0 ref 0x1.921fc6p+0
+float disagreement at -0x1.f777a6p-21: host 0x1.921fc4p+0 ref 0x1.921fc6p+0
+float disagreement at -0x1.1bbbd2p-20: host 0x1.921fc8p+0 ref 0x1.921fc6p+0
+float disagreement at -0x1.3bbbd4p-20: host 0x1.921fc8p+0 ref 0x1.921fcap+0
+float disagreement at -0x1.5bbbd2p-20: host 0x1.921fccp+0 ref 0x1.921fcap+0
+float disagreement at 0x1.44442cp-20: host 0x1.921fap+0 ref 0x1.921fa2p+0
+float disagreement at -0x1.ffddep-15: host 0x1.9223b4p+0 ref 0x1.9223b6p+0
+float disagreement at -0x1.00eefp-14: host 0x1.9223b8p+0 ref 0x1.9223bap+0
+float disagreement at 0x1.000888p-13: host 0x1.9217b4p+0 ref 0x1.9217b6p+0
+midpoint x=0x1.04c444p-12 (bits 39826222): crDouble 0x1.920f69p+0 (3ff920f690000000), once 0x1.920f6ap+0 (3fc907b5), narrowed 0x1.920f68p+0 (3fc907b4)
+witness x=0x1.04c444p-12 (bits 39826222): correct 0x1.920f6ap+0 (3fc907b5), double-rounded 0x1.920f68p+0 (3fc907b4)
+worker 0: 0=265660794 1=677512 2+=0 max 1 at bits 328885a0; midpoints 0 witnesses 0
+worker 4: 0=265660897 1=677407 2+=0 max 1 at bits b46eef4c; midpoints 0 witnesses 0
+worker 2: 0=265660891 1=677413 2+=0 max 1 at bits 328885a2; midpoints 1 witnesses 1
+worker 1: 0=265661421 1=676883 2+=0 max 1 at bits 328885a1; midpoints 0 witnesses 0
+worker 7: 0=265660496 1=677808 2+=0 max 1 at bits 3288859f; midpoints 0 witnesses 0
+worker 5: 0=265659197 1=679107 2+=0 max 1 at bits b46eef4d; midpoints 0 witnesses 0
+worker 3: 0=265661718 1=676586 2+=0 max 1 at bits 328885a3; midpoints 1 witnesses 1
+worker 6: 0=265658874 1=679430 2+=0 max 1 at bits 3288859e; midpoints 0 witnesses 0
+seconds 534

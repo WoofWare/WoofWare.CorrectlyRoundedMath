@@ -1,0 +1,14 @@
+glibc 2.44
+x86_64
+double ulp 0: 6000000
+double ulp 1: 0
+double ulp 2: 0
+double ulp 3: 0
+double ulp 4: 0
+double ulp 5: 0
+double ulp 6: 0
+double ulp 7+: 0
+double max 0 at 0x0p+0
+double domain error result fff8000000000000: 600000
+double NaN arguments not returned quieted with sign and payload: 0
+seconds 5

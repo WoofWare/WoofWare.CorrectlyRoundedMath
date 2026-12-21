@@ -1,0 +1,43 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.f7efbp-21: host 0x1.f7efb2p-21 ref 0x1.f7efbp-21
+float disagreement at -0x1.f7efbp-21: host -0x1.f7efb2p-21 ref -0x1.f7efbp-21
+float disagreement at 0x1.a3adp-20: host 0x1.a3ad02p-20 ref 0x1.a3adp-20
+float disagreement at 0x1.fffffep-24: host 0x1.fffffcp-24 ref 0x1.fffffep-24
+float disagreement at -0x1.fffffep-24: host -0x1.fffffcp-24 ref -0x1.fffffep-24
+float disagreement at 0x1.94c582p-23: host 0x1.94c584p-23 ref 0x1.94c582p-23
+float disagreement at -0x1.94c582p-23: host -0x1.94c584p-23 ref -0x1.94c582p-23
+float disagreement at 0x1.fffffap-23: host 0x1.fffff8p-23 ref 0x1.fffffap-23
+float disagreement at -0x1.fffffap-23: host -0x1.fffff8p-23 ref -0x1.fffffap-23
+float disagreement at 0x1.fffffep-23: host 0x1p-22 ref 0x1.fffffep-23
+float disagreement at 0x1.efbde4p-22: host 0x1.efbde6p-22 ref 0x1.efbde4p-22
+float disagreement at -0x1.efbde4p-22: host -0x1.efbde6p-22 ref -0x1.efbde4p-22
+float disagreement at 0x1.fffff6p-22: host 0x1.fffff4p-22 ref 0x1.fffff6p-22
+float disagreement at -0x1.fffff6p-22: host -0x1.fffff4p-22 ref -0x1.fffff6p-22
+float disagreement at 0x1.fffffap-22: host 0x1.fffffcp-22 ref 0x1.fffffap-22
+float disagreement at 0x1.fffff2p-22: host 0x1.fffffp-22 ref 0x1.fffff2p-22
+float disagreement at 0x1.b211a8p-21: host 0x1.b211aap-21 ref 0x1.b211a8p-21
+float disagreement at -0x1.b211a8p-21: host -0x1.b211aap-21 ref -0x1.b211a8p-21
+float disagreement at 0x1.d64d44p-21: host 0x1.d64d46p-21 ref 0x1.d64d44p-21
+float disagreement at 0x1.c48c56p-21: host 0x1.c48c58p-21 ref 0x1.c48c56p-21
+float disagreement at 0x1.4c8db8p-20: host 0x1.4c8dbap-20 ref 0x1.4c8db8p-20
+float disagreement at 0x1.32eedcp-20: host 0x1.32eedep-20 ref 0x1.32eedcp-20
+float disagreement at -0x1.32eedcp-20: host -0x1.32eedep-20 ref -0x1.32eedcp-20
+float disagreement at 0x1.58a67cp-20: host 0x1.58a67ep-20 ref 0x1.58a67cp-20
+worker 0: 0=259868772 1=6469304 2+=228 max 2 at bits 3c7e0bb8; midpoints 0 witnesses 0; NaN mismatches 0
+worker 0: float domain error result ffc00000: 268435456
+worker 7: 0=259799482 1=6537914 2+=908 max 2 at bits 3cfd4d3f; midpoints 0 witnesses 0; NaN mismatches 0
+worker 7: float domain error result ffc00000: 268435456
+worker 1: 0=259802444 1=6534916 2+=944 max 2 at bits 3d733241; midpoints 0 witnesses 0; NaN mismatches 0
+worker 1: float domain error result ffc00000: 268435456
+worker 2: 0=259856478 1=6481048 2+=778 max 2 at bits 3c7ece12; midpoints 0 witnesses 0; NaN mismatches 0
+worker 2: float domain error result ffc00000: 268435456
+worker 3: 0=259795174 1=6542258 2+=872 max 2 at bits 3d717afb; midpoints 0 witnesses 0; NaN mismatches 0
+worker 3: float domain error result ffc00000: 268435456
+worker 4: 0=259867384 1=6470582 2+=338 max 2 at bits 3d71f05c; midpoints 0 witnesses 0; NaN mismatches 0
+worker 4: float domain error result ffc00000: 268435456
+worker 5: 0=259802944 1=6534462 2+=898 max 2 at bits 3cfdcf9d; midpoints 0 witnesses 0; NaN mismatches 0
+worker 5: float domain error result ffc00000: 268435456
+worker 6: 0=259851406 1=6486074 2+=824 max 2 at bits 3d7c03e6; midpoints 0 witnesses 0; NaN mismatches 0
+worker 6: float domain error result ffc00000: 268435456
+seconds 96

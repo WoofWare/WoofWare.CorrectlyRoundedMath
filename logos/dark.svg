@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <title>WoofWare.CorrectlyRoundedMath — Equality</title>
+  <g>
+    <path d="M512 879 C331 879 176 745 176 567 Q176 455 233 367 C204 286 210 121 260 145 Q322 172 401 263 Q512 222 623 263 Q702 172 764 145 C814 121 820 286 791 367 Q848 455 848 567 C848 745 693 879 512 879 Z" fill="#000" stroke="#fff" stroke-width="21"/>
+    <path d="M267 322 Q259 283 272 222 Q275 211 285 218 Q318 241 343 282 Q345 287 340 290 Q310 306 278 327 Q270 333 267 322 Z"/>
+    <g transform="translate(1024 0) scale(-1 1)">
+      <path d="M267 322 Q259 283 272 222 Q275 211 285 218 Q318 241 343 282 Q345 287 340 290 Q310 306 278 327 Q270 333 267 322 Z"/>
+    </g>
+    <path d="M512 646 C491 646 457 613 457 593 C457 550 567 550 567 593 C567 613 533 646 512 646Z"/>
+    <path d="M512 638 V658 M392 652 C402 716 489 719 512 658 C535 719 622 716 632 652" fill="none" stroke="#fff" stroke-width="19"/>
+    <path d="M303 483 C350 436 380 520 431 473 M303 539 C350 492 380 576 431 529 M593 478 H721 M593 534 H721" fill="none" stroke="#fff" stroke-width="32"/>
+    <path d="M204 689 C215 607 302 587 357 637" fill="none" stroke="#fff" stroke-width="12"/>
+    <g transform="translate(1024 0) scale(-1 1)">
+      <path d="M204 689 C215 607 302 587 357 637" fill="none" stroke="#fff" stroke-width="12"/>
+    </g>
+  </g>
+</svg>

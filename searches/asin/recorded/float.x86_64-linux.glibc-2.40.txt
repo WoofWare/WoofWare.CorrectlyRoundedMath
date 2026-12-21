@@ -1,0 +1,36 @@
+glibc 2.40
+x86_64
+float disagreement at 0x1.d12e9ep-12: host 0x1.d12eap-12 ref 0x1.d12e9ep-12
+float disagreement at 0x1.d12eaep-12: host 0x1.d12ebp-12 ref 0x1.d12eaep-12
+float disagreement at 0x1.d12ebep-12: host 0x1.d12ecp-12 ref 0x1.d12ebep-12
+float disagreement at 0x1.d12eap-12: host 0x1.d12ea2p-12 ref 0x1.d12eap-12
+float disagreement at 0x1.d12ebp-12: host 0x1.d12eb2p-12 ref 0x1.d12ebp-12
+float disagreement at 0x1.d12ecp-12: host 0x1.d12ec2p-12 ref 0x1.d12ecp-12
+float disagreement at 0x1.d12eacp-12: host 0x1.d12eaep-12 ref 0x1.d12eacp-12
+float disagreement at 0x1.d12ebcp-12: host 0x1.d12ebep-12 ref 0x1.d12ebcp-12
+float disagreement at 0x1.d12eccp-12: host 0x1.d12ecep-12 ref 0x1.d12eccp-12
+float disagreement at 0x1.d12eaap-12: host 0x1.d12eacp-12 ref 0x1.d12eaap-12
+float disagreement at 0x1.d12ebap-12: host 0x1.d12ebcp-12 ref 0x1.d12ebap-12
+float disagreement at 0x1.d12ecap-12: host 0x1.d12eccp-12 ref 0x1.d12ecap-12
+float disagreement at 0x1.d12ea6p-12: host 0x1.d12ea8p-12 ref 0x1.d12ea6p-12
+float disagreement at 0x1.d12eb6p-12: host 0x1.d12eb8p-12 ref 0x1.d12eb6p-12
+float disagreement at 0x1.d12ec6p-12: host 0x1.d12ec8p-12 ref 0x1.d12ec6p-12
+float disagreement at 0x1.d12ea2p-12: host 0x1.d12ea4p-12 ref 0x1.d12ea2p-12
+float disagreement at 0x1.d12eb2p-12: host 0x1.d12eb4p-12 ref 0x1.d12eb2p-12
+float disagreement at 0x1.d12ec2p-12: host 0x1.d12ec4p-12 ref 0x1.d12ec2p-12
+float disagreement at 0x1.d12ea4p-12: host 0x1.d12ea6p-12 ref 0x1.d12ea4p-12
+float disagreement at 0x1.d12eb4p-12: host 0x1.d12eb6p-12 ref 0x1.d12eb4p-12
+float disagreement at 0x1.d12ec4p-12: host 0x1.d12ec6p-12 ref 0x1.d12ec4p-12
+float disagreement at 0x1.d12ea8p-12: host 0x1.d12eaap-12 ref 0x1.d12ea8p-12
+float disagreement at 0x1.d12eb8p-12: host 0x1.d12ebap-12 ref 0x1.d12eb8p-12
+float disagreement at 0x1.d12ec8p-12: host 0x1.d12ecap-12 ref 0x1.d12ec8p-12
+midpoint x=0x1.107434p-1 (bits 3f083a1a): crDouble 0x1.1f4b65p-1 (3fe1f4b650000000), once 0x1.1f4b64p-1 (3f0fa5b2), narrowed 0x1.1f4b64p-1 (3f0fa5b2)
+worker 4: 0=132882610 1=286542 2+=0 max 1 at bits 39e89755; not odd 0; midpoints 0 witnesses 0
+worker 6: 0=132883475 1=285677 2+=0 max 1 at bits 39e8974f; not odd 0; midpoints 0 witnesses 0
+worker 7: 0=132883021 1=286131 2+=0 max 1 at bits 39e89750; not odd 0; midpoints 0 witnesses 0
+worker 2: 0=132882398 1=286754 2+=0 max 1 at bits 39e89753; not odd 0; midpoints 0 witnesses 0
+worker 5: 0=132882834 1=286318 2+=0 max 1 at bits 39e89756; not odd 0; midpoints 0 witnesses 0
+worker 1: 0=132882893 1=286259 2+=0 max 1 at bits 39e89752; not odd 0; midpoints 1 witnesses 0
+worker 0: 0=132882753 1=286399 2+=0 max 1 at bits 39e89751; not odd 0; midpoints 0 witnesses 0
+worker 3: 0=132882382 1=286770 2+=0 max 1 at bits 39e89754; not odd 0; midpoints 0 witnesses 0
+seconds 139
